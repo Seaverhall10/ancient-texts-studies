@@ -5,8 +5,6 @@ description: "Why Jesus spoke in parables, His radical engagement with Gentiles,
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×10. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Why Jesus spoke in parables, His radical engagement with Gentiles, the wedding invitation theme, and the tension between simple faith and theological systems
 
 This is not a single ancient text but a comprehensive thematic study examining why Jesus spoke in parables, His radical engagement with Gentiles, the wedding invitation motif, and the tension between simple faith and theological systems. Draws from canonical Scripture (Proverbs, Isaiah, Matthew, Mark, Luke, John, Acts, Romans, Ephesians, Revelation), Second Temple literature (1 Enoch, Dead Sea Scrolls), and ancient Near Eastern banquet traditions. Each claim is tagged with evidence classification: A (direct Scripture), B (valid inference), C (ancient parallels).
@@ -19,7 +17,7 @@ Key Greek terms: parabole (parable), mysterion (mystery), gamos (wedding), kalew
 
 This study challenges both the 'simple faith is enough' and the 'you need deep theology' positions, arguing that Jesus modeled both simultaneously -- radical simplicity of access with infinite depth of meaning.
 
-Source note on translation: Scripture quotations primarily from ESV with original-language interlinear parsing. Key terms: parabole (parable/comparison), mysterion (mystery/secret), gamos (wedding feast), kalew (to call/ invite), ethnos (nations/Gentiles), pistis (faith/trust).
+Source note on translation: Scripture quotations are Flow. Key terms: parabole (parable/comparison), mysterion (mystery/secret), gamos (wedding feast), kalew (to call/ invite), ethnos (nations/Gentiles), pistis (faith/trust).
 
 ## Part I: Why Did Jesus Speak in Parables? {#parables-mystery}
 
@@ -29,9 +27,14 @@ Source note on translation: Scripture quotations primarily from ESV with origina
 
 In the middle of His most concentrated burst of kingdom teaching, Jesus's own disciples pull Him aside and ask the question that should trouble every modern theologian: 'Why do you speak to them in parables?' His answer is startling. He does not say 'because stories are easier to understand.' He says the exact opposite — He uses parables specifically because the mysteries of the kingdom have been given to the disciples to know, but NOT to the crowds. The parables simultaneously reveal truth to those with ears to hear and conceal it from those whose hearts are hardened.
 
-> To you it has been given to know the secrets of the kingdom of heaven, but to them it has not been given... This is why I speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+> And he, answering, said to them, "Because to you it has been given to know the
+> mysteries of the kingdom of the heavens, but to those it has not been given. For
+> whoever has, it shall be given to him, and he shall have abundance; but whoever does
+> not have, even what he has shall be taken away from him. Because of this I speak to
+> them in parables: that seeing, they do not see, and hearing, they do not hear, nor do
+> they understand.
 >
-> — Matthew 13:11-13 (ESV)
+> — Matthew 13:11-13 (Flow)
 
 #### The Turning Point in Jesus's Ministry
 
@@ -85,9 +88,13 @@ Isaiah 6:9-10, which Jesus quotes, comes from Isaiah's throne room vision where 
 
 One of the most striking patterns in the Gospels is that Gentiles — people outside the covenant community with no theological training — repeatedly demonstrate greater faith than Israel's religious experts. A Roman centurion understands authority better than any Pharisee. A Samaritan woman grasps living water faster than Nicodemus grasped new birth. A Syrophoenician mother's desperate faith shames an entire nation. Jesus consistently holds up these outsiders as examples, and the religious insiders seethe with rage. This pattern is not accidental — it is the parable of the wedding invitation playing out in real time.
 
-> When Jesus heard this, he marveled and said to those who followed him, 'Truly, I tell you, with no one in Israel have I found such faith. I tell you, many will come from east and west and recline at table with Abraham, Isaac, and Jacob in the kingdom of heaven, while the sons of the kingdom will be thrown into the outer darkness.'
+> And when Jesus heard this, He marveled and said to those following, "Truly I say to
+> you, with no one in Israel have I found such great faith. And I say to you that many
+> will come from the east and the west and will recline at table with Abraham and Isaac
+> and Jacob in the kingdom of the heavens, but the sons of the kingdom will be cast out
+> into the outer darkness; there will be the weeping and the gnashing of teeth."
 >
-> — Matthew 8:10-12 (ESV)
+> — Matthew 8:10-12 (Flow)
 
 #### The Centurion Who Understood Authority
 
@@ -133,9 +140,12 @@ In the ancient world, purity boundaries were absolute. A Jewish teacher speaking
 
 The Pharisees knew the Torah better than anyone alive. They could recite entire books from memory, debate the finer points of Sabbath law, and trace their theological lineage to Ezra himself. They were not ignorant — they were brilliant. And that is precisely what makes their rejection of Jesus so tragic and so instructive. Their theological knowledge became a fortress against the very God they claimed to serve. They were so certain they knew what the Messiah should look like that when He stood in front of them healing the blind and raising the dead, they attributed His power to Satan rather than reconsider their theology. Spiritual pride is the most dangerous form of blindness because it masquerades as faithfulness.
 
-> Woe to you, scribes and Pharisees, hypocrites! For you are like whitewashed tombs, which outwardly appear beautiful, but within are full of dead people's bones and all uncleanness. So you also outwardly appear righteous to others, but within you are full of hypocrisy and lawlessness.
+> Woe to you, scribes and Pharisees, hypocrites! For you are like whitewashed tombs,
+> which outwardly indeed appear beautiful, but inwardly are full of dead men's bones and
+> all uncleanness. So also you outwardly indeed appear righteous to men, but inwardly
+> you are full of hypocrisy and lawlessness.
 >
-> — Matthew 23:27-28 (ESV)
+> — Matthew 23:27-28 (Flow)
 
 #### Seven Woes — The Most Devastating Sermon Ever Preached
 
@@ -184,9 +194,14 @@ In Second Temple Judaism, the Pharisees developed the 'oral Torah' — a vast sy
 
 The wedding invitation theme did not begin with Jesus. It runs deep into the Hebrew Bible. In Proverbs 9, personified Wisdom builds a house, sets a table, slaughters her animals, mixes her wine, and sends out her servants to call the simple from the highest point in the city: 'Come, eat of my bread and drink of the wine I have mixed. Leave your simple ways, and live.' In Isaiah 25, YHWH promises a mountain feast of rich food and aged wine for all peoples — the same feast that Revelation 19 calls the Marriage Supper of the Lamb. From beginning to end, God is the Host who prepares the banquet. The only question is whether the guests will come.
 
-> Wisdom has built her house; she has hewn her seven pillars. She has slaughtered her beasts; she has mixed her wine; she has also set her table. She has sent out her young women to call from the highest places in the town, 'Whoever is simple, let him turn in here!'... 'Come, eat of my bread and drink of the wine I have mixed. Leave your simple ways, and live.'
+> Wisdom has built her house; she has hewn out her seven pillars. She has slaughtered
+> her slaughter; she has mixed her wine; she has also set in order her table. She has
+> sent out her servant-girls; she calls from the highest places of the city: "Whoever is
+> simple (peti), let him turn aside here!" To him who lacks heart (lev) she says, "Come,
+> eat of my bread, and drink of the wine I have mixed. Leave behind simpleness (peti),
+> and live; and walk in the way of understanding (binah)."
 >
-> — Proverbs 9:1-6 (ESV)
+> — Proverbs 9:1-6 (Flow)
 
 #### Wisdom's House and the Open Invitation
 
@@ -228,9 +243,11 @@ In Canaanite mythology, the gods feast together on Mount Zaphon (Baal's mountain
 
 In Matthew 22, Jesus tells a parable so pointed that the chief priests and Pharisees know He is talking about them (21:45). A king prepares a wedding feast for his son. He sends servants to call those who had been invited, but they WOULD NOT come. He sends MORE servants, describing the feast in lavish detail. Some ignore the invitation. Others seize the servants, abuse them, and kill them. The king, enraged, destroys the murderers and burns their city. Then he sends servants into the streets to invite anyone and everyone — 'both bad and good' — until the wedding hall is filled. This is the story of redemptive history in a single parable.
 
-> The kingdom of heaven may be compared to a king who gave a wedding feast for his son, and sent his servants to call those who were invited to the wedding feast, but they would not come.
+> "The kingdom of the heavens has been likened to a man, a king, who made a wedding
+> feast for his son. And he sent his servants to call those who had been invited to the
+> wedding feast, and they were not willing to come.
 >
-> — Matthew 22:2-3 (ESV)
+> — Matthew 22:2-3 (Flow)
 
 #### Two Versions of the Same Devastating Story
 
@@ -268,9 +285,11 @@ Jesus's parable is not just about His generation. It is the story arc of the ent
 
 Five wise virgins. Five foolish virgins. All ten know the bridegroom. All ten have lamps. All ten fall asleep while waiting. The difference is oil — preparation, genuine readiness — and when the bridegroom finally arrives at midnight, the difference becomes destiny. The wise enter the wedding feast. The foolish arrive late and hear the most terrifying words in all of Scripture: 'I do not know you.' This parable is not about sinners vs. saints. It is about two kinds of believers — those whose faith is substantive and those whose faith is merely external. The oil cannot be borrowed at the last minute.
 
-> Afterward the other virgins came also, saying, 'Lord, lord, open to us.' But he answered, 'Truly, I say to you, I do not know you.' Watch therefore, for you know neither the day nor the hour.
+> And afterward the remaining virgins also came, saying, Lord, Lord, open to us. But he,
+> answering, said, Truly I say to you, I do not know you. Watch therefore, for you know
+> neither the day nor the hour.
 >
-> — Matthew 25:11-13 (ESV)
+> — Matthew 25:11-13 (Flow)
 
 #### All Ten Looked the Same
 
@@ -308,9 +327,11 @@ All the wedding imagery across Scripture converges in Revelation 19:7-9: 'Let us
 
 If you strip away later theological frameworks and simply read what Jesus said to the masses — not to His inner circle, not in private homes, but in public teaching — a striking pattern emerges. He taught them how to live: love your enemies, forgive, do not judge, give to the poor, pray sincerely, do not worry. He taught them about the kingdom: it is like a mustard seed, like leaven, like treasure hidden in a field. He called them to repentance and faith. But He did not teach them systematic soteriology. He did not lay out a four-point plan of salvation. He told them to follow Him. This raises a question that most churches never ask: Is following Jesus simpler than we have made it?
 
-> Come to me, all who labor and are heavy laden, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and lowly in heart, and you will find rest for your souls. For my yoke is easy, and my burden is light.
+> "Come to me, all who labor and are heavy laden, and I will give you rest. Take my yoke
+> upon you and learn from me, for I am gentle and lowly in heart, and you shall find
+> rest for your souls. For my yoke is easy and my burden is light."
 >
-> — Matthew 11:28-30 (ESV)
+> — Matthew 11:28-30 (Flow)
 
 #### The Sermon on the Mount — Ethics Before Theology?
 
@@ -348,9 +369,10 @@ While Jesus's public teaching was ethical and parabolic, His private teaching to
 
 The thief on the cross is the ultimate test case for every theological system. He was not baptized. He did not confess a creed. He did not attend church, take communion, pray a sinner's prayer, walk an aisle, or complete a membership class. He was a criminal being executed. In his final moments, he recognized who Jesus was, acknowledged his own guilt, and asked to be remembered. Jesus responded with the most breathtaking promise in Scripture: 'Today you will be with me in paradise.' If that is enough for the God of the universe, what does it say about the systems we have built around salvation?
 
-> And he said, 'Jesus, remember me when you come into your kingdom.' And he said to him, 'Truly, I say to you, today you will be with me in paradise.'
+> And he said, "Jesus, remember me when you come into your kingdom." And he said to him,
+> "Truly I say to you, today you shall be with me in Paradise."
 >
-> — Luke 23:42-43 (ESV)
+> — Luke 23:42-43 (Flow)
 
 #### What the Thief Got Right
 
@@ -391,9 +413,10 @@ In ancient Near Eastern royal culture, a king's memory was power. To be remember
 
 Jesus planted the seed. The apostles, guided by the Holy Spirit, grew it into a fully articulated theological framework. Peter at Pentecost adds repentance and baptism. Paul in Romans develops justification by faith, substitutionary atonement, and sanctification. John in his epistles explores abiding in Christ. James addresses faith and works. Hebrews connects Jesus to the entire sacrificial system. The theological 'steps' that many churches teach are real and biblical — they just came AFTER Jesus's public ministry, exactly as He said they would. The question is not whether theology matters (it does profoundly) but whether it is the GATE or the PATH.
 
-> For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.
+> For by grace you are having been saved through faith; and this not of yourselves, it
+> is the gift of God— not of works, lest anyone should boast.
 >
-> — Ephesians 2:8-9 (ESV)
+> — Ephesians 2:8-9 (Flow)
 
 #### Pentecost — The First Gospel Invitation
 

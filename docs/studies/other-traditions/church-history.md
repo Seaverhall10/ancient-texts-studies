@@ -5,11 +5,9 @@ description: "From Pentecost to the Reformation — tested against Scripture as 
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×16, KJV ×3. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 From Pentecost to the Reformation — tested against Scripture as the final standard
 
-This is not a primary text but a study resource examining the history of the Christian church from Pentecost (c. AD 30) through the Reformation (16th century). It evaluates historical developments against the standard of Scripture, using the Berean approach (Acts 17:11) — examining every claim, tradition, and practice against what the Bible actually teaches. All Scripture quotations use the ESV unless otherwise noted.
+This is not a primary text but a study resource examining the history of the Christian church from Pentecost (c. AD 30) through the Reformation (16th century). It evaluates historical developments against the standard of Scripture, using the Berean approach (Acts 17:11) — examining every claim, tradition, and practice against what the Bible actually teaches. Scripture quotations are Flow.
 
 ## The Apostolic Age {#church-apostolic}
 
@@ -19,9 +17,10 @@ This is not a primary text but a study resource examining the history of the Chr
 
 The church that emerged from Pentecost looked nothing like what it would become within three centuries. There were no buildings, no clergy in vestments, no liturgical calendar, no institutional hierarchy. Acts 2:42 gives us the original pattern in four elements: the apostles' teaching (didache), the fellowship (koinonia), the breaking of bread (klasis tou artou), and the prayers (proseuchai). This was an assembly (ekklesia) of believers meeting in homes, sharing meals, pooling resources, and expecting the imminent return of their risen Lord. The leadership structure was simple: apostles who had witnessed the resurrection, elders (presbuteroi) appointed in each community, and servants (diakonoi) who handled practical needs. There was no priest class, no altar, and no sacrifice being re-offered. The breaking of bread was a communal meal in which the Lord's death was remembered -- not a priestly ritual. Persecution, not state sponsorship, defined this generation. And the church thrived under pressure.
 
-> And they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers.
+> And they were continuing steadfastly in the teaching of the apostles and in the
+> fellowship, in the breaking of bread and in the prayers.
 >
-> — Acts 2:42 (ESV)
+> — Acts 2:42 (Flow)
 
 #### The Original Pattern: Acts 2:42
 
@@ -86,9 +85,14 @@ Pentecost represents the definitive reversal of Babel within the divine council 
 
 Within a single generation of the apostles' deaths, the church's leadership structure began shifting in ways the New Testament does not authorize. The Apostolic Fathers -- Clement of Rome (c. 96 AD), Ignatius of Antioch (c. 110 AD), and Polycarp of Smyrna (c. 155 AD) -- are the earliest post-apostolic writers whose works survive. They are invaluable witnesses to what the church believed and practiced in the decades after the apostles. But they also document the emergence of innovations, particularly in church governance. The most significant: the elevation of the bishop (episkopos) from a role interchangeable with elder (presbuteros) -- as it is in the NT -- to a distinct, superior office ruling over the elders. Ignatius of Antioch, writing around 110 AD, is the first to insist on the 'monarchical bishop' -- one bishop presiding over each city's church. The Berean question is sharp: did the Fathers preserve the apostolic deposit, or did they begin to build something the apostles never intended?
 
-> This is why I left you in Crete, so that you might put what remained into order, and appoint elders in every town as I directed you -- if anyone is above reproach, the husband of one wife, and his children are believers and not open to the charge of debauchery or insubordination. For an overseer, as God's steward, must be above reproach.
+> For this cause I left you in Crete, that you might set in order the things remaining
+> and appoint elders in every city, as I myself directed you— if anyone is above
+> reproach, a husband of one wife, having children who are faithful, not under
+> accusation of reckless living or unruly. For it is necessary that the overseer be
+> above reproach, as a steward of God, not self-willed, not quick-tempered, not given to
+> wine, not a striker, not greedy of shameful gain,
 >
-> — Titus 1:5-7 (ESV)
+> — Titus 1:5-7 (Flow)
 
 #### Clement of Rome: The Last NT-Style Voice
 
@@ -153,9 +157,11 @@ The shift from elder-led assemblies to bishop-ruled churches did not occur in a 
 
 The second and third centuries forced the church to define itself against powerful challenges. Gnosticism offered an alternative Christianity with secret knowledge, a dualistic worldview, and a lesser creator god. Marcionism rejected the Old Testament entirely and proposed two different gods. Montanism claimed new prophetic revelation that superseded apostolic teaching. Against these threats stood the Apologists -- Justin Martyr (c. 100-165 AD), Irenaeus of Lyon (c. 130-202 AD), and Tertullian of Carthage (c. 155-220 AD) -- who articulated the boundaries of orthodox faith. The creeds that emerged were not innovations but DEFENSIVE statements: boundary markers drawn in response to specific heresies. The 'rule of faith' (regula fidei) -- an early summary of core beliefs -- functioned as the predecessor to the formal creeds of later centuries. The stakes were cosmic: Gnosticism represented the most sophisticated attack on the biblical worldview since Babel, inverting the divine council framework by making the Creator a fallen, ignorant being.
 
-> Beloved, although I was very eager to write to you about our common salvation, I found it necessary to write appealing to you to contend for the faith that was once for all delivered to the saints.
+> Beloved, making all diligence to write to you concerning our common salvation, I had
+> necessity to write to you, exhorting you to contend earnestly for the faith once for
+> all delivered to the saints.
 >
-> — Jude 1:3 (ESV)
+> — Jude 1:3 (Flow)
 
 #### Gnosticism: The Inversion of Creation
 
@@ -224,9 +230,11 @@ Gnosticism represents the most sophisticated theological attack on the divine co
 
 For nearly three centuries, the church existed under the threat and frequent reality of state-sponsored persecution. From Nero's scapegoating of Christians after the Great Fire of Rome (64 AD) through the Diocletianic 'Great Persecution' (303-311 AD), believers faced arrest, torture, confiscation of property, and death for refusing to worship the emperor or the Roman gods. The Greek word martyros -- 'witness' -- came to mean one who witnesses unto death. Tertullian's famous observation held true: the blood of the martyrs was indeed the seed of the church. Persecution purified the community, demonstrated genuine faith to pagan observers, and spread Christianity as scattered believers carried the gospel with them. But persecution also created painful internal questions: what to do with the 'lapsed' (lapsi) -- believers who denied Christ under torture and later sought readmission? The harsh rigorists (Novatian) and the merciful moderates (Cornelius of Rome) clashed over penance and restoration. This debate foreshadowed a deeper question: when the church finally gained POWER under Constantine, would it remember what persecution had taught it?
 
-> Do not fear what you are about to suffer. Behold, the devil is about to throw some of you into prison, that you may be tested, and for ten days you will have tribulation. Be faithful unto death, and I will give you the crown of life.
+> Fear nothing of what you are about to suffer. Behold, the devil is about to cast some
+> of you into prison, that you may be tested, and you will have tribulation ten days. Be
+> faithful unto death, and I will give to you the crown of life.
 >
-> — Revelation 2:10 (ESV)
+> — Revelation 2:10 (Flow)
 
 #### The Waves of Roman Persecution
 
@@ -297,9 +305,11 @@ The Roman Empire was religiously pluralistic but demanded political conformity t
 
 In 313 AD, Constantine and Licinius issued the Edict of Milan, granting Christianity legal toleration throughout the Roman Empire. Within twelve years, Christianity was not merely tolerated but preferred -- and by Theodosius I in 380 AD, it was the ONLY legal religion. This transformation was breathtaking in speed and devastating in its consequences. The church that had survived three centuries of persecution could not survive imperial favor. Buildings modeled on Roman basilicas replaced house churches. Clergy adopted the dress of imperial courtiers. Pagan festivals were 'baptized' into Christian holidays. And the fundamental question Jesus had settled -- 'My kingdom is not of this world' -- was quietly overturned by a church that now wielded the sword of Caesar.
 
-> Jesus answered, 'My kingdom is not of this world. If my kingdom were of this world, my servants would have been fighting, that I might not be delivered over to the Jews. But my kingdom is not from the world.'
+> Jesus answered, "My kingdom is not of this world. If My kingdom were of this world, My
+> officers would be fighting, so that I would not be delivered to the Jews. But now My
+> kingdom is not from here."
 >
-> — John 18:36 (ESV)
+> — John 18:36 (Flow)
 
 #### The Edict of Milan (313 AD) — Toleration Becomes Preference
 
@@ -366,7 +376,7 @@ In 325 AD, Emperor Constantine convened approximately 300 bishops at Nicaea (mod
 
 > In the beginning was the Word, and the Word was with God, and the Word was God.
 >
-> — John 1:1 (ESV)
+> — John 1:1 (Flow)
 
 #### The Arian Crisis — What Was at Stake
 
@@ -437,9 +447,10 @@ The Arian controversy maps directly onto the divine council framework. Arius ess
 
 With Christ's deity established at Nicaea, the next great question was: how do the divine and human natures relate in the one person of Jesus? This question consumed the church for over a century and produced three more ecumenical councils, two major heresies, and a permanent fracture of the church along cultural and linguistic lines. The Council of Ephesus (431 AD) condemned Nestorius and declared Mary 'Theotokos' (God-bearer) -- a title originally meant as a CHRISTOLOGICAL statement that became the foundation for Marian devotion. The Council of Chalcedon (451 AD) produced the definitive formula: Christ is one person in two natures, 'without confusion, without change, without division, without separation.' The Oriental Orthodox churches rejected Chalcedon and separated permanently. The theological precision was real. So was the fragmentation.
 
-> And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.
+> And the Word became flesh and tabernacled among us, and we beheld his glory, glory as
+> of the Only-Begotten from the Father, full of grace and truth.
 >
-> — John 1:14 (ESV)
+> — John 1:14 (Flow)
 
 #### The Council of Ephesus (431 AD) — Nestorius and Theotokos
 
@@ -510,9 +521,10 @@ The Christological debates have a direct divine council dimension. If Christ is 
 
 In 1054 AD, papal legates placed a bull of excommunication on the altar of the Hagia Sophia in Constantinople. Patriarch Michael I Cerularius responded by excommunicating the legates. This mutual excommunication -- never formally resolved until 1965 -- formalized a split that had been widening for centuries. The issues were theological (the Filioque clause), ecclesiological (papal supremacy vs. conciliar authority), liturgical (leavened vs. unleavened bread), and cultural (Latin vs. Greek). But the deepest question was about GOVERNANCE: does the church have one supreme human leader (the Pope), or is it governed by a council of bishops? The New Testament supports neither a papal monarchy nor the specific structures of Eastern Orthodoxy -- but it clearly presents Christ, not any human bishop, as the head of the church.
 
-> For the husband is the head of the wife even as Christ is the head of the church, his body, and is himself its Savior.
+> because a husband is head of the wife, as also Christ is head of the assembly, he
+> himself being savior of the body.
 >
-> — Ephesians 5:23 (ESV)
+> — Ephesians 5:23 (Flow)
 
 #### The Filioque Controversy — One Word That Split the World
 
@@ -582,9 +594,10 @@ The governance dispute between Rome and Constantinople mirrors a cosmic reality 
 
 Matthew 16:18 is the single most contested verse in the history of ecclesiology. 'You are Peter (Petros), and on this rock (petra) I will build my church.' Rome reads this as Jesus appointing Peter as the supreme head of the church with authority passed to his successors. But the Greek text makes a distinction -- Petros (a stone) versus petra (bedrock) -- and the early church fathers were far from unanimous in reading 'the rock' as Peter personally. Many of the greatest patristic voices, including Chrysostom and Augustine, read the petra as Peter's confession of faith. The rest of the New Testament confirms the pattern: Peter is prominent but not supreme, corrected by Paul, presided over by James, and he calls himself simply a 'fellow elder.' The foundation of papal claims deserves careful, honest examination.
 
-> And I tell you, you are Peter, and on this rock I will build my church, and the gates of hell shall not prevail against it.
+> And I also say to you that you are Peter, and upon this rock I will build my assembly,
+> and the gates of Hades shall not prevail against it.
 >
-> — Matthew 16:18 (ESV)
+> — Matthew 16:18 (Flow)
 
 #### The Greek Distinction: Petros vs. Petra
 
@@ -659,9 +672,12 @@ In the divine council framework, there is exactly ONE supreme authority: YHWH, t
 
 In the New Testament, no bishop holds authority over any other bishop. Paul writes TO the church in Rome -- he does not write FROM Rome as a headquarters. The bishop of Rome held no special jurisdictional authority in the first three centuries. The transformation from 'bishop among bishops' to 'supreme pontiff' was a centuries-long accumulation of political advantage, imperial favor, theological assertion, and outright forgery. Rome's prestige grew because it was the imperial capital, because Peter and Paul were martyred there, because its church was wealthy and generous, and because when the Western Empire collapsed, the bishop filled the political vacuum. This is a story of power, not of apostolic institution.
 
-> You know that the rulers of the Gentiles lord it over them, and their great ones exercise authority over them. It shall not be so among you.
+> But Jesus, having called them to himself, said, "You know that the rulers of the
+> nations exercise lordship over them, and the great ones exercise authority over them.
+> It shall not be so among you; but whoever wishes to become great among you shall be
+> your servant,
 >
-> — Matthew 20:25-26 (ESV)
+> — Matthew 20:25-26 (Flow)
 
 #### The New Testament Baseline: No Roman Supremacy
 
@@ -734,9 +750,11 @@ The divine council provides the definitive framework for evaluating hierarchical
 
 The medieval period (roughly 1000-1500 AD) saw the papacy reach its maximum temporal and spiritual power -- and its deepest moral degradation. Popes launched Crusades that killed tens of thousands, established the Inquisition with papal authorization of torture, sold indulgences to finance building projects, presided over a schism that produced two and then three simultaneous 'infallible' popes, and issued the most extreme claim of papal authority ever written (Unam Sanctam). The Borgia popes added personal vice to institutional corruption. The Berean approach is not to revel in scandal but to apply Jesus' own test: 'You will recognize them by their fruits' (Matthew 7:16). The medieval papacy's fruits were power, wealth, violence, and corruption -- the inverse of Christ's teaching.
 
-> Beware of false prophets, who come to you in sheep's clothing but inwardly are ravenous wolves. You will recognize them by their fruits.
+> Beware of the false prophets, who come to you in garments of sheep, but inwardly are
+> ravenous wolves. By their fruits you shall recognize them. Do they gather grapes from
+> thornbushes, or figs from thistles?
 >
-> — Matthew 7:15-16 (ESV)
+> — Matthew 7:15-16 (Flow)
 
 #### The Crusades: Cross Turned Sword (1095-1291)
 
@@ -808,9 +826,10 @@ In the divine council framework, Psalm 82 presents the paradigm of delegated aut
 
 In 1870, the First Vatican Council defined the dogma of papal infallibility in Pastor Aeternus: when the Pope speaks 'ex cathedra' (from the chair) on matters of faith and morals, he is preserved from error by divine assistance. This was NOT an ancient doctrine. It was debated, opposed by a significant minority of bishops at the council, and has been formally invoked exactly once -- for the Assumption of Mary in 1950, a doctrine with no scriptural basis. The historical record shows popes who contradicted each other, at least one pope formally condemned as a heretic by an ecumenical council, and the 'first pope' himself publicly corrected by Paul on a matter of faith and practice. The Berean model -- testing everything against Scripture -- is the New Testament's answer to all claims of human infallibility.
 
-> Let God be true though every one were a liar.
+> May it never be! But let God be true, and every man a liar, as it has been written:
+> "That You may be justified in Your words, and shall prevail when You are judged."
 >
-> — Romans 3:4 (ESV)
+> — Romans 3:4 (Flow)
 
 #### Vatican I: How Infallibility Was Defined (1870)
 
@@ -887,9 +906,9 @@ The claim of papal infallibility represents the ultimate collision with the divi
 
 On October 31, 1517, an Augustinian monk named Martin Luther nailed ninety-five propositions to the door of the Castle Church in Wittenberg, Saxony. The immediate target was the sale of indulgences -- the practice of purchasing reduction of time in purgatory for oneself or the dead. But behind the indulgence controversy lay a deeper question: by what authority does the church define salvation? Luther's answer, forged through years of agonized study of Paul's epistles, would shatter the medieval consensus and reshape the Western world. Justification is by grace alone, through faith alone, in Christ alone, as revealed in Scripture alone, to the glory of God alone. Five propositions -- five Solas -- against fifteen centuries of accumulated tradition. The Reformation had begun.
 
-> For we hold that one is justified by faith apart from works of the law.
+> For we reckon that a man is justified by faith, apart from works of law.
 >
-> — Romans 3:28 (ESV)
+> — Romans 3:28 (Flow)
 
 #### The Tower Experience — Romans 1:17 Breaks Through
 
@@ -956,9 +975,12 @@ The Reformation recovered the authority of Scripture over human traditions -- a 
 
 The Protestant Reformation demanded a response, and the Roman Catholic Church delivered one at the Council of Trent (1545-1563). Over twenty-five sessions spanning eighteen years, Trent addressed real abuses -- simony, absentee bishops, clerical ignorance -- and defined Catholic doctrine with a precision the medieval church had never achieved. But on the central questions the Reformers raised -- the authority of Scripture, the nature of justification, the role of works in salvation -- Trent drew the line and doubled down. Scripture and Tradition were declared co-equal. Justification was defined as a process involving faith, works, and sacraments. And anyone who taught sola fide was officially cursed: 'let him be anathema.' The Counter-Reformation was not merely defensive; it launched the Jesuits, ignited missionary expansion, and produced genuine reform. But it also triggered the Wars of Religion that would devastate Europe for over a century.
 
-> But even if we or an angel from heaven should preach to you a gospel contrary to the one we preached to you, let him be accursed. As we have said before, so now I say again: If anyone is preaching to you a gospel contrary to the one you received, let him be accursed.
+> But even if we or an angel out of heaven should proclaim a gospel to you contrary to
+> what we proclaimed to you, let him be accursed. As we have said before, and now again
+> I say: if anyone proclaims a gospel to you contrary to what you received, let him be
+> accursed.
 >
-> — Galatians 1:8-9 (ESV)
+> — Galatians 1:8-9 (Flow)
 
 #### The Council of Trent — Rome Defines Itself
 
@@ -1021,9 +1043,11 @@ The Counter-Reformation reveals a pattern as old as Eden: the institutional medi
 
 The Reformation is five hundred years old, but its questions are not settled. The denominational landscape it created -- hundreds of Protestant traditions alongside Roman Catholicism and Eastern Orthodoxy -- is messy, fragmented, and occasionally embarrassing. But the alternative -- a single institution with unchecked doctrinal authority -- produced the very abuses the Reformation corrected. The Reformation's greatest legacy is the Bible in the hands of common people: Tyndale's English translation (for which he was executed), Luther's German Bible, and ultimately the King James Version (1611) that shaped the English-speaking world. But the Reformation is also unfinished. The Reformers recovered justification by faith and Scripture's authority -- but they did not recover everything. The divine council worldview, the Second Temple context for reading the New Testament, and the cosmic scope of Christ's victory over the principalities and powers -- these still await full integration into the church's theology.
 
-> Now these Jews were more noble than those in Thessalonica; they received the word with all eagerness, examining the Scriptures daily to see if these things were so.
+> Now these were more noble-minded than those in Thessalonica, who received the word
+> with all eagerness, examining the Scriptures daily to see whether these things were
+> so.
 >
-> — Acts 17:11 (ESV)
+> — Acts 17:11 (Flow)
 
 #### The Denominational Explosion — Failure or Feature?
 

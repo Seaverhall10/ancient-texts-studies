@@ -5,8 +5,6 @@ description: "Trace the genealogical seed line from Adam through Seth, Noah, Abr
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×8. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Trace the genealogical seed line from Adam through Seth, Noah, Abraham, Judah, David, and the exile to Jesus — every link in the chain of Genesis 3:15
 
 This study draws primarily from canonical Old and New Testament genealogical texts — Genesis 5, 10-11, 25, 29-30, 35, 38, 46; Ruth 4; 1 Chronicles 1-3; Matthew 1; Luke 3; Galatians 3:16. Supporting evidence from Dead Sea Scrolls, Second Temple Jewish literature, and ANE parallels provides historical context only.
@@ -19,9 +17,10 @@ This study draws primarily from canonical Old and New Testament genealogical tex
 
 The seed war begins in Genesis 3:15 when God declares enmity between the seed of the woman and the seed of the serpent. Cain — the firstborn — murders Abel, the righteous one, and the seed line appears to die in its first generation. But Eve bears another son: 'God has appointed (shith) for me another seed (zera) instead of Abel, for Cain killed him' (Gen 4:25). Seth is not just a replacement child — he is the divinely appointed continuation of the messianic seed line. Genesis 4 and 5 present two parallel genealogies: Cain's line (4:17-24), which ends in Lamech's boast of escalating violence, and Seth's line (5:1-32), which carries the image of God (5:3) through ten generations to Noah. The names in Seth's genealogy encode a message when read sequentially: Adam (man), Seth (appointed), Enosh (mortal), Kenan (sorrow), Mahalalel (the blessed God), Jared (shall come down), Enoch (teaching), Methuselah (his death shall bring), Lamech (the despairing), Noah (rest/comfort). Read together: 'Man is appointed mortal sorrow, but the blessed God shall come down teaching that his death shall bring the despairing rest.' The genealogy itself is a gospel message hidden in Hebrew names — the entire plan of redemption encoded in the seed line's first ten generations.
 
-> And Adam knew his wife again, and she bore a son and called his name Seth, for she said, 'God has appointed for me another offspring instead of Abel, for Cain killed him.'
+> Adam knew his wife again, and she gave birth to a son and named him Seth, for she
+> said, "God has appointed for me another seed in place of Abel, since Cain killed him."
 >
-> — Genesis 4:25 (ESV)
+> — Genesis 4:25 (Flow)
 
 #### The Protoevangelium — Genesis 3:15 as Thesis Statement
 
@@ -85,9 +84,10 @@ The seed war of Genesis 3:15 is fundamentally a divine council conflict. The nac
 
 Genesis 6:1-4 describes the most severe threat to the seed line before the cross: the sons of God (b'nei ha-elohim) — divine beings from the heavenly council — take human women and produce the Nephilim. This is the second rebellion (Law #15), and its purpose is to corrupt the human bloodline so thoroughly that the promised seed of Genesis 3:15 cannot arrive. Noah is described as tamim ('blameless, complete, without defect') in his generations (Gen 6:9) — a term used for sacrificial animals without blemish, suggesting his genealogical line was uncorrupted. God preserves Noah and his family through the flood, and the seed line continues through Shem. The post-flood genealogy of Genesis 11:10-26 narrows the line from Shem to Abram — ten generations mirroring the ten generations from Adam to Noah in Genesis 5. The Table of Nations in Genesis 10 shows the branching of humanity into seventy nations; Genesis 11 shows the narrowing of the seed line to one family. The seed line runs through Shem ('name, renown') — the son whose line carries God's name forward through history.
 
-> These are the generations of Noah. Noah was a righteous man, blameless in his generation. Noah walked with God.
+> These are the generations of Noah. Noah was a righteous man, blameless among his
+> generation. Noah walked with God.
 >
-> — Genesis 6:9 (ESV)
+> — Genesis 6:9 (Flow)
 
 #### The Watcher Rebellion — An Assault on the Seed Line (Gen 6:1-4)
 
@@ -146,9 +146,12 @@ The Genesis 6:1-4 crisis is a divine council rebellion — the second of three i
 
 God calls Abram out of Ur and makes a triple promise: land, seed (zera), and blessing to all nations (Gen 12:1-3). The seed promise is now covenantal — ratified with blood in Genesis 15, marked with circumcision in Genesis 17, and tested on Mount Moriah in Genesis 22. The seed line faces its first test of election: Isaac, not Ishmael. Ishmael is the son of human effort (Hagar, Sarah's plan); Isaac is the son of divine promise (born to a 90-year-old barren woman). The pattern repeats in the next generation: Jacob, not Esau. Before the twins are born, God declares 'the older shall serve the younger' (Gen 25:23) — election before merit, promise before performance. This pattern of divine reversal runs through the entire seed line: Abel over Cain, Isaac over Ishmael, Jacob over Esau, Judah and Joseph over Reuben, Ephraim over Manasseh, David over his older brothers. God consistently bypasses primogeniture to demonstrate that the seed line is sustained by grace, not by human power or natural right. The twelve sons of Jacob become the twelve tribes of Israel — but the seed line will narrow further still.
 
-> And I will make of you a great nation, and I will bless you and make your name great, so that you will be a blessing. I will bless those who bless you, and him who dishonors you I will curse, and in you all the families of the earth shall be blessed.
+> I will make you into a great nation, and I will bless you; I will make your name
+> great, and you will be a blessing. I will bless those who bless you, and whoever
+> curses you I will curse; and all the families of the earth will be blessed through
+> you."
 >
-> — Genesis 12:2-3 (ESV)
+> — Genesis 12:2-3 (Flow)
 
 #### The Call of Abraham — From Curse to Blessing (Gen 12:1-3)
 
@@ -215,9 +218,10 @@ The Abrahamic covenant exists against the backdrop of the Babel rebellion — th
 
 Jacob has twelve sons, but the seed line narrows to one tribe. Reuben, the firstborn, forfeits his position by sleeping with Bilhah (Gen 35:22, 49:3-4). Simeon and Levi are disqualified by violence (Gen 34, 49:5-7). Judah — the FOURTH son — receives the scepter. Genesis 49:10 declares: 'The scepter (shevet) shall not depart from Judah, nor the ruler's staff (mehoqeq) from between his feet, until Shiloh comes, and to him shall be the obedience of the peoples.' This is the first explicit messianic prophecy tied to a specific tribe. But before Judah receives this oracle, Genesis 38 tells the most scandalous story in the seed line. Judah marries a Canaanite woman. His sons Er and Onan die. He refuses to give his third son Shelah to Tamar as required by levirate duty. Tamar disguises herself as a prostitute, becomes pregnant by Judah, and produces Perez — the son through whom the seed line continues to David (Ruth 4:18-22). Judah's verdict on Tamar — 'She is more righteous than I' (38:26) — is a confession that the seed line advances through unlikely, scandalous means. Matthew includes Tamar in Jesus' genealogy (Matt 1:3) alongside Rahab, Ruth, and Bathsheba — four women, all outsiders, all reminders that the bloodline is sustained by grace, not respectability.
 
-> The scepter shall not depart from Judah, nor the ruler's staff from between his feet, until Shiloh comes, and to him shall be the obedience of the peoples.
+> The scepter will not depart from Judah, nor the ruler’s staff from between his feet,
+> until he to whom it belongs comes and the obedience of the nations is his.
 >
-> — Genesis 49:10 (ESV)
+> — Genesis 49:10 (Flow)
 
 #### Why Judah, Not Joseph? — Scepter and Birthright Split
 
@@ -281,9 +285,12 @@ The narrowing of the seed line to Judah has divine council implications. The sce
 
 The seed line arrives at its most critical junction: David ben Jesse. But first it passes through Ruth — a Moabitess, a foreigner from a cursed nation (Deut 23:3), who attaches herself to Israel through covenant loyalty (hesed) and becomes the great-grandmother of the king. The Ruth narrative introduces the go'el (kinsman redeemer) theology: Boaz redeems Ruth's inheritance, marries her, and produces Obed — 'a son has been born to Naomi' (Ruth 4:17), continuing the seed line through levirate-like obligation. David himself is the ultimate reversal figure: the youngest of eight sons, a shepherd, anointed (mashach) by Samuel while his older brothers are passed over (1 Sam 16:10-12). In 2 Samuel 7, God makes the Davidic covenant — the seed promise now has a THRONE: 'I will raise up your seed (zera) after you... I will establish the throne of his kingdom forever' (7:12-13). The word zera echoes Genesis 3:15, 12:7, 22:18. The seed of the woman, the seed of Abraham, is now the seed of David, and it sits on an everlasting throne. But David's line immediately begins to fracture: adultery with Bathsheba, murder of Uriah, Absalom's rebellion, civil war. The covenant survives because it is unconditional — God's promise, not David's performance.
 
-> When your days are fulfilled and you lie down with your fathers, I will raise up your offspring after you, who shall come from your body, and I will establish his kingdom. He shall build a house for my name, and I will establish the throne of his kingdom forever.
+> When your days are fulfilled and you lie down with your fathers, I will raise up your
+> seed after you, who will come forth from your body, and I will establish his kingdom.
+> He shall build a house for My name, and I will establish the throne of his kingdom
+> forever.
 >
-> — 2 Samuel 7:12-13 (ESV)
+> — 2 Samuel 7:12-13 (Flow)
 
 #### Ruth the Moabitess — A Foreigner in the Seed Line
 
@@ -347,9 +354,11 @@ The Davidic covenant in 2 Samuel 7 has direct divine council implications. God p
 
 In 586 BC, the unthinkable happens. Nebuchadnezzar destroys Jerusalem, burns the temple, and carries the Davidic king Zedekiah into captivity after killing his sons before his eyes (2 Kings 25:7). The Davidic throne — the throne God promised would last 'forever' (2 Sam 7:13, 16) — is empty. The seed line appears broken. Making matters worse, Jehoiachin (also called Jeconiah/Coniah) receives a devastating curse from Jeremiah: 'Write this man down as childless... for none of his seed (zera) shall succeed in sitting on the throne of David' (Jer 22:30). The royal seed line runs through Jehoiachin (1 Chr 3:17-19, Matt 1:11-12), and his descendants are cursed from the throne. How can the Davidic promise survive? The genealogy continues through Zerubbabel — Jehoiachin's grandson who returns from exile as governor (not king) and rebuilds the temple (Ezra 3:2, Hag 1:1). But no Davidic king sits on the throne for over five centuries — from 586 BC to Jesus. The Chronicler, writing after the exile, opens with the longest genealogy in the Bible (1 Chr 1-9): from Adam to the post-exilic community. The purpose is clear — to PROVE the seed line survived. The genealogy is the receipt showing that God's promise, though delayed, is not dead.
 
-> Thus says the LORD: 'Write this man down as childless, a man who shall not succeed in his days, for none of his offspring shall succeed in sitting on the throne of David and ruling again in Judah.'
+> Thus says YHWH: Write this man down as childless, a man who shall not prosper in his
+> days, for no man of his offspring shall prosper, sitting on the throne of David and
+> ruling again in Judah.
 >
-> — Jeremiah 22:30 (ESV)
+> — Jeremiah 22:30 (Flow)
 
 #### 586 BC — The Throne Falls
 
@@ -410,9 +419,9 @@ The exile represents a moment of apparent defeat in the cosmic conflict between 
 
 The New Testament opens with a genealogy — Matthew 1:1-17. This is not accidental. The first word of the New Testament is biblos geneseos ('book of the genesis/origin'), deliberately echoing the toledot formulas of Genesis. Matthew presents forty-two generations from Abraham to Jesus structured in three groups of fourteen — a gematria encoding of David's name (dalet-vav-dalet = 4+6+4 = 14). The genealogy traces the LEGAL line through Joseph: Abraham → Isaac → Jacob → Judah → Perez → David → Solomon → Jehoiachin → Joseph → Jesus. This establishes Jesus' legal right to David's throne through his adoptive father. Luke 3:23-38 provides a second genealogy running in reverse — from Jesus back to 'Adam, the son of God.' Luke's line diverges from Matthew's at David: where Matthew follows Solomon (the royal line), Luke follows Nathan (another son of David). The traditional and most satisfying explanation is that Luke traces Mary's biological ancestry, with Joseph named as legal representative. The two genealogies together solve the Jehoiachin curse: Jesus inherits the throne legally through Joseph's Solomonic line but is biologically descended from David through Mary's Nathanite line — untouched by the curse of Jeremiah 22:30. The virgin birth is the hinge: Joseph is the legal father (throne right), Mary is the biological mother (curse bypass). This is not a workaround — it is precision engineering across two thousand years of genealogy.
 
-> The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.
+> The book of the genesis of Jesus Christ, Son of David, Son of Abraham.
 >
-> — Matthew 1:1 (ESV)
+> — Matthew 1:1 (Flow)
 
 #### Matthew's Genealogy — The Legal Line and the Number of David
 
@@ -476,9 +485,10 @@ The two genealogies present Jesus as the convergence point of the entire seed li
 
 The entire seed line — from Genesis 3:15 through every genealogy, every threat, every preservation — converges on one verse: Galatians 3:16. 'Now the promises were made to Abraham and to his seed. It does not say "seeds," referring to many, but referring to one, "and to your seed," who is Christ.' Paul reads the singular zera of the Old Testament as pointing to ONE person throughout. The seed of the woman (Gen 3:15), the seed of Abraham (Gen 22:18), the seed of Judah (Gen 49:10), the seed of David (2 Sam 7:12) — one seed, one person, one fulfillment. Jesus is the terminus of the genealogy and the beginning of a new humanity. Revelation 22:16 captures the paradox: 'I am the root and the descendant of David, the bright morning star.' Jesus is both the root (the pre-existent Word who was before David) and the descendant (the incarnate son who came after David). He is the source of the tree AND the fruit of the tree. The seed line is complete. The war declared in Genesis 3:15 — between the seed of the woman and the seed of the serpent — reaches its climax at the cross, where the serpent strikes the heel (death) and the seed crushes the head (resurrection). Four thousand years of genealogy, and every name was pointing here.
 
-> Now the promises were made to Abraham and to his offspring. It does not say, 'And to offsprings,' referring to many, but referring to one, 'And to your offspring,' who is Christ.
+> Now to Abraham were the promises spoken, and to his seed. He does not say, "And to
+> seeds," as concerning many, but as concerning one: "And to your seed," who is Christ.
 >
-> — Galatians 3:16 (ESV)
+> — Galatians 3:16 (Flow)
 
 #### Galatians 3:16 — One Seed, One Person
 

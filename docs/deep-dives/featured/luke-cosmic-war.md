@@ -5,8 +5,6 @@ description: "Jesus sent exactly 72 disciples — the number of nations from Gen
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×4. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Jesus sent exactly 72 disciples — the number of nations from Genesis 10. This was the Great Commission in miniature: reclaiming the nations assigned to corrupt divine beings at Babel.
 
 ### 4. The Temptation — Three Rebellions Echoed, One Son Unmoved {#luke-4-temptation}
@@ -15,9 +13,12 @@ Jesus sent exactly 72 disciples — the number of nations from Genesis 10. This 
 
 Luke's Temptation narrative is not a morality story about resisting personal sin. It is a cosmic confrontation between the Last Adam and the adversary who has held the nations in his grip since Babel. <span class="tag tag-a">[A]</span> Satan explicitly claims authority over all the kingdoms of the world: 'it has been delivered to me' (4:6, emoi paradedotai) — passive voice implying the Father himself allotted this authority at the Babel disinheritance of Deuteronomy 32:8-9. <span class="tag tag-a">[A]</span> Each of the three temptations structurally echoes one of the Three Rebellions: the bread-from-stones temptation echoes Eden (provision outside God's mandate), the kingdoms temptation echoes Babel (territorial authority over the nations), and the Temple pinnacle temptation echoes the Watchers (twisting divine speech to leverage heavenly power for earthly advantage). <span class="tag tag-b">[B]</span> Jesus defeats all three by quoting Deuteronomy — the very covenantal document that describes the Babel disinheritance. Luke's closing note is ominous: the devil 'departed from him until an opportune time' (4:13, achri kairou) — kairos signals a divinely appointed moment: the Cross.
 
-> And the devil took him up and showed him all the kingdoms of the world in a moment of time, and said to him, 'To you I will give all this authority and their glory, for it has been delivered to me, and I give it to whom I will.'
+> And having led him up, he showed him all the kingdoms of the inhabited world in a
+> moment of time. And the devil said to him, "To you I will give this authority, all of
+> it, and the glory of them, for it has been delivered to me, and to whomever I wish I
+> give it.
 >
-> — Luke 4:5-6 (ESV)
+> — Luke 4:5-6 (Flow)
 
 #### Full of the Spirit — The Wilderness as Cosmic Battlefield (4:1-2)
 
@@ -102,9 +103,11 @@ Luke 4:5-6 is the most explicit statement of the Deuteronomy 32 worldview in the
 
 Luke 10:1 records Jesus appointing seventy-two (or seventy) disciples and sending them out 'two by two before his face into every town and place where he himself was about to go.' <span class="tag tag-a">[A]</span> The number corresponds to the Table of Nations in Genesis 10 (seventy nations in the MT, seventy-two in the LXX) — the same nations assigned to the sons of God at Babel per Deuteronomy 32:8-9. <span class="tag tag-b">[B]</span> This mission is not a training exercise before the Great Commission — it IS the Great Commission in miniature: the systematic reclamation of the Babel-assigned nations, one city at a time. <span class="tag tag-a">[A]</span> The harvest language (10:2) draws on Isaiah 27:12 and Joel 3:13, framing the mission in eschatological terms. <span class="tag tag-b">[B]</span> The authority given to the 72 matches the authority Satan claimed in 4:6 — the same exousia is being reassigned. <span class="tag tag-c">[C]</span> Luke's use of Deuteronomy 32 language throughout this section deliberately echoes the Babel disinheritance narrative, marking Jesus' mission as the third rebellion's reversal.
 
-> And he said to them, 'The harvest is plentiful, but the laborers are few. Therefore pray earnestly to the Lord of the harvest to send out laborers into his harvest.'
+> And he was saying to them, "The harvest indeed is plentiful, but the workers are few;
+> beseech therefore the Lord of the harvest that he might send out workers into his
+> harvest."
 >
-> — Luke 10:2 (ESV)
+> — Luke 10:2 (Flow)
 
 #### Seventy-Two: The Number That Reads Like a Code (10:1)
 
@@ -182,9 +185,9 @@ The sending of the 72 is the most explicit anti-Babel action in the Synoptic Gos
 
 This insert provides the theological architecture underlying the mission of the 72: the Deuteronomy 32 worldview, the Table of Nations, and the divine council framework that makes Luke 10:1-24 intelligible as cosmic warfare rather than missional strategy. <span class="tag tag-a">[A]</span> Deuteronomy 32:8-9 (DSS/LXX) records that YHWH allotted the seventy nations to the sons of God at Babel. <span class="tag tag-a">[A]</span> Psalm 82 records the indictment of these divine beings for corrupt governance. <span class="tag tag-b">[B]</span> The 72 disciples are sent into precisely these territories with authority that overrides the corrupt divine governance. <span class="tag tag-a">[A]</span> Ephesians 3:10 confirms that the ekklesia's continued existence is itself a proclamation to the divine council powers that their authority is ending.
 
-> Arise, O God, judge the earth; for you shall inherit all the nations!
+> Arise, O God, judge the earth! For it is You who possesses all the nations.
 >
-> — Psalm 82:8 (ESV)
+> — Psalm 82:8 (Flow)
 
 #### The Deuteronomy 32 Worldview: The Foundation of the 72 Mission
 
@@ -253,9 +256,11 @@ This insert presents the theological architecture that makes Luke 10:1-24 intell
 
 The return of the 72 produces one of the most theologically dense exchanges in the Gospels. The disciples report that demons submitted to them in Jesus' name (10:17); Jesus responds that he watched Satan fall from heaven like lightning (10:18). <span class="tag tag-a">[A]</span> This is not a reference to Satan's original pre-Eden fall — the context is the present-tense mission: the demons' submission on the ground is triggering Satan's positional fall from heaven. <span class="tag tag-b">[B]</span> The connection to the Cross is explicit: what begins in Luke 10:18 reaches its cosmic climax at Golgotha (Colossians 2:15) and its revelation at Revelation 12:7-12. <span class="tag tag-a">[A]</span> Luke 10:19-20 grants the 72 authority over all the enemy's forces — serpent and scorpion language directly echoing Genesis 3:15 — while redirecting their joy to the greater reality of having their names written in heaven. <span class="tag tag-b">[B]</span> The heavenly book of life / divine council register is the ANE concept of the Tablet of Destinies, now applied to the community of the reclaimed.
 
-> And he said to them, 'I saw Satan fall like lightning from heaven. Behold, I have given you authority to tread on serpents and scorpions, and over all the power of the enemy, and nothing shall hurt you.'
+> And he said to them, "I was beholding Satan having fallen as lightning from heaven.
+> Behold, I have given to you the authority to tread upon serpents and scorpions, and
+> over all the power of the enemy, and nothing shall by any means harm you.
 >
-> — Luke 10:18-19 (ESV)
+> — Luke 10:18-19 (Flow)
 
 #### The Return: Demons Submit, Satan Falls (10:17-18)
 

@@ -5,8 +5,6 @@ description: "The covenant lawsuit framework — how prophets functioned as roya
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×9. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 The covenant lawsuit framework — how prophets functioned as royal messengers from YHWH's divine council, prosecuting Israel for covenant breach
 
 ## Part I: The Covenant Lawsuit Framework {#riv-framework}
@@ -17,9 +15,12 @@ The covenant lawsuit framework — how prophets functioned as royal messengers f
 
 The riv (also transliterated rib) is the covenant lawsuit -- the foundational genre of Hebrew prophecy that modern readers almost universally miss. The pattern follows a precise legal structure borrowed from Ancient Near Eastern suzerainty treaty enforcement: (1) summons of witnesses, typically heaven and earth (Deut 4:26, 30:19, 32:1; Isa 1:2; Mic 6:1-2); (2) historical prologue recounting YHWH's faithfulness; (3) indictment listing specific covenant violations; (4) verdict of guilt; (5) sentence -- the curses from Deuteronomy 28. <span class="tag tag-a">[A]</span> Micah 6:1-8 provides the clearest single example: YHWH summons the mountains as witnesses (6:1-2), recounts his saving acts from Egypt to Canaan (6:3-5), rejects ritual substitutes for obedience (6:6-7), and delivers the covenant demand: justice, mercy, and humble walk with God (6:8). <span class="tag tag-b">[B]</span> Once this pattern is recognized, every prophetic book transforms from vague spiritual poetry into a precise legal proceeding. The prophets are not inspired commentators -- they are prosecuting attorneys dispatched from YHWH's court.
 
-> Hear what the LORD says: Arise, plead your case before the mountains, and let the hills hear your voice. Hear, you mountains, the indictment of the LORD, and you enduring foundations of the earth, for the LORD has an indictment against his people, and he will contend with Israel.
+> Hear now what YHWH is saying: Arise, contend before the mountains, and let the hills
+> hear your voice. Hear, O mountains, the controversy (riv) of YHWH, and you enduring
+> foundations of the earth; for YHWH has a controversy with His people, and with Israel
+> He will contend.
 >
-> — Micah 6:1-2 (ESV)
+> — Micah 6:1-2 (Flow)
 
 #### The Five-Part Structure of the Covenant Lawsuit
 
@@ -82,9 +83,12 @@ The riv is fundamentally a divine council action. The prophets do not speak on t
 
 <span class="tag tag-a">[A]</span> The Hebrew prophets did not simply 'feel called' to speak -- they were formally commissioned in YHWH's divine council. 1 Kings 22:19-23 provides the clearest narrative: Micaiah ben Imlah sees YHWH seated on his throne with the entire host of heaven standing on his right and left. YHWH asks the council 'Who will persuade Ahab?' and a spirit volunteers, receiving explicit authorization before being dispatched. Isaiah 6:1-8 shows the same commissioning: the prophet sees YHWH's throne, hears the seraphim, is cleansed, and then responds to 'Whom shall I send, and who will go for us?' -- the plural 'us' addressing the council. <span class="tag tag-a">[A]</span> Amos 3:7 states the principle: 'The Lord YHWH does nothing without revealing his sod (secret/council) to his servants the prophets.' <span class="tag tag-b">[B]</span> The word sod carries both meanings -- the prophet is admitted to YHWH's privy council and receives the council's secret deliberation. Jeremiah 23:18, 22 draws the line between true and false prophets: 'Who among them has stood in the council (sod) of YHWH?' False prophets have not been to the throne room.
 
-> I saw the LORD sitting on his throne, and all the host of heaven standing beside him on his right hand and on his left. And the LORD said, 'Who will entice Ahab, that he may go up and fall at Ramoth-gilead?'
+> And Micaiah said, "Therefore hear the word of YHWH: I saw YHWH sitting on His throne,
+> and all the host of heaven standing by Him on His right and on His left. And YHWH
+> said, 'Who will entice Ahab to go up and fall at Ramoth-gilead?' And one said this
+> while another said that.
 >
-> — 1 Kings 22:19-20 (ESV)
+> — 1 Kings 22:19-20 (Flow)
 
 #### 1 Kings 22:19-23 -- The Council Deliberates, the Prophet Reports
 
@@ -148,9 +152,11 @@ This chapter is the divine council chapter. The entire prophetic office is a div
 
 <span class="tag tag-a">[A]</span> The prophets do not prosecute Israel for generic sinfulness -- they prosecute specific violations of the Sinai covenant. This covenant follows the structure of ANE suzerainty treaties: preamble identifying the great king (Exod 20:2a -- 'I am YHWH your God'), historical prologue recounting past benefits (Exod 20:2b -- 'who brought you out of the land of Egypt'), stipulations (the Decalogue and case law), witnesses (heaven and earth, Deut 4:26), deposit and reading instructions (Deut 31:9-13), and blessings/curses (Deut 28, Lev 26). <span class="tag tag-c">[C]</span> The Hittite suzerainty treaties of the 14th-13th centuries BC follow this identical six-part structure, and the parallels are too precise to be coincidental. <span class="tag tag-a">[A]</span> Deuteronomy 28 is the curse list that every prophet invokes: famine (28:23-24), plague (28:21-22), military defeat (28:25), siege (28:52-57), exile (28:63-68). When Isaiah, Jeremiah, Ezekiel, and the Twelve pronounce judgment, they are not inventing penalties -- they are activating the pre-agreed consequences of treaty violation. The prophet is the attorney; YHWH is plaintiff, judge, and king; and the penalty schedule was signed at Sinai.
 
-> But if you will not obey the voice of the LORD your God or be careful to do all his commandments and his statutes that I command you today, then all these curses shall come upon you and overtake you.
+> But it shall come about, if you do not obey the voice of YHWH your God, to be careful
+> to do all His commandments and His statutes which I am commanding you today, that all
+> these curses shall come upon you and overtake you:
 >
-> — Deuteronomy 28:15 (ESV)
+> — Deuteronomy 28:15 (Flow)
 
 #### The Suzerainty Treaty Pattern -- What Ancient Treaties Looked Like
 
@@ -216,9 +222,10 @@ The Sinai covenant itself is a divine council event. Exodus 19:16-20 describes t
 
 <span class="tag tag-a">[A]</span> Isaiah opens with the most classic riv in the prophetic corpus: 'Hear, O heavens, and give ear, O earth; for the LORD has spoken: Children have I reared and brought up, but they have rebelled against me' (1:2). Heaven and earth are summoned as covenant witnesses, the historical prologue recalls YHWH's parental faithfulness, and the indictment is devastating -- Israel does not even know its master, falling below the intelligence of an ox (1:3). <span class="tag tag-a">[A]</span> Isaiah 5:1-7, the Song of the Vineyard, is a covenant lawsuit disguised as a love song: YHWH invested everything in his vineyard (Israel), but it produced wild grapes. The verdict: the hedge is removed, the vineyard is trampled. <span class="tag tag-a">[A]</span> Isaiah's commissioning in chapter 6 is his courtroom appointment -- he sees YHWH's throne, is cleansed, and volunteers when the council asks 'Who will go for us?' <span class="tag tag-b">[B]</span> Yet Isaiah's prosecution contains something no mere attorney would include: the Servant Songs (42, 49, 50, 52-53), announcing that YHWH's own Servant will accomplish what Israel could not. The prosecutor carries a pardon in his briefcase.
 
-> Hear, O heavens, and give ear, O earth; for the LORD has spoken: “Children have I reared and brought up, but they have rebelled against me.”
+> Hear, O heavens, and give ear, O earth, for YHWH has spoken: "Children I have reared
+> and brought up, but they have rebelled against Me.
 >
-> — Isaiah 1:2 (ESV)
+> — Isaiah 1:2 (Flow)
 
 #### Isaiah 1:2-4 -- The Classic Riv Opening
 
@@ -282,9 +289,11 @@ Isaiah 6 is the prophet's entry into the divine council. The seraphim (burning o
 
 <span class="tag tag-a">[A]</span> Jeremiah's riv is the most emotionally raw in the prophetic corpus. In Jeremiah 2:4-13, YHWH asks: 'What wrong did your fathers find in me that they went far from me?' (2:5). The question is devastating -- the plaintiff is not accusing coldly but asking with genuine bewilderment how his covenant partner could betray him. The indictment peaks in 2:13: 'My people have committed two evils: they have forsaken me, the fountain of living waters, and hewed out cisterns for themselves, broken cisterns that can hold no water.' Two charges: abandoning the source and replacing it with something that does not work. <span class="tag tag-a">[A]</span> Jeremiah 11:1-13 is explicit covenant prosecution: 'Hear the words of this covenant... Cursed be the man who does not hear the words of this covenant' -- YHWH directs Jeremiah to read the treaty and invoke its curses. <span class="tag tag-a">[A]</span> Yet Jeremiah also delivers the new covenant promise (31:31-34): Torah written on hearts, not stone. <span class="tag tag-b">[B]</span> And the prophet himself is the most reluctant prosecutor in Scripture -- he did not want the job (1:6), he raged against it (20:7-18), and he wept over the very judgment he was required to announce.
 
-> for my people have committed two evils: they have forsaken me, the fountain of living waters, and hewed out cisterns for themselves, broken cisterns that can hold no water.
+> For my people have committed two evils: they have forsaken me, the fountain of living
+> waters (mayim chayyim), and hewed out for themselves cisterns, broken cisterns that
+> cannot hold water.
 >
-> — Jeremiah 2:13 (ESV)
+> — Jeremiah 2:13 (Flow)
 
 #### Jeremiah 2:4-13 -- 'What Wrong Did Your Fathers Find in Me?'
 
@@ -348,9 +357,10 @@ Jeremiah's divine council connection is most explicit in 23:18-22, where he dist
 
 <span class="tag tag-a">[A]</span> Ezekiel prosecutes from exile, and his riv is the most visual in the prophetic corpus. His opening vision (chapter 1) is the most detailed merkavah (divine throne-chariot) description in Scripture: four living creatures (chayyot), each with four faces (human, lion, ox, eagle), wheels within wheels (ophannim), eyes everywhere, and above it all, 'the likeness of the glory (kavod) of YHWH' seated on a sapphire throne. This is the divine council's mobile command center. <span class="tag tag-a">[A]</span> In chapters 10-11, the kavod departs the temple in stages -- from the cherubim to the threshold (10:4), to the east gate (10:18-19), to the Mount of Olives (11:23). This is not metaphor -- it is the visible enactment of covenant breach. YHWH's presence leaves because the treaty has been so thoroughly violated that the suzerain withdraws from the vassal's territory. <span class="tag tag-a">[A]</span> Ezekiel 37, the valley of dry bones, reverses the verdict: dead Israel will live again. <span class="tag tag-a">[A]</span> And in 43:1-5, the kavod returns to the new temple from the east -- the same direction it left. <span class="tag tag-b">[B]</span> Ezekiel's entire book is a riv told in visions: prosecution (1-24), judgment on the nations (25-32), and restoration (33-48).
 
-> Then the glory of the LORD went out from the threshold of the house, and stood over the cherubim.
+> Then the glory (kavod) of YHWH went out from the threshold of the house and stood over
+> the cherubim.
 >
-> — Ezekiel 10:18 (ESV)
+> — Ezekiel 10:18 (Flow)
 
 #### The Merkavah Vision (Chapter 1) -- The Divine Throne-Chariot
 
@@ -417,9 +427,10 @@ Ezekiel's merkavah is the divine council made visible. The four chayyot are thro
 
 <span class="tag tag-a">[A]</span> The Book of the Twelve is not twelve minor books -- it is one major prosecution. Evidence from Qumran (4QXIIa) shows the Twelve copied on a single scroll, and Sirach 49:10 treats them as a unified group. <span class="tag tag-b">[B]</span> The progression is deliberate. Hosea opens with the most visceral covenant metaphor: YHWH as a husband whose wife has committed adultery. 'Go, take to yourself a wife of whoredom and have children of whoredom, for the land commits great whoredom by forsaking the LORD' (Hos 1:2). The marriage covenant mirrors the Sinai covenant -- infidelity to YHWH is adultery. <span class="tag tag-a">[A]</span> Amos prosecutes social injustice as covenant violation: 'I hate, I despise your feasts... But let justice roll down like waters' (5:21, 24). Ritual without covenant obedience is worthless. <span class="tag tag-b">[B]</span> The Twelve move from prosecution (Hosea-Amos) through judgment on the nations (Obadiah-Nahum) to post-exilic restoration and final summons (Haggai-Malachi). Malachi closes with the warning that YHWH will send Elijah 'before the great and awesome day of the LORD comes' (Mal 4:5) -- the prosecution is suspended, not concluded.
 
-> But let justice roll down like waters, and righteousness like an ever-flowing stream.
+> But let justice (mishpat) roll down like waters, and righteousness (tsedaqah) like an
+> ever-flowing stream.
 >
-> — Amos 5:24 (ESV)
+> — Amos 5:24 (Flow)
 
 #### Hosea -- The Covenant as Marriage, Infidelity as Adultery
 
@@ -483,9 +494,11 @@ The Twelve operate within the divine council framework established by the major 
 
 <span class="tag tag-a">[A]</span> The Hebrew Bible references prophets whose books did not survive the canon process: Nathan the prophet (2 Sam 7:2; 1 Chr 29:29), Gad the seer (1 Sam 22:5; 2 Chr 29:25), Ahijah the Shilonite (1 Kings 11:29; 2 Chr 9:29), Iddo the seer (2 Chr 9:29; 12:15; 13:22), and Shemaiah the prophet (2 Chr 12:5-8, 15). These were not minor figures -- Nathan confronted David, Gad advised David, Ahijah tore the kingdom in two. <span class="tag tag-b">[B]</span> Their books were referenced as source documents by the Chronicler, meaning they existed in written form and were consulted as authoritative. Yet they did not survive into the canon. <span class="tag tag-c">[C]</span> The canon process was historical, political, and complex. Books survived or perished based on factors including temple library access, exile disruption, and post-exilic editorial decisions. <span class="tag tag-a">[A]</span> 1 Enoch 1:1-9 opens with a riv-like prosecution of the Watchers, and Jude 14-15 quotes it as prophecy from 'Enoch, the seventh from Adam.' The prophetic tradition is wider than the 66-book Protestant canon, and acknowledging this is essential for honest study.
 
-> Now the rest of the acts of Solomon, from first to last, are they not written in the history of Nathan the prophet, and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer concerning Jeroboam the son of Nebat?
+> And the rest of the acts of Solomon, first and last, are they not written in the words
+> of Nathan the prophet, and in the prophecy of Ahijah the Shilonite, and in the visions
+> of Iddo the seer concerning Jeroboam the son of Nebat?
 >
-> — 2 Chronicles 9:29 (ESV)
+> — 2 Chronicles 9:29 (Flow)
 
 #### The Named Prophets Whose Books Are Lost
 
@@ -549,9 +562,11 @@ The lost prophets operated within the same divine council framework as the canon
 
 <span class="tag tag-a">[A]</span> Jesus of Nazareth operated explicitly within the prophetic prosecution tradition. He identified himself as a prophet (Mark 6:4: 'A prophet is not without honor, except in his hometown'). He performed riv actions: the temple cleansing (John 2:13-22; Mark 11:15-17) was not a fit of anger but a prophetic enactment -- overturning tables is the kind of dramatic prophetic action that Jeremiah (breaking a pot, ch 19) and Ezekiel (lying on his side, ch 4) performed. <span class="tag tag-a">[A]</span> Matthew 23 is Jesus's formal covenant prosecution: seven 'woe' oracles against the scribes and Pharisees, following the prophetic pattern of naming specific covenant violations and pronouncing judgment. <span class="tag tag-b">[B]</span> But Jesus is not just another prosecutor -- he is the covenant Lord himself arriving at his temple (Malachi 3:1). At his trial, he claims the divine prerogative: 'You will see the Son of Man seated at the right hand of Power, and coming with the clouds of heaven' (Mark 14:62). <span class="tag tag-a">[A]</span> The high priest tears his robes not because Jesus claims to be the Messiah but because the cloud-rider title is exclusively divine (Daniel 7:13; Psalm 68:4). The final Prosecutor is also the Judge, and the sacrifice -- the riv resolved in one person.
 
-> O Jerusalem, Jerusalem, the city that kills the prophets and stones those who are sent to it! How often would I have gathered your children together as a hen gathers her brood under her wings, and you were not willing!
+> Jerusalem, Jerusalem, who kills the prophets and stones those sent to her — how often
+> I desired to gather your children, in the way a hen gathers her chicks under her
+> wings, and you were not willing!
 >
-> — Matthew 23:37 (ESV)
+> — Matthew 23:37 (Flow)
 
 #### Jesus in the Prophetic Tradition
 

@@ -5,8 +5,6 @@ description: "From Eden to the New Covenant — each covenant builds on the last
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×9. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 From Eden to the New Covenant — each covenant builds on the last, tracing God's progressive plan of redemption through blood, oath, and promise
 
 This study draws exclusively from canonical Old and New Testament texts, with supporting evidence from ANE treaty documents, Dead Sea Scrolls, and Second Temple Jewish sources. All primary covenant texts are canonical Scripture; external sources provide historical and linguistic context only.
@@ -19,9 +17,11 @@ This study draws exclusively from canonical Old and New Testament texts, with su
 
 Genesis 1-2 never uses the word berit, yet every structural element of a covenant is present: two parties (God and the adam), a relationship defined by stipulations (be fruitful, multiply, fill, subdue, rule; tend and keep the garden; do not eat from the tree of knowledge), blessings for faithfulness (life, communion, dominion), and a curse sanction for violation ('you shall surely die,' mot tamut). The Garden itself functions as sacred space — a temple where heaven and earth overlap, where God walks with his image-bearers in the cool of the day. The mandate given to Adam is royal and priestly: radah (rule) and shamar (guard/keep) — the same verb pair used for Levitical priestly service. Adam is not a gardener; he is a vice-regent priest-king over sacred ground. The tree of knowledge marks the covenant boundary — not a trap but a test of trust, the line between legitimate authority and illegitimate autonomy.
 
-> And God blessed them. And God said to them, 'Be fruitful and multiply and fill the earth and subdue it, and have dominion over the fish of the sea and over the birds of the heavens and over every living thing that moves on the earth.'
+> God blessed them, and God said to them, "Be fruitful and multiply, fill the earth and
+> subdue it, and rule over the fish of the sea, the birds of the heavens, and every
+> living thing that moves on the earth."
 >
-> — Genesis 1:28 (ESV)
+> — Genesis 1:28 (Flow)
 
 #### The Image Mandate — Tselem and Demut (1:26-28)
 
@@ -91,9 +91,10 @@ The plural 'Let US make man in OUR image' (na'aseh adam betsalmenu, Gen 1:26) is
 
 The Noahic covenant is the first time Scripture uses the word berit explicitly (Genesis 6:18, then expanded in 9:8-17). What makes it extraordinary is its scope and its unilateral nature. The covenant is with 'all flesh' — every living creature, the earth itself. God imposes no conditions on Noah; he binds HIMSELF with a self-imposed limitation: 'Never again will I curse the ground... never again will I destroy every living creature' (8:21). The sign is the rainbow — qeshet in Hebrew, which means 'war bow.' God is depicted as a divine warrior who hangs up his weapon, pointing it toward heaven rather than earth. If this covenant is violated, the arrow strikes God himself. The Noahic covenant is still in effect — it is the permanent, universal baseline upon which all subsequent covenants are built. It establishes the sanctity of blood (9:4-6), the dignity of the image of God as the basis for the prohibition of murder, and God's commitment to sustain creation despite humanity's persistent wickedness.
 
-> I establish my covenant with you, that never again shall all flesh be cut off by the waters of the flood, and never again shall there be a flood to destroy the earth.
+> I establish my covenant with you: Never again will all life be destroyed by the waters
+> of a flood; never again will there be a flood to destroy the earth."
 >
-> — Genesis 9:11 (ESV)
+> — Genesis 9:11 (Flow)
 
 #### The First Berit — God's Covenant Announcement (6:18; 8:20-22)
 
@@ -166,9 +167,9 @@ The Noahic covenant has a critical divine council dimension. The flood was God's
 
 The Abrahamic covenant is the theological engine that drives the entire biblical narrative from Genesis 12 to Revelation 22. Three passages — Genesis 12:1-3, 15:1-21, and 17:1-27 — present three aspects of one covenant: the promise (12), the ratification (15), and the sign (17). In Genesis 12, God makes an unconditional sevenfold promise — land, nationhood, blessing, a great name, mediation of blessing, protection, and universal blessing through Abraham's line. In Genesis 15, the covenant is ratified through the most stunning ceremony in Scripture: animals are cut in half, and God alone — as a smoking fire pot and a flaming torch — passes between the pieces. In ANE covenant ritual, BOTH parties walk through, declaring 'May I become like these animals if I break the covenant.' God walks alone. He takes the full curse upon himself. This is the theological foundation of the cross, two millennia before Calvary. In Genesis 17, circumcision is given as the covenant sign — not a condition for the covenant but a mark of belonging to the covenant community. The Abrahamic covenant is not superseded by Sinai, not replaced by the new covenant — it is the permanent promise that every subsequent covenant serves to advance.
 
-> And he believed YHWH, and he counted it to him as righteousness.
+> Abram believed YHWH, and he credited it to him as righteousness.
 >
-> — Genesis 15:6 (ESV)
+> — Genesis 15:6 (Flow)
 
 #### The Sevenfold Promise — Reversing Babel (Genesis 12:1-3)
 
@@ -198,7 +199,7 @@ The most radical element of the Abrahamic covenant is its universal scope. 'In y
 #### Words
 
 - כָּרַת בְּרִית (karat berit) — <span class="tag tag-a">[A]</span> 'To cut a covenant' — the standard Hebrew idiom for covenant-making. The verb karat means 'to cut,' referring to the cutting of animals in the ratification ceremony. Genesis 15:10 describes the ritual: Abraham cuts (batar) the animals in half and lays the pieces opposite each other. The parties then walk between the pieces, declaring by their action: 'May I be torn apart like these animals if I violate this covenant.' The phrase karat berit appears over 80 times in the Hebrew Bible — covenant is not a metaphor but a blood ritual with lethal stakes.
-- חֶסֶד (chesed) — <span class="tag tag-a">[A]</span> 'Covenant faithfulness, loyal love, steadfast love' — the single most important word for understanding God's character in the Hebrew Bible. Chesed is not merely emotion; it is commitment enacted. It is the love that persists because of covenant obligation even when the other party has failed. The ESV usually translates it 'steadfast love.' Chesed is what moves God to keep the Abrahamic promise through every generation of Israelite failure. It is the bridge between God's justice and God's mercy — not canceling the covenant but absorbing its costs.
+- חֶסֶד (chesed) — <span class="tag tag-a">[A]</span> 'Covenant faithfulness, loyal love, steadfast love' — the single most important word for understanding God's character in the Hebrew Bible. Chesed is not merely emotion; it is commitment enacted. It is the love that persists because of covenant obligation even when the other party has failed. A former English rendering usually translates it 'steadfast love.' Chesed is what moves God to keep the Abrahamic promise through every generation of Israelite failure. It is the bridge between God's justice and God's mercy — not canceling the covenant but absorbing its costs.
 - זֶרַע (zera) — <span class="tag tag-a">[A]</span> 'Seed, offspring, descendant' — a word that functions both collectively (descendants, plural) and singularly (one specific descendant). This ambiguity is theologically essential. When God promises Abraham 'to your zera I will give this land' (12:7), the word encompasses both the nation of Israel (collective) and the one Messiah through whom all nations are blessed (singular). Paul exploits this in Galatians 3:16: 'It does not say "and to seeds" (zeraimim), referring to many, but referring to one, "and to your seed" (zera), who is Christ.' The seed promise of Genesis 3:15 narrows through Abraham's line to a single individual.
 - בְּרָכָה (berakhah) — <span class="tag tag-a">[A]</span> 'Blessing' — from the root b-r-k. The word appears five times in Genesis 12:2-3, creating a concentrated explosion of divine favor that reverses the concentration of curses in Genesis 3-11 (cursed ground, cursed Cain, cursed Canaan, cursed/scattered Babel). Berakhah in the Abrahamic covenant is not private prosperity but covenantal vocation: Abraham is blessed in order to BE a blessing. The telos of election is not privilege but mission — Israel exists for the sake of the nations.
 - הֶאֱמִן (he'emin) — <span class="tag tag-a">[A]</span> 'He believed, he trusted' — from the root a-m-n (from which we get 'amen'). Genesis 15:6 says Abraham he'emin ba-YHWH — 'believed IN the LORD.' The Hiphil form implies active, sustained trust — not a one-time intellectual assent but an ongoing orientation of confidence toward God. The verb is relational, not cognitive: Abraham trusted the person making the promise, not merely the content of the promise. Paul builds the entire doctrine of justification by faith on this verse (Romans 4:3, Galatians 3:6) — righteousness credited on the basis of trust in God's word, not on the basis of works.
@@ -250,9 +251,12 @@ The Abrahamic covenant is God's strategic response to the Babel crisis and the D
 
 At Sinai, YHWH enters into a covenant with Israel that is unique in all of Scripture: it is the only BILATERAL covenant. Every other major covenant -- Abrahamic, Davidic, New -- is unilateral, with God binding himself unconditionally. The Mosaic covenant is different: 'If you will indeed obey my voice and keep my covenant, you shall be my treasured possession' (Ex 19:5). That 'if' changes everything. The structure follows the ANE suzerain-vassal treaty pattern exactly: preamble identifying the sovereign ('I am YHWH your God'), historical prologue recounting past benefits ('who brought you out of Egypt'), stipulations binding the vassal (the Ten Commandments and the Book of the Covenant), provision for deposit and public reading, witnesses, and blessings and curses for obedience or disobedience. The blood ceremony of Exodus 24:3-8 seals it: Moses takes the blood, throws half against the altar and half on the people, and declares, 'Behold the blood of the covenant that YHWH has made with you.' This covenant is GOOD -- Paul insists on this (Rom 7:12, 'the law is holy'). But it is also TEMPORARY -- designed to expose sin, not to solve it.
 
-> Now therefore, if you will indeed obey my voice and keep my covenant, you shall be my treasured possession among all peoples, for all the earth is mine; and you shall be to me a kingdom of priests and a holy nation.
+> Now then, if you will indeed obey My voice and keep My covenant, then you shall be My
+> own possession among all the peoples, for all the earth is Mine; and you shall be to
+> Me a kingdom of priests and a holy nation.' These are the words that you shall speak
+> to the sons of Israel."
 >
-> — Exodus 19:5-6 (ESV)
+> — Exodus 19:5-6 (Flow)
 
 #### The Only Bilateral Covenant
 
@@ -318,9 +322,10 @@ The Sinai theophany is a divine council event. YHWH descends on the mountain wit
 
 In 2 Samuel 7, YHWH makes a covenant with David that reshapes the entire trajectory of redemptive history. David wants to build God a house (bayit -- a temple). God responds with a stunning reversal: 'I will build YOU a house' -- not a building but a dynasty. Three promises emerge: a house (dynasty), a throne (kingship), and a kingdom (realm) -- and all three are FOREVER (ad olam). Like the Abrahamic covenant and unlike the Mosaic, the Davidic covenant is unilateral. God binds himself. 'When he commits iniquity, I will discipline him with the rod of men... but my steadfast love (chesed) will not depart from him' (7:14-15). Discipline, yes. Revocation, never. The Davidic son will be called 'son of God' (7:14) -- a phrase quoted directly in Hebrews 1:5 for Jesus. Psalm 89 celebrates this covenant. Psalm 132 reaffirms it. But the exile poses a devastating question: Jehoiachin is cursed (Jer 22:30), the dynasty appears to end. How does Jesus solve this? Through two genealogies -- one biological (Luke 3, through Mary), one legal (Matthew 1, through Joseph) -- bypassing the curse while maintaining both Davidic claims.
 
-> And your house and your kingdom shall be made sure forever before me. Your throne shall be established forever.
+> And your house and your kingdom shall endure before Me forever; your throne shall be
+> established forever.'
 >
-> — 2 Samuel 7:16 (ESV)
+> — 2 Samuel 7:16 (Flow)
 
 #### The Bayit Wordplay -- Temple and Dynasty
 
@@ -387,9 +392,11 @@ The Davidic covenant places the human king within YHWH's cosmic administration. 
 
 Israel broke the Mosaic covenant systematically and persistently. The prophets -- far from being inspirational speakers or social commentators -- functioned as covenant prosecutors. The Hebrew word riv means 'lawsuit,' 'legal dispute,' 'case at law.' When Hosea says 'YHWH has a riv against the inhabitants of the land' (4:1), he is not expressing disappointment -- he is serving legal notice. When Micah calls the mountains to 'hear YHWH's riv' (6:1-2), he is summoning witnesses for a cosmic courtroom proceeding. The prophets were royal messengers dispatched from YHWH's divine council (the heavenly courtroom) to deliver the verdict to the covenant-breaking vassal. The curses of Deuteronomy 28 activated in full: famine, plague, siege, exile, and horror. In 722 BC, the northern kingdom of Israel fell to Assyria. In 586 BC, Judah fell to Babylon. The Temple -- YHWH's dwelling place -- was destroyed. The covenant APPEARED to have failed. But it had not -- because the Abrahamic and Davidic covenants are unconditional. Only the Mosaic covenant was bilateral, and only the bilateral covenant was broken. The exile proved the Mosaic covenant's limitations and set the stage for the New Covenant promised in Jeremiah 31.
 
-> Hear the word of YHWH, O children of Israel, for YHWH has a controversy \[riv\] with the inhabitants of the land. There is no faithfulness or steadfast love, and no knowledge of God in the land.
+> Hear the word of YHWH, O children of Israel, for YHWH has a controversy (rib) with the
+> inhabitants of the land; for there is no faithfulness (emet), and no steadfast love
+> (hesed), and no knowledge of God in the land.
 >
-> — Hosea 4:1 (ESV)
+> — Hosea 4:1 (Flow)
 
 #### The Riv: Covenant Lawsuit from the Divine Council
 
@@ -460,9 +467,11 @@ The prophets are divine council messengers. This is not metaphor -- the propheti
 
 Jeremiah 31:31-34 is the most important covenant prophecy in the Old Testament. YHWH declares He will make a berit chadashah -- a new covenant -- 'not like the covenant I made with their fathers' when He took them by the hand to bring them out of Egypt. Four promises define it: internalized Torah written on hearts instead of stone, personal knowledge of God requiring no mediating teacher, universal scope from the least to the greatest, and complete forgiveness -- 'I will remember their sin no more.' Ezekiel 36:26-27 adds the mechanism: 'I will give you a new heart (lev chadash) and put a new spirit (ruach chadashah) within you... I will put my Spirit within you and cause you to walk in my statutes.' The Mosaic covenant failed not because Torah was deficient but because the human heart was stone. The new covenant solves the problem at the root: new hearts, new spirits, Torah internalized by the indwelling ruach of God Himself. Jesus at the Last Supper takes the cup and declares: 'This cup is the new covenant (he kaine diatheke) in my blood' (Luke 22:20) -- claiming to inaugurate what Jeremiah promised six centuries earlier.
 
-> For this is the covenant that I will make with the house of Israel after those days, declares YHWH: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.
+> For this is the covenant that I will make with the house of Israel after those days,
+> declares YHWH: I will put my law (torah) within them, and I will write it on their
+> hearts. And I will be their God, and they shall be my people.
 >
-> — Jeremiah 31:33 (ESV)
+> — Jeremiah 31:33 (Flow)
 
 #### Jeremiah 31:31-34 -- The Four Promises of the Berit Chadashah
 
@@ -539,9 +548,11 @@ The new covenant is the divine council's succession plan reaching its climax. Th
 
 Every covenant in the arc finds its final fulfillment in Revelation 21-22. The Edenic mandate is restored: humanity rules again, in resurrection bodies, over a renewed earth. The Noahic covenant reaches its endpoint: 'no more sea' -- chaos eliminated permanently (Rev 21:1). The Abrahamic promise of 'all nations blessed' materializes as the innumerable multitude from every tribe, language, people, and nation (Rev 7:9). The Mosaic covenant's goal -- Torah internalized, God dwelling among His people -- is perfected: 'no Temple needed because the Lord God the Almighty and the Lamb are its temple' (Rev 21:22). The Davidic throne is occupied: 'King of kings and Lord of lords' (Rev 19:16). And the New Covenant formula becomes permanent reality: 'I will be their God, and they shall be my people' (Rev 21:3, quoting Jer 31:33). The tree of life which appeared in Eden (Gen 2:9) and vanished after the Fall returns in the final chapter of the Bible (Rev 22:2), its leaves 'for the healing of the nations.' The Bible is one covenant story: God creating a people, losing them, pursuing them, and bringing them home.
 
-> And I heard a loud voice from the throne saying, "Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God."
+> And I heard a great voice out of the throne, saying, "Behold, the tabernacle of God is
+> with men, and He shall dwell with them, and they shall be His peoples, and God Himself
+> shall be with them."
 >
-> — Revelation 21:3 (ESV)
+> — Revelation 21:3 (Flow)
 
 #### Every Covenant Fulfilled -- The Full Arc Completed
 

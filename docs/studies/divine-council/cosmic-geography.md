@@ -5,8 +5,6 @@ description: "The Bible's three-tier cosmos — heaven, earth, underworld — an
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×8. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 The Bible's three-tier cosmos — heaven, earth, underworld — and how spiritual territory maps onto physical geography through the divine council framework
 
 This study draws primarily from canonical Old and New Testament texts, with supporting evidence from ANE cosmological texts, Dead Sea Scrolls, and Second Temple Jewish sources. The three-tier cosmology is attested across the entire canon: creation narratives (Gen 1), wisdom literature (Job 38), prophetic visions (Isa 6, Ezek 1), and apocalyptic texts (Dan 7, Rev 4-5, 21-22). External sources provide cultural context for understanding the biblical authors' spatial vocabulary.
@@ -19,9 +17,9 @@ This study draws primarily from canonical Old and New Testament texts, with supp
 
 The biblical cosmos has three tiers: shamayim (heavens) above, eretz (earth/land) in the middle, tehom (deep/abyss) below. Genesis 1 establishes this structure in the first ten verses. The raqia (firmament/expanse) separates the upper waters from the lower waters — it is the boundary between the heavenly realm and the earthly realm. The heavens are God's throne room (Psalm 11:4, Isaiah 66:1 — 'Heaven is my throne and the earth is my footstool'). The earth is humanity's domain, assigned to the adam in Genesis 1:28. The tehom (deep) is the realm of chaos and death — cognate with the Akkadian Tiamat, the chaos dragon of the Enuma Elish. But this is NOT a naive cosmology. It is a FUNCTIONAL description of sacred space — where God dwells, where humans operate, where chaos is restrained. The sea (yam) represents cosmic disorder that God holds back by his power (Job 38:8-11 — 'Who shut in the sea with doors... and said, Here shall your proud waves be stayed?'). YHWH is sovereign over all three tiers — unlike Marduk who must conquer Tiamat or Baal who must defeat Yam. In the biblical framework, the chaos waters obey God's voice from the beginning.
 
-> The heavens are the LORD's heavens, but the earth he has given to the children of man.
+> The heavens are the heavens of YHWH, but the earth He has given to the sons of men.
 >
-> — Psalm 115:16 (ESV)
+> — Psalm 115:16 (Flow)
 
 #### Shamayim — The Heavenly Throne Room (Gen 1:1, Ps 11:4, Isa 66:1)
 
@@ -95,9 +93,10 @@ The three-tier cosmos is administered territory. The heavens are the location of
 
 Mountains in the biblical world are not just high ground — they are cosmic axis points where the divine and human realms intersect. Sinai: God descends (Exod 19:18-20), Moses ascends — the mountain as meeting place between heaven and earth. Zion: God's chosen dwelling (Ps 48:1-2, Ps 132:13-14), 'the joy of all the earth.' Hermon: the boundary breach point where the Watchers descended (1 Enoch 6:6), in the territory of Bashan — 'the place of the serpent.' Bashan itself: Psalm 68:15-16 calls it 'a mountain of God' (har elohim) — but NOT in praise. The jealous question 'Why do you look with hatred at the mountain that God desired for his abode?' reveals the mountain rivalry: the rebellious divine beings occupy Bashan/Hermon while YHWH has chosen Zion. This is cosmic geography as spiritual warfare. Jesus' transfiguration on a 'high mountain' (Matt 17:1) — likely Hermon itself — reclaims sacred geography from hostile occupation.
 
-> Great is the LORD and greatly to be praised in the city of our God! His holy mountain, beautiful in elevation, is the joy of all the earth, Mount Zion, in the far north, the city of the great King.
+> A song. A psalm of the sons of Korah. Great is YHWH, and greatly to be praised in the
+> city of our God, His holy mountain.
 >
-> — Psalm 48:1-2 (ESV)
+> — Psalm 48:1-2 (Flow)
 
 #### Sinai — The Covenant Mountain (Exod 19:16-25, 24:9-11)
 
@@ -171,9 +170,9 @@ Mountains are where the divine council convenes and where cosmic authority is di
 
 Eden is not just a garden — it is the first temple, the original cosmic center where heaven and earth overlap completely. The evidence is extensive and specific. God 'walks' (mithalekh) in the garden (Gen 3:8) — the same hitpael verb form used for God's presence moving through the tabernacle (Lev 26:12, Deut 23:14). Cherubim guard the entrance after the Fall (Gen 3:24) — cherubim guard the Holy of Holies in the tabernacle and temple. A river flows out from Eden (Gen 2:10-14) — rivers flow from the temple in Ezekiel's vision (47:1-12) and in the New Jerusalem (Rev 22:1-2). Gold and onyx stones are in the garden (Gen 2:11-12) — the same materials in the priestly garments and temple furnishings. Adam is placed there to 'work and keep' it (abad and shamar, Gen 2:15) — the EXACT verb pair used for Levitical priestly service (Num 3:7-8). Eden is the cosmic center, the point where the three tiers are unified. Ezekiel 28:13-14 places the guardian cherub 'in Eden, the garden of God... on the holy mountain of God' — Eden IS the cosmic mountain, the original axis mundi.
 
-> The LORD God took the man and put him in the garden of Eden to work it and keep it.
+> YHWH God took the man and settled him in the garden of Eden to work it and keep it.
 >
-> — Genesis 2:15 (ESV)
+> — Genesis 2:15 (Flow)
 
 #### Figure: Michelangelo’s Creation of Adam — Eden as Cosmic Temple
 
@@ -245,9 +244,11 @@ Ezekiel 28:11-19 places a divine council member — the 'anointed guardian cheru
 
 Deuteronomy 32:8-9 is THE foundational text for understanding how cosmic geography works. 'When the Most High (Elyon) gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God (b'nei 'elohim).' This is the DSS and LXX reading — the Masoretic Text has 'sons of Israel,' a scribal alteration (Israel did not yet exist at the time of the event described). The backstory is Babel (Gen 11): humanity rebels in unified defiance, and God responds by dividing them — scattering the nations and assigning each to a divine being. The 70 nations of Genesis 10 correspond to 70 sons of God. 'But YHWH's portion is his people, Jacob his allotted heritage' (Deut 32:9). Israel is the ONE nation God keeps for himself. These territorial princes can become corrupt — Psalm 82 shows God prosecuting them: 'How long will you judge unjustly and show partiality to the wicked?' Daniel 10 shows the 'prince of Persia' resisting an angel for 21 days, with Michael ('the great prince who has charge of your people') intervening. This is spiritual warfare mapped onto geopolitics.
 
-> When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God. But the LORD's portion is his people, Jacob his allotted heritage.
+> When the Most High gave the nations their inheritance, when He separated the sons of
+> man, He set the boundaries of the peoples according to the number of the sons of God.
+> For YHWH's portion is His people; Jacob is the allotment of His inheritance.
 >
-> — Deuteronomy 32:8-9 (ESV (following DSS/LXX))
+> — Deuteronomy 32:8-9 (Flow)
 
 #### Babel — The Event That Divided the Cosmos (Gen 11:1-9, Deut 32:8)
 
@@ -321,9 +322,13 @@ Deuteronomy 32:8-9 is the charter document for the divine council's territorial 
 
 Geography in the Bible is not neutral — it is spiritually charged. Canaan is the land of the Nephilim remnants: the Anakim, the Rephaim, the Emim, the Zamzummim (Deut 2:10-11, 20-21). The spies report 'we saw the Nephilim (the sons of Anak, who come from the Nephilim)' (Num 13:33). This is not random — Canaan is occupied by the physical legacy of the second rebellion (the Watchers' descent on Hermon), making it territory held by hostile divine powers. The conquest under Joshua is therefore cosmic reclamation — taking ground from corrupt spiritual administrators and their hybrid progeny. The wilderness (midbar) is liminal space — neither civilized nor chaotic, the testing ground where Israel is formed and where the scapegoat carries sins to Azazel (Lev 16:8-10). The Dead Sea basin, the lowest point on earth, contains Sodom — geography as theology. Even the 'coastlands' (iyyim) carry spiritual freight: the edges of the known world, the territories most distant from YHWH's center, under the strongest foreign divine rule.
 
-> And Joshua came at that time and cut off the Anakim from the hill country, from Hebron, from Debir, from Anab, and from all the hill country of Judah, and from all the hill country of Israel. Joshua devoted them to destruction with their cities. There was none of the Anakim left in the land of the people of Israel. Only in Gaza, in Gath, and in Ashdod did some remain.
+> Then Joshua came at that time and cut off the Anakim from the hill country, from
+> Hebron, from Debir, from Anab, and from all the hill country of Judah, and from all
+> the hill country of Israel. Joshua utterly destroyed them with their cities. No Anakim
+> were left in the land of the sons of Israel; only in Gaza, in Gath, and in Ashdod some
+> remained.
 >
-> — Joshua 11:21-22 (ESV)
+> — Joshua 11:21-22 (Flow)
 
 #### Canaan as Nephilim Territory (Num 13:28-33, Deut 2:10-21)
 
@@ -392,9 +397,11 @@ The land of Canaan is occupied territory — held by Nephilim remnant clans (phy
 
 Solomon's temple is the architectural representation of the three-tier cosmos rendered in stone, wood, and gold. The Holy of Holies (devir) = heaven, God's throne room, where the ark sits between the cherubim. The Holy Place (hekal) = the visible heavens and the ordered earth — the menorah (seven-branched lampstand) represents the luminaries, the bread of the Presence represents earth's provision. The outer court = the earthly realm accessible to worshipers. The veil (parokhet) separating the Holy Place from the Holy of Holies = the raqia, the cosmic boundary between human and divine realms. When the veil tears at the crucifixion (Matt 27:51), the raqia is removed — heaven and earth reconnect. Ezekiel's vision of the kavod (glory) departing the temple (Ezek 10-11) is the most traumatic event in cosmic geography — God abandoning the cosmic center. The promised return of the kavod (Ezek 43:1-5) drives the entire prophetic hope. Jesus claims to BE the temple (John 2:19-21) — the cosmic center is now a person, not a building.
 
-> And let them make me a sanctuary, that I may dwell in their midst. Exactly as I show you concerning the pattern of the tabernacle, and of all its furniture, so you shall make it.
+> And let them make Me a sanctuary, that I may dwell among them. According to all that I
+> am going to show you, as the pattern of the tabernacle and the pattern of all its
+> furniture, just so you shall construct it.
 >
-> — Exodus 25:8-9 (ESV)
+> — Exodus 25:8-9 (Flow)
 
 #### The Temple as Three-Tier Cosmos (1 Kings 6, Josephus)
 
@@ -466,9 +473,11 @@ The temple is where the divine council's authority is architecturally encoded. T
 
 The cross is not merely a soteriological event — it is a cosmic geography event that redraws the map of the entire three-tier cosmos. Colossians 1:20 declares that through Christ, God reconciles 'all things, whether on earth or in heaven.' The scope is cosmic — not just human souls but the entire created order, including the heavenly tier. Colossians 2:15 says Christ 'disarmed the rulers and authorities and put them to open shame, by triumphing over them in him.' The Deut 32:8 territorial princes are publicly humiliated. Ephesians 1:10 reveals God's ultimate plan: 'to unite (anakephalaiosasthai) all things in him, things in heaven and things on earth.' The verb means 'to bring under one head' — the three tiers reunited under Christ's headship. The ascension (Acts 1:9-11) is Daniel 7:13-14 fulfilled: the one like a son of man enters the heavenly throne room and receives 'dominion and glory and a kingdom, that all peoples, nations, and languages should serve him.' Jesus sits 'at the right hand of God' (Ps 110:1) — the co-regent position. The ekklesia (governing assembly, NOT institutional 'church') is then assigned the most extraordinary cosmic geography mission: to make known God's manifold wisdom 'to the rulers and authorities in the heavenly places' (Eph 3:10). The church's job is to confront the corrupt cosmic powers and declare the new order.
 
-> For in him all the fullness of God was pleased to dwell, and through him to reconcile to himself all things, whether on earth or in heaven, making peace by the blood of his cross.
+> for in him all the fullness was pleased to dwell, and through him to reconcile all
+> things unto him, having made peace through the blood of his cross — through him —
+> whether the things upon the earth or the things in the heavens.
 >
-> — Colossians 1:19-20 (ESV)
+> — Colossians 1:19-20 (Flow)
 
 #### The Cross as Cosmic Disarmament (Col 2:13-15, 1 Cor 2:6-8)
 
@@ -538,9 +547,11 @@ The cross is the divine council's pivotal event. Colossians 2:15 describes what 
 
 Revelation 21-22 is the resolution of the entire cosmic geography narrative. 'Then I saw a new heaven and a new earth, for the first heaven and the first earth had passed away, and the sea was no more' (Rev 21:1). Three cosmic realities change simultaneously. First: new heaven and new earth — the three-tier cosmos renewed, not annihilated (the Greek kainos means 'new in quality,' not neos, 'new in time'). Second: no more sea — the chaos waters eliminated permanently. The cosmic threat that has menaced creation since Genesis 1:2 is removed. Third: the New Jerusalem descends FROM heaven TO earth (21:2) — God comes DOWN, not humans go up. This is the critical correction to Platonic afterlife theology: the biblical hope is NOT disembodied souls floating up to heaven. It is heaven descending to earth. 'The dwelling place of God is with man. He will dwell with them, and they will be his people' (21:3) — the tabernacle/temple theology brought to its ultimate fulfillment. No temple in the city (21:22) — because 'its temple is the Lord God the Almighty and the Lamb.' The tree of life returns (22:2). Eden is restored. 'His servants will worship him. They will see his face... and they will reign forever and ever' (22:3-5) — the Edenic mandate completed. The three-tier separation is over. Heaven and earth are ONE.
 
-> And I heard a loud voice from the throne saying, 'Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God.'
+> And I heard a great voice out of the throne, saying, "Behold, the tabernacle of God is
+> with men, and He shall dwell with them, and they shall be His peoples, and God Himself
+> shall be with them."
 >
-> — Revelation 21:3 (ESV)
+> — Revelation 21:3 (Flow)
 
 #### New Heaven and New Earth — Cosmic Renewal (Rev 21:1, Isa 65:17, Rom 8:19-22)
 

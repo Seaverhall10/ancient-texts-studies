@@ -5,8 +5,6 @@ description: "Three independent cosmic rebellions — Eden, Hermon, Babel — an
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×8. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Three independent cosmic rebellions — Eden, Hermon, Babel — and the three acts by which Christ reversed each one
 
 Primary theological claims rest directly on canonical Scripture (Genesis, Deuteronomy 32, Psalm 82, Matthew 16, Colossians 2, 1 Peter 3, Acts 2). Dead Sea Scroll manuscripts (such as 4QDeut-j) and Second Temple witnesses (1 Enoch) provide essential historical and linguistic context.
@@ -19,9 +17,12 @@ Primary theological claims rest directly on canonical Scripture (Genesis, Deuter
 
 The first rebellion in Scripture is not what most people picture. The Hebrew word nachash in Genesis 3:1 carries three simultaneous meanings: as a noun, 'serpent'; as an adjective (from the root n-ch-sh, related to nechoshet, 'bronze/copper'), 'shining one'; and as a verb, 'to practice divination' (Genesis 44:5, 15). The original audience heard all three registers at once: a serpentine, luminous, divination-practicing being. Ezekiel 28:13-15 fills in the backstory — a guardian cherub (keruv mimshach hassokek) who was IN Eden, the garden of God, adorned with every precious stone, blameless from the day of creation until unrighteousness was found in him. This being fell BEFORE Genesis 3 — his appearance in Eden as the tempter was his second act, not his origin story. Isaiah 14:12-15 adds the motive: 'I will ascend above the heights of the clouds; I will make myself like the Most High.' The nachash was a throne-room insider who wanted the throne itself.
 
-> You were an anointed guardian cherub. I placed you; you were on the holy mountain of God; in the midst of the stones of fire you walked. You were blameless in your ways from the day you were created, till unrighteousness was found in you.
+> You were an anointed guardian cherub (kerub); I placed you — you were on the holy
+> mountain of God; in the midst of the stones of fire you walked. You were blameless in
+> your ways from the day you were created, until unrighteousness (avlah) was found in
+> you.
 >
-> — Ezekiel 28:14-15 (ESV)
+> — Ezekiel 28:14-15 (Flow)
 
 #### Figure: Cabanel’s Fallen Angel — The Nachash Was Not a Snake
 
@@ -1292,9 +1293,10 @@ The first rebellion is fundamentally a divine council event. The nachash was not
 
 Genesis 3:15 is the most consequential verse in the Old Testament. God declares to the nachash: 'I will put enmity between you and the woman, and between your offspring (zera) and her offspring (zera); he (hu) shall bruise your head, and you shall bruise his heel.' This protoevangelium — the 'first gospel' — establishes the war that drives the entire biblical narrative from Genesis 4 to Revelation 20. Three features demand attention: the enmity is God-ordained ('I will put'), making this a divine declaration of cosmic war; the conflict is generational, extending to the 'seed' of both parties; and the pronouns shift from plural offspring to singular 'he' (hu, masculine singular), pointing to one specific descendant who will deliver the fatal blow. The Septuagint renders this autos (he, masculine), not auto (it, neuter), preserving the messianic singular. Every genealogy, every barren wife, every threatened child in the biblical narrative is a chapter in this seed war. Cain killing Abel in Genesis 4 is the first battle.
 
-> I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.
+> I will put hostility between you and the woman, and between your seed and her seed. He
+> will crush your head, and you will strike his heel."
 >
-> — Genesis 3:15 (ESV)
+> — Genesis 3:15 (Flow)
 
 #### The Protoevangelium — Structure of Genesis 3:15
 
@@ -2593,9 +2595,11 @@ Genesis 3:15 is a divine council decree. God is not making a prediction — he i
 
 The second rebellion in the biblical narrative is independent of the first and involves a different cast of characters. Genesis 6:1-4 records the event in four compressed verses: the bene ha-elohim ('sons of God') saw the daughters of men, took them as wives, and their offspring were the Nephilim. According to 1 Enoch 6-10, two hundred Watchers ('irin in Aramaic, from the root meaning 'awake/watchful') descended on Mount Hermon — a name derived from the Hebrew root ch-r-m (cherem), meaning 'devoted to destruction' or 'placed under a ban.' They bound themselves by mutual oath and imprecation, taking human wives and teaching humanity forbidden knowledge: weaponry, sorcery, astrology, and cosmetics. The Sethite interpretation — that 'sons of God' means the godly line of Seth — was introduced by Julius Africanus in the 3rd century AD and has zero support in the Hebrew text. The phrase bene ha-elohim in Job 1:6, 2:1, and 38:7 unambiguously denotes divine beings in YHWH's heavenly council.
 
-> When man began to multiply on the face of the land and daughters were born to them, the sons of God saw that the daughters of man were attractive. And they took as their wives any they chose.
+> When man began to multiply on the face of the ground and daughters were born to them,
+> the sons of God saw that the daughters of man were beautiful, and they took wives for
+> themselves from any they chose.
 >
-> — Genesis 6:1-2 (ESV)
+> — Genesis 6:1-2 (Flow)
 
 #### The Sethite View Has Zero Hebrew Grounding
 
@@ -4162,9 +4166,10 @@ The Hermon rebellion is a divine council mutiny. The Watchers were members of YH
 
 The Flood was not a divine temper tantrum. It was targeted judgment against a specific corruption. Genesis 6:12 states that 'all flesh had corrupted (shachath) their way on the earth' — the verb shachath carries the sense of physical ruin and moral perversion simultaneously. The Watcher incursion had produced the Nephilim and contaminated the human bloodline to such an extent that 'every intention of the thoughts of his heart was only evil continually' (6:5). Noah was 'blameless (tamim) in his generations' (6:9) — the Hebrew tamim means 'complete, whole, without defect,' the same word used for unblemished sacrificial animals (Exodus 12:5). This is a physical-genealogical statement: Noah's line was uncorrupted by the Watcher contamination. The Flood preserved the seed line of Genesis 3:15 by destroying the corrupted flesh. But the text also says the Nephilim were on the earth 'and also afterward' (6:4) — giants appear after the flood (Numbers 13:33, Deuteronomy 2-3). According to 1 Enoch 15:8-10, the disembodied spirits of the destroyed Nephilim became the demons that roam the earth — a category distinct from the imprisoned Watchers.
 
-> These are the generations of Noah. Noah was a righteous man, blameless in his generation. Noah walked with God.
+> These are the generations of Noah. Noah was a righteous man, blameless among his
+> generation. Noah walked with God.
 >
-> — Genesis 6:9 (ESV)
+> — Genesis 6:9 (Flow)
 
 #### The Corruption of All Flesh — Why the Flood Was Necessary
 
@@ -5662,9 +5667,11 @@ The Flood is a divine council crisis-response. The corruption initiated by the W
 
 The third rebellion completes the cosmic trifecta. At Babel (Genesis 11:1-9), humanity united in a project to build a city and a tower 'with its top in the heavens' — the Hebrew phrase rosho vashamayim echoes the ziggurat theology of Mesopotamia, where temple towers served as contact points between heaven and earth. God's response was twofold: he scattered (puts, 'to disperse') the peoples and confused (balal) their language. But Deuteronomy 32:8-9 reveals a dimension of the Babel event that Genesis does not narrate: 'When the Most High (Elyon) gave to the nations their inheritance, when he divided (haphrid, Hiphil of parad, פָּרַד — to separate/divide) mankind, he fixed the borders of the peoples according to the number of the sons of God (bene elohim).' The Dead Sea Scrolls reading (4QDeutj) and the Septuagint (angelon theou / huioi theou) confirm 'sons of God,' not the Masoretic 'sons of Israel' — a scribal alteration to avoid the theological difficulty of God assigning nations to divine beings. God disinherited the nations, delegating their governance to divine beings, and took Israel as his own portion (32:9).
 
-> When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God. But the LORD's portion is his people, Jacob his allotted heritage.
+> When the Most High gave the nations their inheritance, when He separated the sons of
+> man, He set the boundaries of the peoples according to the number of the sons of God.
+> For YHWH's portion is His people; Jacob is the allotment of His inheritance.
 >
-> — Deuteronomy 32:8-9 (ESV (following DSS/LXX reading))
+> — Deuteronomy 32:8-9 (Flow)
 
 #### Figure: Bruegel’s Tower of Babel — The Third Rebellion
 
@@ -7240,9 +7247,10 @@ Babel is the divine council event with the most far-reaching consequences for th
 
 Psalm 82 is the most important psalm for understanding the divine council and the three-rebellion framework. In eight verses, it presents a courtroom scene of cosmic significance. Verse 1 (literal Hebrew): 'God (Elohim) stands in the divine assembly (adat-El); in the midst of the gods (elohim) he holds judgment.' The first 'Elohim' is YHWH; the second 'elohim' (plural) are the divine beings assigned to govern the nations at Babel. Verses 2-4 present the indictment: these elohim have judged unjustly, shown partiality to the wicked, failed to defend the weak, and allowed the foundations of the earth to be shaken. Verses 6-7 deliver the sentence: 'I said, You are gods (elohim), sons of the Most High (bene Elyon), all of you; nevertheless, like men (ke-adam) you shall die, and fall like any prince (sar).' Divine beings are sentenced to mortality. Jesus quotes this psalm in John 10:34-36, and the NT's use of the passage confirms the divine council interpretation. Verse 8 is the climactic prayer: 'Arise, O God (Elohim), judge the earth; for you shall inherit all the nations!' — the call for YHWH to take back the nations he delegated at Babel.
 
-> God has taken his place in the great assembly; in the midst of the gods he holds judgment.
+> A Psalm of Asaph. God takes His stand in the congregation of God; He judges in the
+> midst of the gods.
 >
-> — Psalm 82:1 (ESV)
+> — Psalm 82:1 (Flow)
 
 #### Verse 1 — The Courtroom Opens: Elohim Among the Elohim
 
@@ -8705,9 +8713,10 @@ Psalm 82 is the divine council text. Everything converges here. The elohim who w
 
 Three rebellions demand three reversals, and Christ accomplishes all three. The Cross (Colossians 2:15) reverses Eden: Christ 'disarmed the rulers and authorities and put them to open shame, by triumphing over them.' The Greek thriambeuein ('triumphing') refers specifically to the Roman triumphal procession — a victorious general parading defeated enemies through the streets. The powers that the nachash unleashed in Eden are publicly disarmed at Golgotha. The Proclamation to imprisoned spirits (1 Peter 3:19) reverses Hermon: Christ 'proclaimed (kerysso) to the spirits in prison, who were formerly disobedient, when the patience of God waited in the days of Noah.' The verb is kerysso — 'to herald, to announce as a public crier' — NOT euangelizo ('to preach good news'). This is not a gospel invitation but a victory declaration to the imprisoned Watchers. Pentecost (Acts 2) reverses Babel: the Spirit falls and 'divided (diamerizo) tongues as of fire' appear — the same verb (diamerizo) used in the LXX of Deuteronomy 32:8 for God dividing mankind among the divine beings. What Babel divided, Pentecost reunites.
 
-> He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him.
+> Having stripped the rulers and the authorities, he made a public spectacle of them,
+> triumphing over them in it.
 >
-> — Colossians 2:15 (ESV)
+> — Colossians 2:15 (Flow)
 
 #### Figure: Grünewald’s Crucifixion — Reversal One, at the Cross
 
@@ -10016,9 +10025,11 @@ Christ's triple victory addresses the three rebellions at the level of the divin
 
 If Christ's triple victory is complete, why does the world still look like a war zone? Because the three reversals operate in the 'already/not yet' tension that defines the entire New Testament. The D-Day analogy is instructive: the Allied invasion of Normandy on June 6, 1944, was the decisive battle of World War II — after D-Day, the outcome was certain. But the war did not end on D-Day. Eleven months of fierce fighting followed before V-E Day on May 8, 1945. The Cross is D-Day: the decisive victory has been won, the powers have been disarmed, the outcome is certain. But V-E Day has not arrived. Ephesians 6:10-18 commands believers to put on the 'whole armor of God' precisely because 'we do not wrestle against flesh and blood, but against the rulers (archai), against the authorities (exousiai), against the cosmic powers (kosmokratores) over this present darkness.' The powers are disarmed but not yet eliminated. Revelation 20:1-10 narrates the final act: Satan bound, judged, and thrown into the lake of fire. First Corinthians 15:24-28 describes the endgame: Christ hands the kingdom to the Father 'after destroying every rule and every authority and power.'
 
-> For we do not wrestle against flesh and blood, but against the rulers, against the authorities, against the cosmic powers over this present darkness, against the spiritual forces of evil in the heavenly places.
+> For our wrestling is not against blood and flesh, but against the rulers, against the
+> authorities, against the world-powers of this darkness, against the spiritual forces
+> of wickedness in the heavenly places.
 >
-> — Ephesians 6:12 (ESV)
+> — Ephesians 6:12 (Flow)
 
 #### The D-Day Analogy — Decisive Victory, Ongoing War
 

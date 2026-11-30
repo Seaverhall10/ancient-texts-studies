@@ -5,8 +5,6 @@ description: "The author quotes a Dead Sea Scrolls variant of Deuteronomy 32:43 
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×5. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 The author quotes a Dead Sea Scrolls variant of Deuteronomy 32:43 that the standard Hebrew Bible doesn’t contain. The entire argument rests on the Son being higher than the council.
 
 ### 1. The Son Above All -- The Council Commanded to Worship {#heb-council-1}
@@ -15,9 +13,10 @@ The author quotes a Dead Sea Scrolls variant of Deuteronomy 32:43 that the stand
 
 Hebrews 1 opens with a seven-claim christological declaration and then deploys a catena of seven Old Testament quotations to prove a single point: the Son occupies a position within the divine council hierarchy that no angel has ever held. <span class="tag tag-a">[A]</span> The climactic citation in 1:6 -- 'Let all God's angels worship him' -- quotes Deuteronomy 32:43 in the LXX and DSS (4QDeuteronomyq) reading, a text the Masoretic tradition does not contain, proving the author worked from the same textual tradition as Qumran. <span class="tag tag-b">[B]</span> The catena is structured as a legal brief before the divine council itself, systematically establishing that the Son holds the supreme position -- heir, creator, radiance of glory, seated at the right hand, worshiped by the whole council. <span class="tag tag-c">[C]</span> The ANE pattern of a divine figure elevated above the council assembly finds its theological fulfillment here, but with a crucial difference: the Son is not a rival to the Father but his exact imprint (charakter) sharing his very substance (hypostasis).
 
-> And again, when he brings the firstborn into the world, he says, 'Let all God's angels worship him.'
+> And when again He brings the Firstborn into the inhabited world, He says, "And let all
+> the angels of God worship Him."
 >
-> — Hebrews 1:6 (ESV)
+> — Hebrews 1:6 (Flow)
 
 #### The Shift from Partial to Complete: Speaking Through the Son (1:1-2a)
 
@@ -102,9 +101,10 @@ The DSS connection at 1:6 is critical for the council lens. The author cites the
 
 Hebrews 2 addresses the consequence of the Son's superiority for covenant theology: if the Torah was delivered through angelic mediators, and if the Son is superior to all angels, then a covenant mediated directly through the Son must be superior to the Mosaic covenant. <span class="tag tag-a">[A]</span> Hebrews 2:2 explicitly states that 'the message declared by angels proved to be reliable,' confirmed by Acts 7:53 (Stephen's speech) and Galatians 3:19 ('the law was put in place through angels by an intermediary'). This is not polemical -- the angelic mediation was designed, reliable, and authoritative. <span class="tag tag-b">[B]</span> The logic of Hebrews' argument requires it: you do not replace a lower mediator with a higher one unless the higher is genuinely superior, and you do not abandon a reliable system unless a more-than-reliable one has arrived. <span class="tag tag-c">[C]</span> The temporary descent of the Son below the angels (v.9 -- 'for a little while lower than the angels') makes his exaltation above them all the more theologically dramatic.
 
-> For since the message declared by angels proved to be reliable, and every transgression or disobedience received a just retribution...
+> For if the word spoken through angels became firm, and every transgression and
+> disobedience received a just recompense,
 >
-> — Hebrews 2:2 (ESV)
+> — Hebrews 2:2 (Flow)
 
 #### The Angelic Mediation of Torah: Not a Fringe Idea (2:1-2)
 
@@ -183,9 +183,11 @@ Verse 5 introduces the cosmic governance dimension of the ekklesia: 'it was not 
 
 Hebrews 8-9 develops the tabernacle typology with a claim that only makes sense in the divine council framework: the earthly sanctuary is a 'copy and shadow of the heavenly things' (8:5). <span class="tag tag-a">[A]</span> The heavenly original that the tabernacle copies is the divine throne room -- the council chamber of Ezekiel 1, Daniel 7, 1 Enoch 14, and Revelation 4 -- the same throne room described with nearly identical vocabulary across 700 years of tradition. <span class="tag tag-b">[B]</span> The cherubim on the ark are not decorative; they represent the divine council members flanking YHWH's throne (Ezek 10), and the Holy of Holies is the earthly representation of the council's inner chamber. <span class="tag tag-a">[A]</span> Hebrews 9:23-24 states that 'the heavenly things themselves' needed purification through better sacrifices -- an extraordinary claim that Christ's work addressed not only human sin but the defilement of the heavenly realm itself -- with Christ's entry into heaven being entry into the real divine council throne room.
 
-> They serve a copy and shadow of the heavenly things. For when Moses was about to erect the tent, he was instructed by God, saying, 'See that you make everything according to the pattern that was shown you on the mountain.'
+> who serve a copy and shadow of the heavenly things, even as Moses was divinely warned,
+> being about to complete the tabernacle: "See," he says, "that you make all things
+> according to the pattern having been shown to you on the mountain."
 >
-> — Hebrews 8:5 (ESV)
+> — Hebrews 8:5 (Flow)
 
 #### The Copy and the Heavenly Original (8:1-5)
 
@@ -264,9 +266,12 @@ Hebrews 9:23 makes an extraordinary claim that only the council framework can ab
 
 Hebrews 12:22-24 provides the most explicit NT description of the divine council assembly in session: Mount Zion, the heavenly Jerusalem, innumerable angels in festal gathering (panegyris), the ekklesia of the firstborn enrolled in heaven, God the judge of all, the spirits of the righteous made perfect, and Jesus the mediator. <span class="tag tag-a">[A]</span> The ekklesia is not headed toward this assembly -- it has already 'come to' it (proselelythate -- perfect tense, completed action). <span class="tag tag-b">[B]</span> The term ekklesia here carries its full political weight: the governing assembly of citizens, the body with authority to act -- not a religious gathering but a governing council. <span class="tag tag-a">[A]</span> Verses 25-29 then announce the cosmic shaking that removes everything not of the kingdom, including the corrupt heavenly powers, quoting Haggai 2:6 in connection with Isaiah 24:21-22's simultaneous judgment of heavenly and earthly powers.
 
-> But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem, and to innumerable angels in festal gathering, and to the assembly of the firstborn who are enrolled in heaven...
+> But you have come to Mount Zion and to the city of the living God, the heavenly
+> Jerusalem, and to myriads of angels in festal assembly, and to the assembly of the
+> firstborn who are enrolled in the heavens, and to God the Judge of all, and to the
+> spirits of the righteous who have been made perfect,
 >
-> — Hebrews 12:22-23 (ESV)
+> — Hebrews 12:22-23 (Flow)
 
 #### You Have Already Come: Present Access to the Heavenly Assembly (12:18-22)
 
@@ -346,9 +351,11 @@ Verses 25-29 introduce the final shaking of the cosmic structure: everything tha
 
 The entire argument of Hebrews rests on a real hierarchy: Torah came through angelic council members (real, reliable, authoritative), and the new covenant comes through the Son who created the council. This insert traces the thread from Deuteronomy 32's assignment of nations to divine council members, through the Qumran 11QMelchizedek text that shows Second Temple Judaism already wrestling with the need for a superior heavenly mediator, to Hebrews' identification of Jesus as the one who holds that position. The tradition is not Hebrews' invention -- it was already present in the DSS and the Enoch literature. Hebrews identifies the person.
 
-> who has become a priest, not on the basis of a legal requirement concerning bodily descent, but by the power of an indestructible life. For it is witnessed of him, 'You are a priest forever, after the order of Melchizedek.'
+> who has come to be not according to a law of fleshly commandment, but according to the
+> power of an indestructible life. For it is witnessed: "You are a priest unto the age,
+> according to the order of Melchizedek."
 >
-> — Hebrews 7:16-17 (ESV)
+> — Hebrews 7:16-17 (Flow)
 
 #### The Problem the Old System Could Not Solve
 

@@ -5,8 +5,6 @@ description: "Four songs. Twelve Hebrew terms. One person who bears the covenant
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×5. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Four songs. Twelve Hebrew terms. One person who bears the covenant curse so the people receive the blessing. The Hebrew word mecholal means fatally pierced with a weapon — this is not metaphor.
 
 ### First Servant Song: The Chosen One Commissioned {#isa-servant-1}
@@ -15,9 +13,10 @@ Four songs. Twelve Hebrew terms. One person who bears the covenant curse so the 
 
 The first Servant Song opens with YHWH's own introduction of his servant: 'Behold my servant ('eved), whom I uphold (etomech-bo), my chosen (bechiyr), in whom my soul delights (ratsah)' (42:1). <span class="tag tag-a">[A]</span> This is commissioning language drawn directly from the divine council: YHWH presents his representative before the assembled heavens. <span class="tag tag-b">[B]</span> The servant's mandate is the broadest possible -- mishpat (justice/right order) to the nations (goyim) -- the very nations assigned to corrupt elohim at Babel (Deut 32:8). <span class="tag tag-b">[B]</span> His method is the opposite of every ANE divine warrior: not military conquest but patient, gentle, persistent care for the broken. <span class="tag tag-a">[A]</span> Matthew 12:18-21 quotes this passage directly and applies it to Jesus, making the NT identification unambiguous.
 
-> Behold my servant, whom I uphold, my chosen, in whom my soul delights; I have put my Spirit upon him; he will bring forth justice to the nations.
+> "Behold, My Servant, whom I uphold; My chosen one in whom My soul delights. I have put
+> My Spirit upon Him; He will bring forth justice to the nations.
 >
-> — Isaiah 42:1 (ESV)
+> — Isaiah 42:1 (Flow)
 
 #### The Presentation: YHWH Introduces His Servant (42:1)
 
@@ -83,9 +82,11 @@ Isaiah 42:1 is a divine council presentation scene. YHWH speaks to the assembled
 
 The Second Servant Song opens with the servant addressing not Israel but the nations directly: 'Listen to me, O coastlands, and give attention, you peoples from afar' (49:1). <span class="tag tag-a">[A]</span> The servant now speaks in first person, describing his pre-birth calling, his apparent failure, and his expanded mandate. <span class="tag tag-b">[B]</span> Verse 4's brutal honesty -- 'I have labored in vain; I have spent my strength for nothing and vanity' -- preserves the raw emotional texture of the servant's own assessment of his mission. <span class="tag tag-a">[A]</span> The theological climax comes in verse 6: the servant's scope is not merely to restore Israel but to be 'a light for the nations, that my salvation may reach to the end of the earth.' <span class="tag tag-a">[A]</span> Paul quotes this verse directly in Acts 13:47 as the mandate for Gentile mission.
 
-> He says: 'It is too light a thing that you should be my servant to raise up the tribes of Jacob and to bring back the preserved of Israel; I will make you as a light for the nations, that my salvation may reach to the end of the earth.'
+> He says, "It is too small a thing that You should be My Servant to raise up the tribes
+> of Jacob and to restore the preserved ones of Israel; I will also make You a light of
+> the nations so that My salvation may reach to the end of the earth."
 >
-> — Isaiah 49:6 (ESV)
+> — Isaiah 49:6 (Flow)
 
 #### The Servant Addresses the Nations (49:1-3)
 
@@ -155,9 +156,10 @@ Isaiah 49:1 begins with the servant directly addressing the nations -- performin
 
 The Third Servant Song is the most personally intimate of the four: the servant speaks in first person about YHWH's daily instruction and his own voluntary acceptance of suffering. <span class="tag tag-a">[A]</span> 'I gave my back to those who strike, and my cheeks to those who pull out the beard; I hid not my face from disgrace and spitting' (50:6) -- every verb is active. <span class="tag tag-b">[B]</span> The key is the word 'gave' ('natati'): this is not passive endurance but deliberate, chosen surrender to suffering. <span class="tag tag-a">[A]</span> The servant 'sets his face like flint' (50:7) -- challamish, the hardest stone -- toward whatever awaits him, sustained not by certainty of escape but by confidence in YHWH's vindication. <span class="tag tag-b">[B]</span> Luke 9:51 uses identical language when Jesus 'set his face to go to Jerusalem,' making the allusion impossible to miss.
 
-> But the Lord GOD helps me; therefore I have not been disgraced; therefore I have set my face like a flint, and I know that I shall not be put to shame.
+> For the Lord YHWH helps Me, therefore I am not disgraced. Therefore I have set My face
+> like flint, and I know that I will not be ashamed.
 >
-> — Isaiah 50:7 (ESV)
+> — Isaiah 50:7 (Flow)
 
 #### Daily Formation: The Servant as YHWH's Student (50:4-5)
 
@@ -226,9 +228,10 @@ Isaiah 50:8-9 deploys explicit divine council legal language: 'He who vindicates
 
 The most explicit Messianic prophecy in the entire OT. <span class="tag tag-a">[A]</span> The Fourth Servant Song opens with exaltation ('he shall be high and lifted up,' rum ve-nasa -- the identical phrase used of YHWH himself in Isaiah 6:1) before descending into the most detailed description of substitutionary suffering in the Hebrew Bible. <span class="tag tag-a">[A]</span> The Hebrew of Isaiah 53 is a technical masterpiece: 'asham (guilt offering) is the specific Levitical sacrifice for intentional covenant violations; mecholal (pierced) means fatally wounded with a weapon; yatsdiq (he shall justify) is divine-court language for vindicating the accused. <span class="tag tag-b">[B]</span> All four atonement models -- substitution, ransom, Christus Victor, and reconciliation -- have direct textual roots here, though Western theology since Anselm (1098 AD) has overemphasized penal substitution at the expense of the Christus Victor model that dominated the early church.
 
-> But he was pierced for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his wounds we are healed.
+> But He was pierced for our transgressions, He was crushed for our iniquities; the
+> chastening for our peace fell upon Him, and by His wounds we are healed.
 >
-> — Isaiah 53:5 (ESV)
+> — Isaiah 53:5 (Flow)
 
 #### The Opening Reversal: High and Lifted Up (52:13-15)
 
@@ -309,9 +312,11 @@ Isaiah 53:11-12 is packed with divine council courtroom language. 'By his knowle
 
 A synthesis of the divine council framework running through all four Servant Songs. <span class="tag tag-b">[B]</span> The riv (covenant lawsuit) tradition positions the prophets as YHWH's covenant prosecutors; the Servant is the one who absorbs the sentence the prosecution demanded. <span class="tag tag-a">[A]</span> Isaiah 53:11's yatsdiq language is explicit divine-courtroom vocabulary: the servant as cosmic defense attorney causing many to be declared righteous. <span class="tag tag-b">[B]</span> The Day of Atonement typology of Leviticus 16 finds its double fulfillment in the servant: he is simultaneously the slaughtered goat (blood brought into the Holy of Holies) and the Azazel goat (sins carried away permanently). <span class="tag tag-c">[C]</span> According to 1 Enoch, Azazel taught forbidden knowledge, and Leviticus 16 sends the sins back to their originator -- the servant completes this removal permanently.
 
-> Out of the anguish of his soul he shall see and be satisfied; by his knowledge shall the righteous one, my servant, make many to be accounted righteous, and he shall bear their iniquities.
+> As a result of the anguish of His soul, He will see it and be satisfied; by His
+> knowledge the Righteous One, My Servant, will justify the many, for He will bear their
+> iniquities.
 >
-> — Isaiah 53:11 (ESV)
+> — Isaiah 53:11 (Flow)
 
 #### The Riv Framework: From Prosecution to Sentence to Acquittal
 

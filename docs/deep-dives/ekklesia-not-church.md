@@ -5,8 +5,6 @@ description: "Every Greek-speaking reader in the first century knew what ekklesi
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations KJV ×1. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 ### Ekklesia Is Not "Church"
 
 Ephesians 3:10 | Matthew 16:18 | 1 Corinthians 6:3

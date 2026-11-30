@@ -5,8 +5,6 @@ description: "Follow the Seed promise from Genesis 3:15 through every major prop
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×17. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Follow the Seed promise from Genesis 3:15 through every major prophecy to its fulfillment in Christ
 
 This is not a single ancient text but a comprehensive thematic study tracing the messianic promise from its first announcement in Genesis 3:15 through every major prophecy to its fulfillment in Christ. Draws from canonical Scripture (Genesis, Psalms, Isaiah, Daniel, Micah, Zechariah, Matthew, Luke, John, Hebrews, Revelation), Second Temple literature (1 Enoch, Dead Sea Scrolls 11QMelch, Psalms of Solomon 17), and ancient Near Eastern royal ideology. Each claim is tagged with evidence classification: A (direct Scripture), B (valid inference), C (ancient parallels).
@@ -19,7 +17,7 @@ Key Hebrew terms: zera (seed), mashiach (anointed one), goel (kinsman-redeemer),
 
 Every prophecy is examined in its original Hebrew/Greek with grammatical parsing before theological conclusions are drawn.
 
-Source note on translation: Scripture quotations primarily from ESV with original-language interlinear parsing. Key terms: zera (seed), mashiach (anointed), shevet (scepter), ebed YHWH (Servant of the LORD), bar enash (Son of Man).
+Source note on translation: Scripture quotations are Flow. Key terms: zera (seed), mashiach (anointed), shevet (scepter), ebed YHWH (Servant of the LORD), bar enash (Son of Man).
 
 ## Part I: The Seed Promise {#messianic-protoevangelium}
 
@@ -27,11 +25,12 @@ Source note on translation: Scripture quotations primarily from ESV with origina
 
 *Genesis 3:15; Revelation 12:1-5; Romans 16:20*
 
-Before the first human generation is born, God speaks the first prophecy in all of Scripture directly to the serpent: 'I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel' (Genesis 3:15, ESV). This single verse -- the protoevangelium, the 'first gospel' -- establishes the trajectory of all redemptive history. A Seed is coming. He will be wounded, but He will crush the serpent. The war between the two lineages -- the seed of the woman and the seed of the serpent -- will drive the narrative from Cain and Abel through David and Goliath to the Cross and the empty tomb.
+Before the first human generation is born, God speaks the first prophecy in all of Scripture directly to the serpent: 'I will put hostility between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel."' (Genesis 3:15, Flow). This single verse -- the protoevangelium, the 'first gospel' -- establishes the trajectory of all redemptive history. A Seed is coming. He will be wounded, but He will crush the serpent. The war between the two lineages -- the seed of the woman and the seed of the serpent -- will drive the narrative from Cain and Abel through David and Goliath to the Cross and the empty tomb.
 
-> I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.
+> I will put hostility between you and the woman, and between your seed and her seed. He
+> will crush your head, and you will strike his heel."
 >
-> — Genesis 3:15 (ESV)
+> — Genesis 3:15 (Flow)
 
 #### Figure: The Seed of the Woman Crushes the Serpent
 
@@ -109,9 +108,10 @@ Genesis 3 is a divine council rebellion narrative. The nachash is not a talking 
 
 In Genesis 12, God narrows the Seed promise from all humanity to one man: 'I will make of you a great nation, and I will bless you and make your name great, so that you will be a blessing... and in you all the families of the earth shall be blessed' (Genesis 12:2-3). This is the Abrahamic covenant -- the most important covenant in Scripture, cited more than any other in the New Testament. Through Abraham's singular Seed (Galatians 3:16), every nation will be reclaimed from the disinheritance of Babel. God walks between the pieces alone, shouldering the full weight of the covenant on Himself.
 
-> I will bless those who bless you, and him who dishonors you I will curse, and in you all the families of the earth shall be blessed.
+> I will bless those who bless you, and whoever curses you I will curse; and all the
+> families of the earth will be blessed through you."
 >
-> — Genesis 12:3 (ESV)
+> — Genesis 12:3 (Flow)
 
 #### The Call — 'Go from Your Country'
 
@@ -176,9 +176,10 @@ The Abrahamic covenant is God's direct response to the Babel event and its divin
 
 Genesis 22 is the most dramatic chapter in the patriarchal narrative -- the Aqedah, the Binding of Isaac. God commands Abraham to sacrifice his only beloved son on a mountain in the land of Moriah. Abraham obeys. Isaac carries the wood up the mountain on his own back. When Isaac asks, 'Where is the lamb?' Abraham speaks prophecy: 'God will provide for himself the lamb for a burnt offering, my son' (Genesis 22:8). A ram is substituted at the last moment, and Abraham names the place YHWH Yireh -- 'The LORD will provide.' The mountain of Moriah is the future site of Solomon's Temple and the hill where another Father will offer His only beloved Son.
 
-> Abraham said, 'God will provide for himself the lamb for a burnt offering, my son.' So they went both of them together.
+> Abraham answered, "God himself will provide the lamb for the burnt offering, my son."
+> And the two of them went on together.
 >
-> — Genesis 22:8 (ESV)
+> — Genesis 22:8 (Flow)
 
 #### Figure: Rembrandt -- The Angel Stops the Knife
 
@@ -251,11 +252,12 @@ The Aqedah occurs 'in the land of Moriah' (Genesis 22:2), which 2 Chronicles 3:1
 
 *Genesis 49:8-12; Numbers 24:17; Revelation 5:5*
 
-On his deathbed, Jacob gathers his twelve sons and speaks prophetic blessings over each. When he reaches Judah -- not the firstborn Reuben, not Joseph the favored -- the language shifts into royal, messianic register: 'The scepter shall not depart from Judah, nor the ruler's staff from between his feet, until tribute comes to him; and to him shall be the obedience of the peoples' (Genesis 49:10, ESV). The Seed is now identified as a king from Judah's line. The mysterious word 'Shiloh' -- 'he to whom it belongs' -- points to a future ruler before whom all nations will bow.
+On his deathbed, Jacob gathers his twelve sons and speaks prophetic blessings over each. When he reaches Judah -- not the firstborn Reuben, not Joseph the favored -- the language shifts into royal, messianic register: 'The scepter shall not depart from Judah, nor the ruler'The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he to whom it belongs comes and the obedience of the nations is his.' (Genesis 49:10, Flow). The Seed is now identified as a king from Judah's line. The mysterious word 'Shiloh' -- 'he to whom it belongs' -- points to a future ruler before whom all nations will bow.
 
-> The scepter shall not depart from Judah, nor the ruler's staff from between his feet, until tribute comes to him; and to him shall be the obedience of the peoples.
+> The scepter will not depart from Judah, nor the ruler’s staff from between his feet,
+> until he to whom it belongs comes and the obedience of the nations is his.
 >
-> — Genesis 49:10 (ESV)
+> — Genesis 49:10 (Flow)
 
 #### The Bypassed Firstborn — God's Sovereign Election
 
@@ -272,7 +274,7 @@ Jacob's blessing of Judah begins with lion imagery of escalating power: 'Judah i
 
 #### Shiloh — The One to Whom It Belongs
 
-The crux of Genesis 49:10 is the word 'Shiloh,' one of the most debated terms in Old Testament scholarship. The ESV renders it 'until tribute comes to him,' but the underlying Hebrew has been parsed in several ways. The most ancient reading -- supported by the Targums, the Talmud, and the Dead Sea Scrolls -- is messianic. Targum Onqelos translates it directly: 'until the time that King Messiah shall come, whose is the kingdom.' The Babylonian Talmud (Sanhedrin 98b) lists 'Shiloh' as one of the names of the Messiah. The Qumran pesher on Genesis (4Q252) reads it as referring to 'the Messiah of Righteousness, the Branch of David.' Linguistically, shiloh may derive from shal-loh, meaning 'he to whom it belongs' -- the one who possesses rightful authority. Ezekiel 21:27 may echo this: 'It shall not be restored until he comes to whom judgment belongs (asher-lo hammishpat), and I will give it to him' (author's translation). The convergence of ancient sources is remarkable: Jewish, Samaritan, and Christian traditions all read Genesis 49:10 as a prophecy of a specific future ruler from Judah to whom universal authority belongs. The scepter has a destination. It is heading toward one person.
+The crux of Genesis 49:10 is the word 'Shiloh,' one of the most debated terms in Old Testament scholarship. A former English rendering renders it 'until tribute comes to him,' but the underlying Hebrew has been parsed in several ways. The most ancient reading -- supported by the Targums, the Talmud, and the Dead Sea Scrolls -- is messianic. Targum Onqelos translates it directly: 'until the time that King Messiah shall come, whose is the kingdom.' The Babylonian Talmud (Sanhedrin 98b) lists 'Shiloh' as one of the names of the Messiah. The Qumran pesher on Genesis (4Q252) reads it as referring to 'the Messiah of Righteousness, the Branch of David.' Linguistically, shiloh may derive from shal-loh, meaning 'he to whom it belongs' -- the one who possesses rightful authority. Ezekiel 21:27 may echo this: 'It shall not be restored until he comes to whom judgment belongs (asher-lo hammishpat), and I will give it to him' (author's translation). The convergence of ancient sources is remarkable: Jewish, Samaritan, and Christian traditions all read Genesis 49:10 as a prophecy of a specific future ruler from Judah to whom universal authority belongs. The scepter has a destination. It is heading toward one person.
 
 #### The Obedience of the Peoples — Universal Kingship
 
@@ -337,9 +339,10 @@ Revelation 5 places the fulfillment of Genesis 49:10 squarely in the divine coun
 
 At the end of his life, Moses delivers a promise that shapes Israel's messianic expectation for over a thousand years: 'The LORD your God will raise up for you a prophet like me from among you, from your brothers -- it is to him you shall listen' (Deuteronomy 18:15). No prophet in Israel's history fully satisfies this promise. The Torah itself testifies: 'There has not arisen a prophet since in Israel like Moses, whom the LORD knew face to face' (Deuteronomy 34:10). The expectation of 'the Prophet' remained alive through the Second Temple period and was applied directly to Jesus by Peter at Pentecost.
 
-> The LORD your God will raise up for you a prophet like me from among you, from your brothers -- it is to him you shall listen.
+> YHWH your God will raise up for you a prophet like me from among you, from your
+> brothers -- it is to him you shall listen --
 >
-> — Deuteronomy 18:15 (ESV)
+> — Deuteronomy 18:15 (Flow)
 
 #### Moses' Unique Status — The Standard Set
 
@@ -411,11 +414,14 @@ Moses' unique status as 'face to face' prophet (Deuteronomy 34:10) places him in
 
 *Psalm 22:1-31; Matthew 27:35-46; John 19:23-24*
 
-A thousand years before Rome invented crucifixion, David wrote Psalm 22. The parallels to the crucifixion of Jesus are so precise that the psalm reads like an eyewitness account written a millennium in advance. 'My God, my God, why have you forsaken me?' (22:1) -- the exact words Jesus cries from the cross. 'They have pierced my hands and my feet' (22:16, following the LXX/DSS reading ka'aru; the MT reads ka'ari, 'like a lion' — ESV follows the LXX/DSS). 'They divide my garments among them, and for my clothing they cast lots' (22:18). This is not vague symbolism or retroactive eisegesis. This is prophecy of staggering specificity.
+A thousand years before Rome invented crucifixion, David wrote Psalm 22. The parallels to the crucifixion of Jesus are so precise that the psalm reads like an eyewitness account written a millennium in advance. 'My God, my God, why have you forsaken me?' (22:1) -- the exact words Jesus cries from the cross. 'My strength is dried up like a potsherd, and my tongue cleaves to my jaws; and You lay me in the dust of death.' (psalms 22:16, Flow). 'They divide my garments among them, and for my clothing they cast lots' (22:18). This is not vague symbolism or retroactive eisegesis. This is prophecy of staggering specificity.
 
-> For dogs encompass me; a company of evildoers encircles me; they have pierced my hands and my feet -- I can count all my bones -- they stare and gloat over me; they divide my garments among them, and for my clothing they cast lots.
+> My strength is dried up like a potsherd, and my tongue cleaves to my jaws; and You lay
+> me in the dust of death. For dogs have surrounded me; a band of evildoers has
+> encompassed me; they pierced my hands and my feet. I can count all my bones. They
+> look, they stare at me.
 >
-> — Psalm 22:16-18 (ESV)
+> — Psalm 22:16-18 (Flow)
 
 #### The Cry — 'My God, My God, Why Have You Forsaken Me?'
 
@@ -490,9 +496,10 @@ Psalm 22 moves from the dereliction of the sufferer to a cosmic proclamation: 'A
 
 Isaiah 52:13-53:12 is the fourth and climactic Servant Song, and it contains the most detailed prophecy of the Messiah's suffering, death, and resurrection in the entire Old Testament. 'He was pierced for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his wounds we are healed' (Isaiah 53:5). The passage describes vicarious, substitutionary atonement with a clarity that leaves the Ethiopian eunuch stunned: 'About whom, I ask you, does the prophet say this -- about himself or about someone else?' (Acts 8:34).
 
-> But he was pierced for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his wounds we are healed.
+> But He was pierced for our transgressions, He was crushed for our iniquities; the
+> chastening for our peace fell upon Him, and by His wounds we are healed.
 >
-> — Isaiah 53:5 (ESV)
+> — Isaiah 53:5 (Flow)
 
 #### Figure: Raphael -- The Prophet Isaiah
 
@@ -567,9 +574,15 @@ Isaiah 52:13 opens with YHWH's own voice introducing the Servant to the divine c
 
 While Daniel prays for Jerusalem's restoration, the angel Gabriel appears with the most mathematically precise prophecy in Scripture: 'Seventy weeks are decreed about your people and your holy city, to finish the transgression, to put an end to sin, and to atone for iniquity, to bring in everlasting righteousness, to seal both vision and prophet, and to anoint a most holy place' (Daniel 9:24). The 'seventy weeks' are weeks of years -- 490 years, with 483 years counting down to the arrival of 'Messiah the Prince.' After that, 'Messiah shall be cut off and shall have nothing.' Gabriel gives Daniel a timetable for the Cross.
 
-> Know therefore and understand that from the going out of the word to restore and build Jerusalem to the coming of an anointed one, a prince, there shall be seven weeks and sixty-two weeks... And after the sixty-two weeks, an anointed one shall be cut off and shall have nothing.
+> Know therefore and understand that from the going out of the word to restore and build
+> Jerusalem to the coming of an anointed one, a prince, there shall be seven weeks. Then
+> for sixty-two weeks it shall be built again with squares and moat, but in a troubled
+> time. And after the sixty-two weeks, an anointed one shall be cut off and shall have
+> nothing. And the people of the prince who is to come shall destroy the city and the
+> sanctuary. Its end shall come with a flood, and to the end there shall be war.
+> Desolations are decreed.
 >
-> — Daniel 9:25-26 (ESV)
+> — Daniel 9:25-26 (Flow)
 
 #### Daniel's Prayer — The Context of the Revelation
 
@@ -645,9 +658,12 @@ Gabriel -- one of the chief angels of the divine council -- personally delivers 
 
 The first fulfillment narratives in the New Testament are birth narratives, and Matthew structures his account as a cascade of fulfilled prophecy. 'All this took place to fulfill what the Lord had spoken by the prophet: "Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel"' (Matthew 1:22-23, citing Isaiah 7:14). Jesus is born in Bethlehem, fulfilling Micah 5:2. The magi arrive from the east. Herod massacres the infants. The family flees to Egypt, fulfilling Hosea 11:1. Every detail is orchestrated to demonstrate that this child is the Seed long promised.
 
-> All this took place to fulfill what the Lord had spoken by the prophet: 'Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel' (which means, God with us).
+> Now all this came to pass so that what was spoken by the Lord through the prophet
+> might be fulfilled, saying, "Behold, the virgin shall be with child and shall bear a
+> Son, and they shall call His name Emmanuel," which is, being translated, "God with
+> us."
 >
-> — Matthew 1:22-23 (ESV)
+> — Matthew 1:22-23 (Flow)
 
 #### The Virgin Conception — Isaiah 7:14 Fulfilled
 
@@ -722,9 +738,10 @@ Luke's birth narrative includes a stunning divine council moment: 'And suddenly 
 
 While Matthew begins with a genealogy tracing Jesus back to Abraham, John begins before creation itself: 'In the beginning was the Word, and the Word was with God, and the Word was God' (John 1:1). The Logos theology of John's prologue is the most exalted christological statement in Scripture. The Messiah is not merely a human descendant of David -- He is the pre-existent divine Word through whom all things were made, the light that shines in the darkness, and the one who 'became flesh and dwelt among us' (1:14). The Seed of the woman is the God of Genesis 1.
 
-> And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.
+> And the Word became flesh and tabernacled among us, and we beheld his glory, glory as
+> of the Only-Begotten from the Father, full of grace and truth.
 >
-> — John 1:14 (ESV)
+> — John 1:14 (Flow)
 
 #### In the Beginning Was the Word — Before Genesis 1
 
@@ -798,9 +815,10 @@ John 1:1 places the Word 'with God' (pros ton theon) before creation -- the divi
 
 At Calvary, every messianic prophecy converges simultaneously. Psalm 22 is fulfilled blow by blow -- the cry of dereliction, the mocking, the pierced hands, the divided garments, the cast lots. Isaiah 53 is enacted in real time -- the silence before accusers, the numbering with transgressors, the grave with the rich. Genesis 3:15 reaches its climax -- the serpent strikes the Seed's heel, and the heel-wound becomes the mechanism of the head-crush. Jesus' final word, 'Tetelestai' ('It is finished'), corresponds to the last line of Psalm 22: 'He has done it.' The threads of a thousand years of prophecy knot together on a Roman cross outside Jerusalem.
 
-> When Jesus had received the sour wine, he said, 'It is finished,' and he bowed his head and gave up his spirit.
+> When therefore Jesus received the sour wine, he said, "It is finished." And having
+> bowed his head, he delivered up the spirit.
 >
-> — John 19:30 (ESV)
+> — John 19:30 (Flow)
 
 #### Figure: Velazquez -- Christ Crucified
 
@@ -875,9 +893,10 @@ At the Cross, the divine council's rebel members believe they have won. 'None of
 
 The messianic thread that began in Eden reaches its cosmic completion in the final chapters of Revelation. The Seed who was promised, who was narrowed through Abraham and Judah and David, who suffered as the Servant, who died on the Cross and rose from the dead -- now rides from heaven as 'King of kings and Lord of lords' (Revelation 19:16). The serpent is cast into the lake of fire. Death itself is destroyed. The tree of life, barred since Genesis 3, stands again in the new Jerusalem. The promise is kept. The story is done.
 
-> On his robe and on his thigh he has a name written, King of kings and Lord of lords.
+> And He has upon His garment and upon His thigh a name written: King of kings and Lord
+> of lords.
 >
-> — Revelation 19:16 (ESV)
+> — Revelation 19:16 (Flow)
 
 #### The Rider on the White Horse — The Seed Returns
 

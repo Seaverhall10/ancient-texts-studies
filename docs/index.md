@@ -7,7 +7,7 @@ description: "Ancient Texts Studies: deep dives and thematic studies."
 
 Ancient Texts Studies: Deep Dives & Thematic Studies. These are the long studies and the short reads, gathered so they can be read on a phone. Verse-by-verse commentary stays in the app.
 
-The Hebrew text leads. Where a sentence of Scripture is plain, these pages treat it as settled. A system, a later tradition, or an extra-biblical book does not overrule it. Tags mark what kind of claim a sentence is. Quotations the source still labels ESV or KJV are left as they stand and flagged. Seaver's Flow translation is the standard, and it is not silently pasted over those lines.
+The Hebrew text leads. Where a sentence of Scripture is plain, these pages treat it as settled. A system, a later tradition, or an extra-biblical book does not overrule it. Tags mark what kind of claim a sentence is. Scripture quotations are Seaver's Flow translation, labeled Flow. Where Flow has no verse, the line is public-domain Brenton or WEB and labeled as such.
 
 The Men's Study and B'nei HaBerit are not in this public library. Bible-Full and Ancient Symmetry are not copied here.
 

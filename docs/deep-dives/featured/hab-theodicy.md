@@ -5,8 +5,6 @@ description: "The prophet demands answers and God’s response is worse than the
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×3. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 The prophet demands answers and God’s response is worse than the question. Habakkuk 2:4 — “the righteous shall live by faith” — is quoted three times in the NT. Each author draws something different.
 
 ### 1. How Long, O Lord -- The Prophet Confronts God {#habakkuk-theodicy-1}
@@ -21,9 +19,11 @@ Valid inference: Habakkuk is not doubting YHWH's existence. He is a covenant par
 
 Open question: the second complaint sharpens the problem. How can the God whose eyes are too pure to approve evil use a more wicked nation as his instrument?
 
-> You who are of purer eyes than to see evil and cannot look at wrong, why do you idly look at traitors and remain silent when the wicked swallows up the man more righteous than he?
+> You who are of eyes too pure to see evil, and who cannot look upon trouble (amal) —
+> why do you look upon those who deal treacherously? Why are you silent when the wicked
+> swallows up the man more righteous than he?
 >
-> — Habakkuk 1:13 (ESV)
+> — Habakkuk 1:13 (Flow)
 
 #### The First Complaint: The Anatomy of an Unanswered Cry (1:1-4)
 
@@ -125,9 +125,10 @@ Translation pressure point: the Hebrew has a possessive form, often rendered 'hi
 
 Canonical connection: Paul uses Habakkuk 2:4 in Romans and Galatians for justification by faith, while Hebrews uses it to call a suffering community to perseverance.
 
-> Behold, his soul is puffed up; it is not upright within him, but the righteous shall live by his faith.
+> Behold, his soul is puffed up; it is not upright within him. But the righteous shall
+> live by his faithfulness (emunah).
 >
-> — Habakkuk 2:4 (ESV)
+> — Habakkuk 2:4 (Flow)
 
 #### The Watchtower: A Posture, Not Just a Location (2:1)
 
@@ -237,9 +238,12 @@ Valid inference: the vision does not answer every theodicy question directly. It
 
 Reader takeaway: Habakkuk ends by choosing joy in YHWH even if every visible source of provision collapses.
 
-> Though the fig tree should not blossom, nor fruit be on the vines, the produce of the olive fail and the fields yield no food, the flock be cut off from the fold and there be no herd in the stalls, yet I will rejoice in the LORD; I will take joy in the God of my salvation.
+> Though the fig tree should not blossom, and there be no fruit on the vines; though the
+> produce of the olive fail, and the fields yield no food; though the flock be cut off
+> from the fold, and there be no herd in the stalls — yet I will rejoice ('agilah) in
+> YHWH; I will exult in the God of my salvation (Elohe yish'i).
 >
-> — Habakkuk 3:17-18 (ESV)
+> — Habakkuk 3:17-18 (Flow)
 
 #### In Wrath, Remember Mercy: The Plea That Frames the Theophany (3:1-2)
 

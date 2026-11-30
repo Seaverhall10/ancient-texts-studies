@@ -5,8 +5,6 @@ description: "Fourteen OT figures whose lives mirror Jesus in stunning detail �
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×18. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Fourteen OT figures whose lives mirror Jesus in stunning detail — sold for silver, offered on a mountain, same name, raised from the pit. God writing the ending into the earlier chapters.
 
 All parallels are grounded in canonical Old and New Testament texts. The New Testament itself identifies many of these figures as types of Christ — Adam (Rom 5:14), Moses (Deut 18:15; Acts 3:22), Jonah (Matt 12:40), Melchizedek (Heb 7), Isaac (Heb 11:17-19), David (Acts 2:25-36). Additional parallels marked <span class="tag tag-b">[B]</span> or <span class="tag tag-c">[C]</span> draw from textual, structural, and historical evidence.
@@ -19,9 +17,10 @@ All parallels are grounded in canonical Old and New Testament texts. The New Tes
 
 Adam is the only Old Testament figure the New Testament explicitly calls a 'type' (typos) of Christ. Paul builds two chapters of theology on the Adam-Christ comparison — Romans 5 and 1 Corinthians 15 — making this the most theologically developed typology in all of Scripture. The parallels run deep: both are called 'Son of God,' both face a test involving a tree and a choice, both have their sides opened to bring forth a companion, both are given dominion over the earth. But the parallels are defined by reversal: where Adam failed, Jesus succeeded. Adam's disobedience brought death to the human race; Jesus' obedience brought life. The tree of knowledge was the instrument of the fall; the tree of the cross was the instrument of redemption. Adam was made from the earth and returned to dust; Jesus came from heaven and ascended back. Paul calls Adam 'the first man' and Jesus 'the last Adam' — not the second Adam, but the last. There will be no other. The pattern that started in Eden reaches its final form at Calvary and the empty tomb.
 
-> Yet death reigned from Adam to Moses, even over those whose sinning was not like the transgression of Adam, who was a type of the one who was to come.
+> But death reigned from Adam until Moses, even over those who had not sinned in the
+> likeness of the transgression of Adam, who is a type of the one to come.
 >
-> — Romans 5:14 (ESV)
+> — Romans 5:14 (Flow)
 
 #### The Parallels at a Glance
 
@@ -152,9 +151,10 @@ Adam was created as God's image-bearer — his royal representative within the c
 
 The Aqedah — the Binding of Isaac in Genesis 22 — is the most emotionally devastating chapter in the patriarchal narratives and one of the clearest previews of the cross in the entire Old Testament. God commands Abraham to offer his 'son, your only son Isaac, whom you love' (Gen 22:2) — language that mirrors the New Testament description of Jesus as God's 'only Son' whom he 'loved' (John 3:16). Isaac carries the wood for his own sacrifice up the mountain (Gen 22:6), just as Jesus carried his own cross (John 19:17). The location is Mount Moriah — the same mountain complex where Solomon will build the temple (2 Chr 3:1) and in the same region where Jesus will be crucified. Abraham tells Isaac 'God will provide for himself the lamb for a burnt offering' (Gen 22:8) — a prophetic statement that looks past the ram caught in the thicket to the Lamb of God who takes away the sin of the world. Hebrews 11:19 says Abraham reasoned that God could raise Isaac from the dead, and 'figuratively speaking, he did receive him back' — a third-day resurrection preview. The parallels are so numerous and so specific that Genesis 22 reads less like a standalone narrative and more like a dress rehearsal for Calvary.
 
-> Abraham said, 'God will provide for himself the lamb for a burnt offering, my son.' So they went both of them together.
+> Abraham answered, "God himself will provide the lamb for the burnt offering, my son."
+> And the two of them went on together.
 >
-> — Genesis 22:8 (ESV)
+> — Genesis 22:8 (Flow)
 
 #### The Parallels at a Glance
 
@@ -242,9 +242,10 @@ The Aqedah carries divine council overtones that the book of Jubilees makes expl
 
 Jacob is a more complex type than Adam or Isaac because the parallels are structural rather than point-by-point. Jacob is not a preview of Jesus in the same way Isaac is — Jesus was not a deceiver who cheated his brother. Rather, Jacob's story previews the pattern of Israel itself, and Jesus comes as Israel's ultimate representative, succeeding where Israel failed. The key connection is Jacob's ladder (Gen 28:12) — Jesus explicitly claims it: 'You will see heaven opened, and the angels of God ascending and descending on the Son of Man' (John 1:51). Jesus IS the ladder. He is the connection point between heaven and earth that Jacob saw in a dream. Jacob wrestled with God at Peniel and was wounded and renamed (Gen 32:24-30). Jesus wrestled in prayer at Gethsemane and emerged with the wounds that would save the world. Jacob had twelve sons who became the twelve tribes. Jesus chose twelve apostles to reconstitute Israel. Jacob blessed his sons with prophetic words before his death (Gen 49). Jesus gave his disciples final words of promise and commission before his death (John 14-17). The parallels are not surface-level coincidence but deep structural echoes of a God who writes the same patterns across centuries.
 
-> And he said to him, 'Truly, truly, I say to you, you will see heaven opened, and the angels of God ascending and descending on the Son of Man.'
+> And he says to him, "Amen, amen, I say to you, you will see heaven opened and the
+> angels of God ascending and descending upon the Son of Man."
 >
-> — John 1:51 (ESV)
+> — John 1:51 (Flow)
 
 #### The Parallels at a Glance
 
@@ -335,9 +336,10 @@ Jacob's ladder (Gen 28:12) is a divine council image. The sulam connects the ear
 
 Joseph is the most extensive type of Christ in the entire Old Testament. No other figure parallels Jesus in as many specific, sequential details. He was the beloved son of his father, sent to his brothers, hated and rejected by them, stripped of his robe, sold for silver, thrown into a pit, falsely accused, numbered with two prisoners (one saved, one condemned), exalted from the dungeon to the right hand of power, given a new name and universal authority, became the bread-giver to the world during famine, was unrecognized by his brothers the first time they came, recognized the second time, wept over them, forgave them, and saved the very people who had tried to destroy him. Twenty-one specific parallels — and the New Testament never explicitly calls Joseph a type of Christ. It does not need to. The text screams it. No human author coordinated the details of Joseph's life with the details of Jesus' life across seventeen centuries. Forty authors, fifteen centuries, one pattern. This is either the most extraordinary coincidence in literary history or the fingerprint of a single Author writing across time.
 
-> As for you, you meant evil against me, but God meant it for good, to bring it about that many people should be kept alive, as they are today.
+> You intended to harm me, but God intended it for good to accomplish what is now being
+> done, the saving of many lives.
 >
-> — Genesis 50:20 (ESV)
+> — Genesis 50:20 (Flow)
 
 #### Figure: Tissot -- Joseph Sold into Egypt
 
@@ -470,9 +472,10 @@ Joseph's story embodies the cosmic pattern that defines divine council theology:
 
 No single Old Testament figure prefigures Jesus more comprehensively than Moses. The parallels are not incidental — they are structural, spanning birth, calling, ministry, provision, intercession, and covenant mediation. Pharaoh slaughtered male infants at Moses' birth; Herod slaughtered male infants at Jesus' birth. Moses was hidden in Egypt to survive; Jesus was hidden in Egypt to survive. Moses fasted 40 days on the mountain; Jesus fasted 40 days in the wilderness. Moses mediated the old covenant at Sinai; Jesus mediated the new covenant at the cross. Moses gave the law from a mountain; Jesus delivered the Sermon on the Mount. Moses fed the people with manna from heaven; Jesus declared 'I am the bread that came down from heaven.' Moses lifted the bronze serpent for healing; Jesus was lifted on the cross for salvation. And Moses himself prophesied it: 'The LORD your God will raise up for you a prophet like me from among your brothers' (Deut 18:15). Peter confirms this is Jesus (Acts 3:22). Stephen confirms it again (Acts 7:37). The pattern is deliberate. God was writing the gospel in Moses' life fifteen centuries before Bethlehem.
 
-> The LORD your God will raise up for you a prophet like me from among you, from your brothers — it is to him you shall listen.
+> YHWH your God will raise up for you a prophet like me from among you, from your
+> brothers -- it is to him you shall listen --
 >
-> — Deuteronomy 18:15 (ESV)
+> — Deuteronomy 18:15 (Flow)
 
 #### Figure: Michelangelo -- The Bronze Serpent
 
@@ -610,9 +613,10 @@ Moses' encounters with Yahweh reveal the boundary between human and divine acces
 
 Joshua is the only Old Testament type who shares Jesus' actual name. Yehoshua — 'Yahweh saves' — is the Hebrew form of the Greek Iesous, which we transliterate as Jesus. This is not a minor detail. When the angel told Joseph 'you shall call his name Jesus, for he will save his people from their sins' (Matt 1:21), the name carried 1,400 years of history. Joshua succeeded Moses, led the people across the Jordan into the promised land, conquered Jericho by faith, and distributed the inheritance among the tribes. At every step, his life enacts what Jesus would accomplish spiritually: leading God's people where the Law cannot take them, conquering strongholds not by human strength but by divine power, and distributing an eternal inheritance. Hebrews 4:8 makes the connection explicit: 'For if Joshua had given them rest, God would not have spoken of another day later on.' Joshua pointed to a rest he could not fully provide. Jesus IS that rest.
 
-> For if Joshua had given them rest, God would not have spoken of another day later on. So then, there remains a Sabbath rest for the people of God.
+> For if Joshua had given them rest, He would not have spoken after these things
+> concerning another day. Therefore there remains a Sabbath-rest for the people of God.
 >
-> — Hebrews 4:8-9 (ESV)
+> — Hebrews 4:8-9 (Flow)
 
 #### The Parallels at a Glance
 
@@ -714,9 +718,14 @@ The appearance of the 'commander of the army of the LORD' (sar-tseva-YHWH) to Jo
 
 The book of Ruth is a love story wrapped in legal procedure wrapped in cosmic theology. On the surface, it is the account of a Moabite widow who finds security through marriage to a wealthy Bethlehemite. Underneath, it is a detailed portrait of the go'el — the kinsman redeemer — and every element maps onto the work of Christ. Boaz had to be a KINSMAN to redeem — he was already family. Jesus had to become human (incarnation) to redeem us (Heb 2:14-17). A nearer kinsman existed but COULD NOT redeem because it would impair his own inheritance (Ruth 4:6) — just as the Law is a nearer institution but cannot redeem because it cannot bear the cost. Boaz willingly paid the full price. He redeemed a Gentile bride from Moab — the nation born from Lot's incest (Gen 19:37), forbidden from the assembly 'even to the tenth generation' (Deut 23:3). And from this union came Obed, then Jesse, then David, then — in the fullness of time — Jesus. The redeemer married the outsider, and from that marriage came the Messiah.
 
-> Then Boaz said to the elders and all the people, 'You are witnesses this day that I have bought from the hand of Naomi all that belonged to Elimelech and all that belonged to Chilion and to Mahlon. Also Ruth the Moabite, the widow of Mahlon, I have bought to be my wife, to perpetuate the name of the dead in his inheritance, that the name of the dead may not be cut off from among his brothers and from the gate of his birthplace. You are witnesses this day.'
+> Then Boaz said to the elders and all the people, "You are witnesses today that I have
+> acquired from the hand of Naomi all that belonged to Elimelech and all that belonged
+> to Chilion and Mahlon. Moreover, Ruth the Moabitess, the wife of Mahlon, I have
+> acquired as my wife, to raise up the name of the deceased upon his inheritance, so
+> that the name of the deceased may not be cut off from among his brothers and from the
+> gate of his town. You are witnesses today!"
 >
-> — Ruth 4:9-10 (ESV)
+> — Ruth 4:9-10 (Flow)
 
 #### The Parallels at a Glance
 
@@ -815,9 +824,11 @@ Ruth does not contain overt divine council imagery, but its theology operates wi
 
 Samson is the most paradoxical type of Christ in the Old Testament. He is a deeply flawed man — impulsive, sensual, vengeful — and yet his life structurally prefigures Jesus at nearly every turn. His birth was announced by the Angel of the LORD. He was a Nazirite from the womb. The Spirit of the LORD rushed upon him. He was betrayed by someone close, handed over to the Gentiles, bound, blinded, and mocked. And in his death — arms stretched between two pillars, bringing down the temple of a false god — he killed more of the enemy than in his entire life. This is the pattern of the cross in its roughest, most broken form. Samson shows what the deliverer-pattern looks like when the vessel is sin-stained. Jesus shows what it looks like when the vessel is perfect. The flaws do not destroy the type — they illuminate it. God was so determined to preview the cross in Israel's history that he used even a compromised judge to cast the shadow.
 
-> And Samson said, 'Let me die with the Philistines.' Then he bowed with all his strength, and the house fell upon the lords and upon all the people who were in it. So the dead whom he killed at his death were more than those whom he had killed during his life.
+> And Samson said, "Let me die with the Philistines!" And he bent with all his might so
+> that the house fell on the lords and all the people who were in it. So the dead whom
+> he killed at his death were more than those whom he killed in his life.
 >
-> — Judges 16:30 (ESV)
+> — Judges 16:30 (Flow)
 
 #### The Parallels at a Glance
 
@@ -940,9 +951,12 @@ Samson's conflict with the Philistines operates on two levels. On the surface, i
 
 No figure in the Old Testament casts a longer shadow toward Jesus than David ben Jesse. He is the shepherd boy from Bethlehem anointed by Samuel with oil that represents the ruach of YHWH — mashach, the verb that gives us 'Messiah' and 'Christ.' David is anointed king over Israel but spends years as a hunted fugitive before he ever sits on the throne. He kills Goliath the Philistine champion with a stone and a sling — not with sword or spear but with the name of YHWH of hosts (1 Sam 17:45). He is betrayed by his closest counselor Ahithophel, who hangs himself. He weeps ascending the Mount of Olives while fleeing his own son Absalom. He writes psalms that describe crucifixion a thousand years before Rome invented it. And God makes an everlasting covenant with him: 'Your house and your kingdom shall be made sure forever before me. Your throne shall be established forever' (2 Sam 7:16). Every detail points forward. Jesus is born in David's city, anointed but rejected before reigning, betrayed by a close companion who hangs himself, and weeping on the same Mount of Olives. Peter declares at Pentecost: 'Being a prophet and knowing that God had sworn to him with an oath that from the fruit of his loins he would seat one upon his throne, foreseeing this, he spoke concerning the resurrection of the Christ, that he was neither abandoned to Hades, nor did his flesh see corruption' (Acts 2:30-31).
 
-> And when he had removed him, he raised up David to be their king, of whom he testified and said, 'I have found in David the son of Jesse a man after my heart, who will do all my will.' Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised.
+> And having removed him, He raised up David for them as king, to whom also He said,
+> having testified, "I found David the son of Jesse, a man after My heart, who will do
+> all My will." From this one's seed, according to promise, God brought to Israel a
+> Savior — Jesus,
 >
-> — Acts 13:22-23 (ESV)
+> — Acts 13:22-23 (Flow)
 
 #### Figure: Caravaggio -- David and the Head of Goliath
 
@@ -1027,7 +1041,7 @@ Peter's argument turns the Davidic covenant into a resurrection promise: the thr
 - **2 Samuel 7:12-16** — <span class="tag tag-a">[A]</span> The Davidic covenant: 'Your throne shall be established forever.' The everlasting covenant that finds its fulfillment in Jesus' eternal kingship (Luke 1:32-33).
 - **2 Samuel 15:30** — <span class="tag tag-b">[B]</span> David weeps ascending the Mount of Olives, barefoot and with his head covered, fleeing Absalom's rebellion. Jesus would later weep on the same mountain before facing the cross (Luke 22:39-44).
 - **2 Samuel 15:31; 17:23** — <span class="tag tag-b">[B]</span> David's counselor Ahithophel betrays him and then hangs himself — a precise foreshadowing of Judas' betrayal of Jesus and subsequent suicide by hanging (Matt 27:5).
-- **Psalm 22:1, 16-18** — <span class="tag tag-a">[A]</span> David writes: 'My God, my God, why have you forsaken me?... they have pierced my hands and feet... they divide my garments among them.' Crucifixion details written a thousand years before Rome existed. ('Pierced' in 22:16 follows the DSS Hebrew reading ka'aru, supported by the LXX's oryxan ('they dug/pierced'); the Masoretic Text reads ka'ari, 'like a lion' — ESV follows the DSS/LXX.)
+- **Psalm 22:1, 16-18** — <span class="tag tag-a">[A]</span> David writes: 'My God, my God, why have you forsaken me?... they have pierced my hands and feet... they divide my garments among them.' Crucifixion details written a thousand years before Rome existed. ('Pierced' in 22:16 follows the DSS Hebrew reading ka'aru, supported by the LXX's oryxan ('they dug/pierced'); the Masoretic Text reads ka'ari, 'like a lion' — a current English edition follows the DSS/LXX.)
 - **Micah 5:2** — <span class="tag tag-a">[A]</span> 'But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel.' David's birthplace becomes the Messiah's birthplace.
 - **John 10:11** — <span class="tag tag-a">[A]</span> 'I am the good shepherd. The good shepherd lays down his life for the sheep.' Jesus identifies himself with David's shepherd role but surpasses it — David risked his life for the flock; Jesus gives his life.
 - **Acts 2:29-31** — <span class="tag tag-a">[A]</span> Peter at Pentecost: David 'foresaw and spoke about the resurrection of the Christ, that he was not abandoned to Hades, nor did his flesh see corruption.' The Davidic covenant requires resurrection.
@@ -1047,9 +1061,11 @@ David's kingship has a divine council dimension that most readers miss. When YHW
 
 Solomon — Shelomoh in Hebrew, from shalom, 'peace' — inherits David's throne and reigns over Israel's golden age. He builds the temple that David was not permitted to build. He judges with divine wisdom (1 Kings 3:16-28). The nations come to hear him — the Queen of Sheba travels from the ends of the earth to test his wisdom and leaves astonished (1 Kings 10:1-10). His kingdom is prosperous, peaceful, vast. Silver is as common as stones in Jerusalem (1 Kings 10:27). He writes Proverbs, Ecclesiastes, and the Song of Songs. He is the son of David, the builder of God's house, the wisest man who ever lived. And then Jesus says: 'Something greater than Solomon is here' (Matt 12:42). That single sentence turns Solomon's entire reign into a preview. The peace, the wisdom, the temple, the glory — all of it was a shadow. Jesus is the reality. But Solomon also fails catastrophically — idolatry, foreign wives, disobedience — showing that even the best human king cannot sustain the pattern. Only the one who is 'greater than Solomon' can reign without falling.
 
-> The queen of the South will rise up at the judgment with this generation and condemn it, for she came from the ends of the earth to hear the wisdom of Solomon, and behold, something greater than Solomon is here.
+> "The Queen of the South shall be raised up in the judgment with this generation and
+> shall condemn it, because she came from the ends of the earth to hear the wisdom of
+> Solomon; and behold, something greater than Solomon is here."
 >
-> — Matthew 12:42 (ESV)
+> — Matthew 12:42 (Flow)
 
 #### The Parallels at a Glance
 
@@ -1141,9 +1157,13 @@ Solomon's temple is the meeting place between heaven and earth — the architect
 
 Elijah and Elisha are the great miracle-working prophets of Israel — and Jesus deliberately positions himself in their tradition. When he announces his ministry in the Nazareth synagogue, he does not cite Moses or David. He cites Elijah and Elisha: 'There were many widows in Israel in the days of Elijah... and Elijah was sent to none of them but only to Zarephath, in the land of Sidon, to a woman who was a widow. And there were many lepers in Israel in the time of the prophet Elisha, and none of them was cleansed, but only Naaman the Syrian' (Luke 4:25-27). The crowd's response? They try to throw him off a cliff. Jesus was pointing to the most scandalous aspect of both prophets: their ministry to Gentiles, in territory belonging to other gods, demonstrating that YHWH's mercy has no ethnic boundaries. Elijah is fed by ravens, raises a widow's son, confronts Baal, and ascends to heaven. Elisha receives a double portion of Elijah's spirit and does double the miracles — feeding a hundred with twenty loaves, healing a Gentile leper, raising the dead, purifying water. Jesus then multiplies the pattern beyond recognition: feeding five thousand with five loaves, healing lepers everywhere, raising multiple dead, ascending to heaven. The prophets show the blueprint; Jesus is the building.
 
-> But in truth, I tell you, there were many widows in Israel in the days of Elijah, when the heavens were shut up three years and six months, and a great famine came over all the land, and Elijah was sent to none of them but only to Zarephath, in the land of Sidon, to a woman who was a widow. And there were many lepers in Israel in the time of the prophet Elisha, and none of them was cleansed, but only Naaman the Syrian.
+> But in truth I say to you, there were many widows in the days of Elijah in Israel,
+> when the heaven was shut up for three years and six months, when a great famine came
+> upon all the land, and to none of them was Elijah sent, except to Zarephath of Sidon,
+> to a woman, a widow. And many lepers were in Israel in the time of Elisha the prophet,
+> and none of them was cleansed, except Naaman the Syrian.
 >
-> — Luke 4:25-27 (ESV)
+> — Luke 4:25-27 (Flow)
 
 #### The Parallels at a Glance
 
@@ -1244,9 +1264,11 @@ Elijah's entire ministry is framed in divine council language. His self-introduc
 
 Of all the Old Testament types of Christ, Jonah is the only one Jesus explicitly identifies himself with: 'For just as Jonah was three days and three nights in the belly of the great fish, so will the Son of Man be three days and three nights in the heart of the earth' (Matt 12:40). This is not scholars making a connection centuries later — this is Jesus himself reaching back into the Old Testament and saying: that was about me. But Jonah is a type by contrast as much as by parallel. Jonah runs FROM God's mission; Jesus runs TOWARD the cross. Jonah is thrown into the sea unwillingly; Jesus lays down his life voluntarily. Jonah is furious that God shows mercy to Gentiles; Jesus weeps over Jerusalem and rejoices at Gentile faith. Jonah's three days in the fish anticipate Jesus' three days in the grave. Jonah's preaching produces Nineveh's repentance; Jesus' preaching is rejected by his own generation, provoking his devastating verdict: 'The men of Nineveh will rise up at the judgment with this generation and condemn it, for they repented at the preaching of Jonah, and behold, something greater than Jonah is here' (Matt 12:41). The sign of Jonah is the sign of the gospel: death, burial, resurrection, and mercy extending to the nations.
 
-> For just as Jonah was three days and three nights in the belly of the great fish, so will the Son of Man be three days and three nights in the heart of the earth.
+> "For just as Jonah was in the belly of the great sea creature three days and three
+> nights, so shall the Son of Man be in the heart of the earth three days and three
+> nights."
 >
-> — Matthew 12:40 (ESV)
+> — Matthew 12:40 (Flow)
 
 #### The Parallels at a Glance
 
@@ -1345,9 +1367,10 @@ Jonah's mission to Nineveh has a divine council dimension that most readers miss
 
 Melchizedek appears without introduction and vanishes without explanation. Two verses in Genesis. One verse in the Psalms. Then silence for a thousand years until Hebrews rips the lid off and devotes three full chapters to explaining why this obscure priest-king from Salem is the key to understanding Jesus' priesthood. The argument is devastating to any system that ties priesthood exclusively to Levi: Abraham himself — father of the entire nation, including Levi — paid tithes to Melchizedek. That means Melchizedek's priesthood outranks Levi's by definition. Psalm 110:4 prophesies a priest 'forever, after the order of Melchizedek,' and Hebrews identifies Jesus as the fulfillment: a priest not from Levi but from Judah, not by genealogical descent but by the power of an indestructible life, not temporary but permanent. Every element of Melchizedek's brief appearance — his name meaning 'King of Righteousness,' his city meaning 'Peace,' his bread and wine, his blessing, his receipt of tithes from Abraham — finds its completion in Jesus.
 
-> For it is witnessed of him, "You are a priest forever, after the order of Melchizedek."
+> For it is witnessed: "You are a priest unto the age, according to the order of
+> Melchizedek."
 >
-> — Hebrews 7:17 (ESV)
+> — Hebrews 7:17 (Flow)
 
 #### Figure: The Tabernacle -- Copy of a Heavenly Pattern
 
@@ -1475,9 +1498,10 @@ The Dead Sea Scroll 11QMelchizedek places Melchizedek in the divine council as a
 
 Job is the Bible's master case study in innocent suffering. The book opens with a scene most readers rush past but should not: the divine council. Yahweh is on His throne. The bene elohim — the sons of God — present themselves before Him. Among them comes hasatan, 'the accuser,' who challenges Job's integrity: 'Does Job fear God for no reason?' (Job 1:9). God permits the test, and Job loses everything — wealth, children, health — without ever knowing why. The parallels to Jesus are structural, not surface-level. Both are blameless. Both suffer not for their own sin. Both are challenged by the accuser in a cosmic context. Both are abandoned by those closest to them. Both intercede for others at the end. And both are vindicated and restored — Job doubly, Jesus with the name above every name. At the center of it all sits Job 19:25: 'I know that my Redeemer (go'el) lives' — the suffering man's confession that somewhere, beyond the ashes, stands a living Kinsman-Redeemer.
 
-> For I know that my Redeemer lives, and at the last he will stand upon the earth.
+> For I know that my Redeemer (go'el) lives, and at the last He will stand upon the dust
+> (aphar);
 >
-> — Job 19:25 (ESV)
+> — Job 19:25 (Flow)
 
 #### Figure: William Blake -- Job and His Evil Dreams
 
@@ -1590,9 +1614,13 @@ Job 1-2 is one of the clearest windows into the divine council in all of Scriptu
 
 Daniel is thrown into a pit. The mouth is sealed with a stone. The authorities believe he is dead. He emerges alive. If that sequence sounds familiar, it should — it is the burial and resurrection of Jesus written in advance. But Daniel's typology goes far deeper than the lion's den. The book of Daniel contains the vision that gave Jesus His primary self-designation: 'one like a son of man' coming on the clouds to receive dominion from the Ancient of Days (Dan 7:13-14). This is not a title of humility — it is a divine council enthronement scene. When Jesus called Himself 'the Son of Man,' He was claiming the figure from Daniel 7 who rides the clouds (a divine prerogative) and receives an everlasting kingdom. The high priest tore his robes not because Jesus claimed to be the Messiah but because He claimed to be the cloud-riding Son of Man seated at the right hand of Power (Mark 14:62-63). Daniel also gives us the fiery furnace — three men condemned to death who emerge unscathed, accompanied by a fourth figure 'like a son of the gods' (Dan 3:25). The entire book is a vindication theology: faithfulness in the face of death, followed by divine rescue and universal acknowledgment.
 
-> I saw in the night visions, and behold, with the clouds of heaven there came one like a son of man, and he came to the Ancient of Days and was presented before him. And to him was given dominion and glory and a kingdom, that all peoples, nations, and languages should serve him; his dominion is an everlasting dominion, which shall not pass away, and his kingdom one that shall not be destroyed.
+> I saw in the night visions, and behold, with the clouds of heaven there came one like
+> a son of man, and he came to the Ancient of Days and was presented before Him. And to
+> him was given dominion and glory and a kingdom, that all peoples, nations, and
+> languages should serve him; his dominion is an everlasting dominion, which shall not
+> pass away, and his kingdom one that shall not be destroyed.
 >
-> — Daniel 7:13-14 (ESV)
+> — Daniel 7:13-14 (Flow)
 
 #### The Parallels at a Glance
 
@@ -1698,9 +1726,10 @@ Daniel 7 is THE divine council vision in the Old Testament. Thrones are set up (
 
 When Jesus asked His disciples 'Who do people say that the Son of Man is?', one of the answers was 'Jeremiah' (Matt 16:14). The resemblance was so strong that ordinary people, watching Jesus weep over Jerusalem and clash with the religious establishment, thought the ancient prophet had returned. The parallels are overwhelming. Both wept over Jerusalem's coming destruction. Both were rejected by their own people and their own hometowns. Both were beaten and imprisoned. Both clashed with the religious leaders of their day. Both were thrown into a pit — Jeremiah into a cistern, Jesus into the grave. And Jeremiah is the prophet who announced the new covenant (Jer 31:31-34) — the very covenant Jesus inaugurated at the Last Supper: 'This cup is the new covenant in my blood' (Luke 22:20). Jeremiah was the weeping prophet. Jesus was 'a man of sorrows.' Jeremiah prophesied what Jesus would accomplish. And his life previewed what Jesus would endure.
 
-> "Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and the house of Judah."
+> Behold, the days are coming, declares YHWH, when I will make a new covenant (berit
+> chadashah) with the house of Israel and the house of Judah,
 >
-> — Jeremiah 31:31 (ESV)
+> — Jeremiah 31:31 (Flow)
 
 #### The Parallels at a Glance
 
@@ -1813,9 +1842,10 @@ Jeremiah's prophetic call (Jer 1:4-10) mirrors the divine council commissioning 
 
 God told Hosea to do something no self-respecting man in the ancient world would do: marry a woman who would be unfaithful. 'Go, take to yourself a wife of whoredom' (Hos 1:2). The marriage was not a metaphor — it was a living parable. Hosea married Gomer, she bore children with prophetic names (Jezreel, Lo-Ruhamah, Lo-Ammi — 'God scatters,' 'Not Pitied,' 'Not My People'), and then she left him for other lovers. The story would be tragic enough as a human drama. But Hosea's marriage was not about Hosea. It was about God and Israel. YHWH is the faithful husband. Israel is the unfaithful wife. And the staggering point of the book is that God does not divorce her. He buys her back. Hosea 3:2: 'I bought her for fifteen shekels of silver and a homer and a lethech of barley.' The husband pays the price to redeem the wife who betrayed him. This is the gospel before the gospel. Jesus is the faithful husband who 'loved the church and gave himself up for her' (Eph 5:25) — paying with His blood to buy back a bride who ran to other gods. Hosea's life was the message. Jesus' life IS the message.
 
-> For I desire steadfast love and not sacrifice, the knowledge of God rather than burnt offerings.
+> For I desire covenant-loyalty (hesed), and not sacrifice; and the knowledge of God
+> more than burnt offerings.
 >
-> — Hosea 6:6 (ESV)
+> — Hosea 6:6 (Flow)
 
 #### The Parallels at a Glance
 

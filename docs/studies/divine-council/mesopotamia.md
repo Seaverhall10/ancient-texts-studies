@@ -5,8 +5,6 @@ description: "Sumer, Akkad, Assyria, Babylon — the civilization where the Bibl
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×3. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Sumer, Akkad, Assyria, Babylon — the civilization where the Bible's story begins. The Anunnaki, the Apkallu sages, Gilgamesh, the Sumerian King List, and the flood epics read through the Deuteronomy 32 worldview: the most detailed corrupted memory of Genesis 1-11 that any nation preserved. First text in the Nations & Their Gods series.
 
 ## Part I: The Corrupted Memory {#meso-memory}
@@ -17,9 +15,9 @@ Sumer, Akkad, Assyria, Babylon — the civilization where the Bible's story begi
 
 Mesopotamia — Greek for 'between the rivers' — is the stage for everything in Genesis 1-11. Two of Eden's four rivers are the Tigris (Hiddekel) and Euphrates (Gen 2:14). Babel was built 'in the land of Shinar' — Sumer (Gen 11:2). Nimrod's kingdom began at 'Babel, Erech, Accad' — Babylon, Uruk, and Akkad, the three great cities of early Mesopotamian civilization (Gen 10:10). Abraham was called out of 'Ur of the Chaldeans' — the great Sumerian city whose ruins still stand in southern Iraq (Gen 11:31). And a thousand years later, Israel would be dragged back to this same land in the Babylonian exile — a return, the prophets understood, to the spiritual territory where the rebellion against YHWH had been organized. The Bible does not treat Mesopotamia as one ancient civilization among many. It treats it as the origin point: the place where post-Flood humanity gathered, rebelled, was scattered, and was handed over to the gods it chose. Understanding what Mesopotamia believed is understanding what the rest of the world inherited — because per Genesis 10-11, every nation walked out of this land carrying a fragment of what happened there.
 
-> And as people migrated from the east, they found a plain in the land of Shinar and settled there.
+> As people moved eastward, they found a plain in the land of Shinar and settled there.
 >
-> — Genesis 11:2 (ESV)
+> — Genesis 11:2 (Flow)
 
 #### The Geography of Rebellion
 
@@ -71,9 +69,10 @@ Mesopotamia is ground zero for the Deuteronomy 32 worldview. The allotment of th
 
 The Sumerian King List, compiled c. 2100 BC, opens with a sentence that should sound familiar: 'After the kingship descended from heaven, the kingship was in Eridu.' It then lists eight kings who reigned before the Flood — for 241,200 years combined. Alulim reigned 28,800 years. En-men-lu-ana reigned 43,200. Then: 'the Flood swept over,' and after the Flood, reign lengths collapse — first to centuries, then to normal human spans. Genesis 5 records the same structure with smaller numbers: ten patriarchs before the Flood living 365-969 years, then a steady compression after the Flood (Shem 600, Terah 205, Abraham 175, Moses 120). Two civilizations, two records, same shape: extraordinary pre-Flood lifespans, a Flood, then decline to the present human norm. The Mesopotamian numbers are inflated beyond credibility — that is what memory does over a thousand years of retelling. But the structure is identical, and the structure is the memory. Both records remember a world before the Flood in which human life was something other than what it is now.
 
-> Then the LORD said, 'My Spirit shall not abide in man forever, for he is flesh: his days shall be 120 years.'
+> Then YHWH said, "My Spirit will not contend with man forever, for he is flesh; his
+> days will be 120 years."
 >
-> — Genesis 6:3 (ESV)
+> — Genesis 6:3 (Flow)
 
 #### Two Records, One Shape
 
@@ -166,9 +165,11 @@ The Apkallu tradition and the Watcher tradition are the same memory with opposit
 
 The Epic of Gilgamesh is the oldest long-form story humanity possesses — and it is a story about a giant king, two-thirds divine, who watches his world end and goes looking for the man who survived the Flood. Gilgamesh of Uruk: offspring of the goddess Ninsun, roughly sixteen feet tall by the fragments' measure, builder of Uruk's walls, slayer of Humbaba and the Bull of Heaven. The Bible knows this figure class: 'the mighty men (gibborim) who were of old, the men of renown' (Gen 6:4) — and knows this city: Erech, second city of Nimrod's kingdom (Gen 10:10). The Dead Sea Scrolls close the loop: the Book of Giants names Gilgamesh as one of the Nephilim. Tablet XI of the epic contains the Flood: Utnapishtim, warned by the god Ea, builds a boat, loads his family and animals, releases birds to find land, and sacrifices when he disembarks — point-for-point the structure of Genesis 6-9, with the theology inverted: a council of squabbling gods who send the Flood because humans are noisy, panic when it comes, and 'gather like flies' around the survivor's sacrifice because they are hungry. The memory of the event survived in Babylon. The meaning of the event survived only in Genesis.
 
-> The Nephilim were on the earth in those days, and also afterward, when the sons of God came in to the daughters of man and they bore children to them. These were the mighty men who were of old, the men of renown.
+> The Nephilim were on the earth in those days — and also afterward — when the sons of
+> God went in to the daughters of man and they bore children to them. These were the
+> mighty ones of old, the men of renown.
 >
-> — Genesis 6:4 (ESV)
+> — Genesis 6:4 (Flow)
 
 #### The Nimrod Question
 

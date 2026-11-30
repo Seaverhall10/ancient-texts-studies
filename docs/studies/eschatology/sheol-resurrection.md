@@ -5,8 +5,6 @@ description: "What the Hebrew texts actually say about death, the soul, bodily r
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×14, KJV ×1. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 What the Hebrew texts actually say about death, the soul, bodily resurrection, and why the new creation is not the heaven you were taught
 
 This is not a single ancient text but a comprehensive thematic study drawing from canonical Scripture (Genesis, Psalms, Job, Ecclesiastes, Isaiah, Ezekiel, Daniel, Luke, John, 1 Corinthians, 2 Corinthians, Philippians, Hebrews, Revelation), Second Temple literature (1 Enoch, 4 Ezra, Jubilees), and historical theology (Plato, Origen, Augustine, Jerome, Luther, Council of Florence, Council of Trent). Each claim is tagged with evidence classification: A (direct Scripture), B (valid inference), C (ancient parallels).
@@ -19,7 +17,7 @@ Key Hebrew terms: nephesh (living being), sheol (realm of the dead), rephaim (sh
 
 12 chapters organized in 6 eras, tracing the full arc from Sheol through resurrection to the new creation.
 
-Source note on translation: Scripture quotations from ESV with original-language interlinear parsing. Key terms parsed in Hebrew (nephesh, sheol, rephaim, ruach, basar) and Greek (soma, psyche, pneumatikos, koimaomai, anastasis).
+Source note on translation: Scripture quotations are Flow. Key terms parsed in Hebrew (nephesh, sheol, rephaim, ruach, basar) and Greek (soma, psyche, pneumatikos, koimaomai, anastasis).
 
 ## Part I: Sheol — The Hebrew Understanding {#sheol-hebrew}
 
@@ -29,9 +27,10 @@ Source note on translation: Scripture quotations from ESV with original-language
 
 The Hebrew Bible does not teach that the righteous go to heaven at death or that the wicked go to hell. It teaches that ALL the dead -- patriarch and pagan, king and slave -- descend to Sheol. The word appears 65 times in the Hebrew Bible and is never translated consistently, hiding the fact that Jacob, Job, David, and the wicked all expect the same destination. This chapter recovers the Hebrew text's actual teaching on the realm of the dead before any Greek philosophical overlay.
 
-> Whatever your hand finds to do, do it with your might, for there is no work or thought or knowledge or wisdom in Sheol, to which you are going.
+> Whatever your hand finds to do, do it with your might, for there is no work or thought
+> or knowledge or wisdom in Sheol, to which you are going.
 >
-> — Ecclesiastes 9:10 (ESV)
+> — Ecclesiastes 9:10 (Flow)
 
 #### Figure: The Sinai Christ Icon — The One Who Descended to Sheol
 
@@ -40,7 +39,7 @@ The Hebrew Bible does not teach that the righteous go to heaven at death or that
 Hebrew Sheol was the universal destination for all dead. Christ Pantocrator, 6th-century Sinai icon representing the one who entered Sheol and returned. (Wikimedia Commons, public domain)
 #### The Word Itself — 65 Occurrences, Zero Consistency
 
-The Hebrew word she'ol (שְׁאוֹל) appears 65 times in the Hebrew Bible and has been translated into English as 'hell,' 'grave,' 'pit,' and 'death' -- four different words for one Hebrew concept. This inconsistency has done enormous damage. English readers encounter 'hell' in one verse and 'grave' in the next without realizing both translate the same Hebrew word describing the same reality. The KJV renders it 'hell' 31 times, 'grave' 31 times, and 'pit' 3 times. The ESV simply transliterates it as 'Sheol' in most places -- a major improvement. Two etymologies have been proposed. The first derives it from sha'al (שָׁאַל), 'to ask, to demand.' Sheol is the place that demands and is never satisfied. Proverbs 30:15-16 lists Sheol among four things that are never sated: 'Sheol and the barren womb, the earth ever thirsty for water, and the fire that never says enough.' The second derives it from sho'ah (שׁוֹאָה), 'desolation, ruin.' Either way, Sheol is a place of diminishment, appetite, and silence -- not the fiery torment of medieval hell or the golden streets of popular heaven. It is the realm of the dead, and in the Hebrew Bible, every human being goes there.
+The Hebrew word she'ol (שְׁאוֹל) appears 65 times in the Hebrew Bible and has been translated into English as 'hell,' 'grave,' 'pit,' and 'death' -- four different words for one Hebrew concept. This inconsistency has done enormous damage. English readers encounter 'hell' in one verse and 'grave' in the next without realizing both translate the same Hebrew word describing the same reality. The KJV renders it 'hell' 31 times, 'grave' 31 times, and 'pit' 3 times. A recent English edition simply transliterates it as 'Sheol' in most places -- a major improvement. Two etymologies have been proposed. The first derives it from sha'al (שָׁאַל), 'to ask, to demand.' Sheol is the place that demands and is never satisfied. Proverbs 30:15-16 lists Sheol among four things that are never sated: 'Sheol and the barren womb, the earth ever thirsty for water, and the fire that never says enough.' The second derives it from sho'ah (שׁוֹאָה), 'desolation, ruin.' Either way, Sheol is a place of diminishment, appetite, and silence -- not the fiery torment of medieval hell or the golden streets of popular heaven. It is the realm of the dead, and in the Hebrew Bible, every human being goes there.
 
 #### The Righteous Go to Sheol — The Text Is Clear
 
@@ -97,9 +96,11 @@ Death entered the human experience through a divine council rebellion. The nacha
 
 If all the dead go to Sheol, are they all in the same condition? The Hebrew Bible hints at differentiation within Sheol, and by the Second Temple period, Jewish theology had developed a clear picture of compartmentalized afterlife -- a framework Jesus appears to affirm in His account of the rich man and Lazarus. This chapter traces the development from the uniform silence of early Sheol texts to the differentiated underworld of intertestamental Judaism and the New Testament.
 
-> And besides all this, between us and you a great chasm has been fixed, in order that those who would pass from here to you may not be able, and none may cross from there to us.
+> "'And in all these things, between us and you a great chasm has been fixed, so that
+> those wishing to cross over from here to you are not able, nor may they cross from
+> there to us.'"
 >
-> — Luke 16:26 (ESV)
+> — Luke 16:26 (Flow)
 
 #### Figure: The Grünewald Crucifixion — Paradise the Thief Entered That Day
 
@@ -165,9 +166,10 @@ The geography of the dead intersects with divine council theology at multiple po
 
 Western Christianity inherited from Plato the idea that a human being is an immortal soul temporarily housed in a mortal body -- a ghost in a machine. The Hebrew Bible teaches something radically different. The word nephesh does not mean 'soul' in the Greek sense. It means the whole living being. Genesis 2:7 says Adam BECAME a living nephesh -- not that he received one. Animals are nephesh too. A corpse is a 'dead nephesh.' There is no separable immortal component in the Hebrew anthropology. The whole person lives. The whole person dies. The whole person is resurrected.
 
-> Then the LORD God formed the man of dust from the ground and breathed into his nostrils the breath of life, and the man became a living creature.
+> Then YHWH God formed the man from the dust of the ground and breathed into his
+> nostrils the breath of life, and the man became a living being.
 >
-> — Genesis 2:7 (ESV)
+> — Genesis 2:7 (Flow)
 
 #### The Equation — Dust Plus Breath Equals Living Being
 
@@ -233,9 +235,10 @@ The Hebrew anthropology of nephesh is directly connected to the divine council n
 
 The belief that humans are immortal souls trapped in mortal bodies is not biblical. It is Platonic. It entered Christianity through a specific historical pathway: Hellenistic Judaism in Alexandria, Philo's allegorical method, Origen's systematic theology, Augustine's converted Neoplatonism, and Jerome's Latin translation that rendered nephesh as anima -- importing Platonic connotations into every Latin reader's Bible. This chapter traces the invasion route and explains why even the Reformation did not correct it.
 
-> Then the LORD God formed the man of dust from the ground and breathed into his nostrils the breath of life, and the man became a living creature.
+> Then YHWH God formed the man from the dust of the ground and breathed into his
+> nostrils the breath of life, and the man became a living being.
 >
-> — Genesis 2:7 (ESV)
+> — Genesis 2:7 (Flow)
 
 #### Plato's Shadow — The Body as Prison
 
@@ -300,9 +303,11 @@ The Platonic invasion of Christian anthropology has a dark irony in the divine c
 
 The Hebrew Bible's earliest texts present Sheol as the final destination -- silence, shadow, descent. But something begins to shift in the prophets. Isaiah hears Yahweh promise that His dead shall live, their bodies shall rise. Ezekiel watches a valley of dry bones reassemble with sinew, flesh, and breath. Daniel is told that many who sleep in the dust shall awake. Job, from the depths of his suffering, declares that his Redeemer lives and that in his flesh he shall see God. The resurrection hope does not appear fully formed -- it emerges progressively, breaking through the silence of Sheol like dawn breaking through night.
 
-> Your dead shall live; their bodies shall rise. You who dwell in the dust, awake and sing for joy! For your dew is a dew of light, and the earth will give birth to the dead.
+> Your dead will live; their corpses will rise. You who lie in the dust, awake and shout
+> for joy! For your dew is as the dew of the dawn, and the earth will give birth to the
+> departed spirits.
 >
-> — Isaiah 26:19 (ESV)
+> — Isaiah 26:19 (Flow)
 
 #### Isaiah 26:19 — 'Your Dead Shall Live'
 
@@ -368,9 +373,9 @@ The resurrection hope emerges within the divine council framework as Yahweh's de
 
 Paul devotes 58 verses -- the longest sustained argument in any of his letters -- to a single proposition: bodily resurrection is not optional. If there is no resurrection, Christ has not been raised. If Christ has not been raised, faith is futile. If the dead are not raised, death wins. Paul calls death the 'last enemy' -- a designation that makes no sense if death simply releases the soul to heavenly bliss. He describes the resurrection body as soma pneumatikon -- a Spirit-governed body, not a disembodied ghost. And he declares that immortality is a GIFT put on at resurrection, not an inherent property of the soul.
 
-> The last enemy to be destroyed is death.
+> The last enemy to be abolished is death.
 >
-> — 1 Corinthians 15:26 (ESV)
+> — 1 Corinthians 15:26 (Flow)
 
 #### The Creed and the Question — 1 Cor 15:1-19
 
@@ -438,9 +443,10 @@ Paul's resurrection argument is not a Christian innovation -- it is the Pharisai
 
 What happens between the moment of death and the moment of resurrection? The New Testament provides several texts that speak to this question -- Paul's desire to depart and be with Christ, Jesus' promise to the thief on the cross, the souls under the altar in Revelation, and Paul's extended metaphor of the earthly tent and the heavenly building. These texts suggest consciousness in the intermediate state -- but they also consistently point BEYOND it to the resurrection as the final hope. The waiting room is real, but it is not the destination.
 
-> Yes, we are of good courage, and we would rather be away from the body and at home with the Lord.
+> yet we are confident and are well-pleased rather to be absent from the body and to be
+> at home with the Lord.
 >
-> — 2 Corinthians 5:8 (ESV)
+> — 2 Corinthians 5:8 (Flow)
 
 #### 2 Corinthians 5:1-10 — The Tent and the Building
 
@@ -506,9 +512,11 @@ The intermediate state intersects with divine council theology in two critical w
 
 The popular evangelical framework treats the intermediate state as the final state: you die, your soul goes to heaven, and that is the destination. But every NT text that mentions the intermediate state explicitly points beyond it to the resurrection. The souls under the altar are told to WAIT. Paul's comfort for the grieving is the resurrection, not soul-survival. Death and Hades themselves are thrown into the lake of fire at the end -- the intermediate realm is emptied and destroyed. The waiting room is real. But it is emphatically not the destination.
 
-> And the sea gave up the dead who were in it, Death and Hades gave up the dead who were in them, and they were judged, each one of them, according to what they had done. Then Death and Hades were thrown into the lake of fire.
+> And the sea gave up the dead that were in it, and Death and Hades gave up the dead
+> that were in them; and they were judged, each one according to their works. And Death
+> and Hades were cast into the lake of fire. This is the second death: the lake of fire.
 >
-> — Revelation 20:13-14 (ESV)
+> — Revelation 20:13-14 (Flow)
 
 #### The Popular Framework's Fatal Error
 
@@ -574,9 +582,10 @@ The destruction of Death and Hades in Revelation 20:13-14 is the final act in th
 
 No Hebrew word exists for purgatory. No Greek word exists for purgatory. The Latin word purgatorium does not appear until the late 12th century. The doctrine was defined formally at the Council of Florence (1439) and confirmed at Trent (1563). Before 1000 AD, there was no formal doctrine of purgatory in the church. This chapter traces its historical development and examines the three primary texts used to support it -- 2 Maccabees 12, Matthew 12:32, and 1 Corinthians 3:13-15 -- showing that none of them actually describe purgatory.
 
-> If anyone's work is burned up, he will suffer loss, though he himself will be saved, but only as through fire.
+> If anyone's work is burned up, he will suffer loss; but he himself will be saved, yet
+> so as through fire.
 >
-> — 1 Corinthians 3:15 (ESV)
+> — 1 Corinthians 3:15 (Flow)
 
 #### What Purgatory Is and Where It Came From
 
@@ -640,9 +649,9 @@ The development of purgatory is an example of how Greek philosophical categories
 
 The deepest problem with purgatory is not historical or textual but theological. The doctrine requires that Christ's atoning work is INCOMPLETE for most believers -- that temporal punishment remains after death even after justification, and the soul must contribute to its own purification. Two texts demolish this framework with surgical precision. Hebrews 10:14: teteleioken -- 'He has perfected for all time those who are being sanctified.' John 19:30: tetelestai -- 'It is finished.' If something remains owing after the Cross, these words do not mean what they say.
 
-> For by a single offering he has perfected for all time those who are being sanctified.
+> For by one offering he has perfected for all time those who are being sanctified.
 >
-> — Hebrews 10:14 (ESV)
+> — Hebrews 10:14 (Flow)
 
 #### Hebrews 10:14 — Perfected for All Time
 
@@ -710,9 +719,11 @@ The sufficiency of Christ's sacrifice is a divine council victory declaration. C
 
 The final two chapters of the Bible do not describe souls in heaven. They describe a new heaven and a new earth -- a renewed creation where God dwells WITH humanity. The holy city, new Jerusalem, comes DOWN out of heaven to earth. God moves toward us, not the other way around. 'Making all things new' -- not making all new things. The same creation renewed. The same humanity glorified. The same earth restored and fulfilled. This is the Hebrew hope: not escape from creation but the perfection of it.
 
-> And I heard a loud voice from the throne saying, 'Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God.'
+> And I heard a great voice out of the throne, saying, "Behold, the tabernacle of God is
+> with men, and He shall dwell with them, and they shall be His peoples, and God Himself
+> shall be with them."
 >
-> — Revelation 21:3 (ESV)
+> — Revelation 21:3 (Flow)
 
 #### The Direction Is Down — God Comes to Earth
 
@@ -782,9 +793,11 @@ The new creation is the completion of the divine council replacement program. Hu
 
 The new creation is not static bliss. It is dynamic, productive, and richly human. Nations and kings bring their glory into the city. People build houses and plant vineyards. The tree of life yields twelve kinds of fruit, one for each month. The river of life flows from the throne. And redeemed humanity reigns with Christ forever and ever -- not as passive subjects but as co-regents, filling the governing roles the fallen elohim abandoned. The new creation is not less human than this life. It is more human than anything we have ever experienced.
 
-> And night will be no more. They will need no light of lamp or sun, for the Lord God will be their light, and they will reign forever and ever.
+> And night shall be no more, and they have no need of the light of a lamp and the light
+> of the sun, for the Lord God shall illuminate them, and they shall reign unto the ages
+> of the ages.
 >
-> — Revelation 22:5 (ESV)
+> — Revelation 22:5 (Flow)
 
 #### Nations and Kings — Human Civilization Redeemed
 

@@ -5,8 +5,6 @@ description: "Fragments telling the story of the Nephilim giants from Qumran"
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×2. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Fragments telling the story of the Nephilim giants from Qumran
 
 The Book of Giants is not part of any Christian or Jewish canon. It survives only in fragmentary Aramaic manuscripts from the Qumran caves and was unknown to modern scholarship until the Dead Sea Scrolls discoveries. No biblical author quotes it directly, and it never circulated as part of any canonical collection. However, it was clearly valued at Qumran alongside 1 Enoch and was part of the same literary ecosystem that produced the Enochic literature. Its significance is not canonical authority but historical witness: it shows that the Watchers/ Nephilim tradition was not a marginal curiosity but a living, expanding narrative tradition in Second Temple Judaism.
@@ -371,9 +369,11 @@ The inclusion of Gilgamesh among the Nephilim represents a bold theological clai
 
 The Book of Giants had an extraordinary afterlife beyond Judaism. In the 3rd century CE, the Mesopotamian prophet Mani (216-274/277 CE) adopted a version of the Book of Giants as one of his seven canonical scriptures for the Manichaean religion. Mani, who grew up in a Jewish-Christian baptismal community in southern Iraq, was deeply familiar with the Enochic tradition and recognized in the Book of Giants a mythological framework compatible with his own dualistic cosmology. The Manichaean Book of Giants was translated from Syriac/Aramaic into Middle Persian, Parthian, Sogdian, Coptic, and Uighur, spreading from Mesopotamia across Central Asia to the borders of China. Fragments have been recovered from sites as distant as Turfan (in modern Xinjiang, China). This transmission history makes the Book of Giants one of the most widely disseminated Jewish-origin texts in world history.
 
-> The Nephilim were on the earth in those days, and also afterward, when the sons of God came in to the daughters of man and they bore children to them. These were the mighty men who were of old, the men of renown.
+> The Nephilim were on the earth in those days — and also afterward — when the sons of
+> God went in to the daughters of man and they bore children to them. These were the
+> mighty ones of old, the men of renown.
 >
-> — Genesis 6:4 (ESV)
+> — Genesis 6:4 (Flow)
 
 #### Mani and the Elchasaite Community
 
@@ -670,7 +670,7 @@ Fifth, execution
 
 Exodus 24:12 and 31:18 establish the foundational biblical motif
 
-: 'And the LORD said to Moses, "Come up to me on the mountain and wait there, that I may give you the tablets of stone, with the law and the commandment, which I have written for their instruction"' (Exodus 24:12, ESV). The tablets are written by 'the finger of God' (Exodus 31:18), emphasizing divine authorship without human mediation. This becomes the prototype for heavenly tablets containing cosmic law. The Sinai tablets are not merely instructional but covenantal-legal documents, establishing Israel's obligations and consequences for violation.
+: 'Now YHWH said to Moses, "Come up to Me on the mountain and remain there, and I will give you the tablets of stone with the law and the commandment which I have written for their instruction."' (Exodus 24:12, Flow). The tablets are written by 'the finger of God' (Exodus 31:18), emphasizing divine authorship without human mediation. This becomes the prototype for heavenly tablets containing cosmic law. The Sinai tablets are not merely instructional but covenantal-legal documents, establishing Israel's obligations and consequences for violation.
 
 Daniel 5 provides the judgment parallel
 

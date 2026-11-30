@@ -5,13 +5,11 @@ description: "Paul warns against the stoicheia tou kosmou (Gal 4:3, 9; Col 2:8, 
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×1. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 ### The Stoicheia: Cosmic Powers Behind Religion
 
 Galatians 4:3-9 | Colossians 2:8-20 | Colossians 2:15
 
-Paul uses a Greek term four times that most English Bibles flatten into nothing: **stoicheia tou kosmou** — translated as "elementary principles of the world" (ESV), "basic principles" (NIV), or "elemental spirits" (NRSV). The translation you choose changes everything about what Paul is saying.
+Paul uses a Greek term four times that most English Bibles flatten into nothing: **stoicheia tou kosmou** — translated as "Having stripped the rulers and the authorities, he made a public spectacle of them, triumphing over them in it.", "basic principles" (NIV), or "elemental spirits" (NRSV). The translation you choose changes everything about what Paul is saying.
 
 In Galatians 4:3, Paul writes: "When we were children, we were enslaved to the **stoicheia tou kosmou**." In verse 8-9, he connects them to "beings that by nature are not gods" — the false deities the Galatians formerly worshipped. Then he says something shocking: returning to Torah observance is returning to "the weak and worthless stoicheia."
 

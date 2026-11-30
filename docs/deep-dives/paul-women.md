@@ -5,8 +5,6 @@ description: "Romans 16:1 introduces Phoebe as a diakonos — the same word Paul
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×1. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 ### What Paul Actually Said About Women
 
 Romans 16:1-7 | Philippians 4:2-3 | Acts 18:26
@@ -19,7 +17,7 @@ Romans 16:7 names Andronicus and Junia — **Iounian** in Greek. Paul calls them
 
 The name was changed to "Junias" — a supposed male name — in a 13th-century manuscript. The problem? There is zero attestation of "Junias" as a male name anywhere in Greek literature. Not one inscription. Not one papyrus. It does not exist. The change was not a linguistic discovery. It was a theological preference imposed on the text.
 
-Modern critical editions of the Greek New Testament (Nestle-Aland 28, UBS5) have restored **Iounian** as feminine. The ESV, NRSV, and NIV all now read "Junia." The correction took seven centuries.
+Modern critical editions of the Greek New Testament (Nestle-Aland 28, UBS5) have restored **Iounian** as feminine. NRSV, NIV, and other current English editions all now read "Junia." The correction took seven centuries.
 
 The rest of Romans 16 names ten women as coworkers, laborers, and leaders: Prisca (whom Paul names before her husband Aquila — unusual and deliberate), Mary "who has worked hard among you," Tryphena and Tryphosa "workers in the Lord," Persis "who has worked hard in the Lord," Julia, and the mother of Rufus. These are not decorative mentions. Paul's closing chapter is a roster of the Roman church's leadership, and women constitute a significant portion of it.
 

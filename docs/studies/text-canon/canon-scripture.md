@@ -5,11 +5,9 @@ description: "How we got our Bible: canon formation, the Septuagint, Dead Sea Sc
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×13, KJV ×2. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 How we got our Bible: canon formation, the Septuagint, Dead Sea Scrolls, and why Protestant, Catholic, Orthodox, and Ethiopian traditions have different canons
 
-This is not a primary text but a study resource examining how the biblical canon was formed. It covers the Old Testament canon (Torah through Writings), the New Testament canon (apostolic writings through the 4th-century lists), the Dead Sea Scrolls' impact on textual criticism, and the differences between Protestant (66 books), Catholic (73 books), Orthodox (76+ books), and Ethiopian (81 books) canons. All Scripture quotations use the ESV unless otherwise noted.
+This is not a primary text but a study resource examining how the biblical canon was formed. It covers the Old Testament canon (Torah through Writings), the New Testament canon (apostolic writings through the 4th-century lists), the Dead Sea Scrolls' impact on textual criticism, and the differences between Protestant (66 books), Catholic (73 books), Orthodox (76+ books), and Ethiopian (81 books) canons. Scripture quotations are Flow.
 
 ## Part I: The Old Testament Canon {#canon-ot}
 
@@ -19,9 +17,12 @@ This is not a primary text but a study resource examining how the biblical canon
 
 The concept of an authoritative written text begins with Moses himself. Deuteronomy 31:24-26 records Moses completing 'the words of this law in a book' and commanding the Levites to place it beside the Ark of the Covenant as a perpetual witness. Centuries later, Josiah's priests discover 'the Book of the Law' in the Temple (2 Kings 22:8), and the king tears his robes — recognizing it as a text of supreme, binding authority. The Torah was never voted into the canon. It was recognized as authoritative from the moment of delivery because its author was not Moses but YHWH Himself, speaking from the heavenly council through a human mediator.
 
-> When Moses had finished writing the words of this law in a book to the very end, Moses commanded the Levites who carried the ark of the covenant of the LORD, 'Take this Book of the Law and put it by the side of the ark of the covenant of the LORD your God, that it may be there for a witness against you.'
+> And it came about, when Moses finished writing the words of this law in a book until
+> they were complete, that Moses commanded the Levites who carried the ark of the
+> covenant of YHWH, saying, "Take this book of the law and place it beside the ark of
+> the covenant of YHWH your God, that it may remain there as a witness against you.
 >
-> — Deuteronomy 31:24-26 (ESV)
+> — Deuteronomy 31:24-26 (Flow)
 
 #### Moses the Writer: The Earliest Canonical Act
 
@@ -87,7 +88,7 @@ Jubilees reflects a Second Temple theology that understood Sinai not as a human 
 
 #### Council line
 
-The Torah's authority rests on its origin in the divine council. At Sinai, YHWH spoke directly to Israel (Deut 4:12-13, 33) and then continued speaking through Moses as mediator (Deut 5:23-31). The people heard the voice of God from the fire and could not endure it — so Moses stood between the heavenly throne room and the earthly assembly, receiving divine instruction and transmitting it in written form. According to Deuteronomy 33:2, YHWH 'came from the ten thousands of holy ones, with flaming fire at his right hand' — He arrived at Sinai with His heavenly entourage. Galatians 3:19 confirms the law was 'put in place through angels' (diatageis di' angelon, ESV) and Acts 7:53 echoes this: the law was 'delivered by angels.' The Torah is thus a product of the heavenly court delivered into human hands.
+The Torah's authority rests on its origin in the divine council. At Sinai, YHWH spoke directly to Israel (Deut 4:12-13, 33) and then continued speaking through Moses as mediator (Deut 5:23-31). The people heard the voice of God from the fire and could not endure it — so Moses stood between the heavenly throne room and the earthly assembly, receiving divine instruction and transmitting it in written form. According to Deuteronomy 33:2, YHWH 'came from the ten thousands of holy ones, with flaming fire at his right hand' — He arrived at Sinai with His heavenly entourage. Galatians 3:19 confirms the law was 'Why then the law? It was added on account of transgressions, until the seed should come to whom it had been promised, having been ordained through angels by the hand of a mediator.' and Acts 7:53 echoes this: the law was 'delivered by angels.' The Torah is thus a product of the heavenly court delivered into human hands.
 
 ### 2. The Prophets & Writings — Expanding the Collection {#canon-prophets-writings}
 
@@ -95,9 +96,10 @@ The Torah's authority rests on its origin in the divine council. At Sinai, YHWH 
 
 Beyond the Torah, Israel recognized two additional categories of sacred literature: the Nevi'im (Prophets) and the Ketuvim (Writings). The prophets derived their authority from standing in the council of YHWH — Jeremiah 23:18 asks, 'Who among them has stood in the council of the LORD to see and to hear his word?' The Writings collected wisdom, praise, and history under the broader umbrella of divine inspiration. By the 2nd century BC, this threefold collection was recognizable, and Jesus Himself acknowledged it: 'the Law of Moses and the Prophets and the Psalms' (Luke 24:44).
 
-> For who among them has stood in the council of the LORD to see and to hear his word, or who has paid attention to his word and listened?
+> "For who has stood in the council (sod) of YHWH to see and to hear his word? Who has
+> attended to his word and heard it?"
 >
-> — Jeremiah 23:18 (ESV)
+> — Jeremiah 23:18 (Flow)
 
 #### Standing in the Council: The Source of Prophetic Authority
 
@@ -129,7 +131,7 @@ The transmission and preservation of the canonical texts was not a casual proces
 
 #### Ancient context
 
-Prophets were a recognized institution throughout the ancient Near East, not unique to Israel. The Mari letters (18th century BC) record prophetic oracles delivered at the court of Zimri-Lim — ecstatic figures (apilum and muhhu) who claimed to speak on behalf of deities like Dagan and Adad. The key difference in Israel was the theology of prophetic authority. In Mesopotamia, prophets were primarily diviners who interpreted omens or entered ecstatic states. In Israel, the prophet was a member of the divine council — one who had been granted access to YHWH's deliberations and was then sent to deliver the verdict. First Kings 22:19-23 provides a remarkable window into this process: Micaiah ben Imlah describes 'the LORD sitting on his throne, and all the host of heaven standing beside him on his right hand and on his left' (ESV). YHWH asks the council, 'Who will entice Ahab?' and a spirit volunteers. The prophet reports what he witnessed in the heavenly court. This is not ecstasy or divination — it is eyewitness testimony from the divine assembly.
+Prophets were a recognized institution throughout the ancient Near East, not unique to Israel. The Mari letters (18th century BC) record prophetic oracles delivered at the court of Zimri-Lim — ecstatic figures (apilum and muhhu) who claimed to speak on behalf of deities like Dagan and Adad. The key difference in Israel was the theology of prophetic authority. In Mesopotamia, prophets were primarily diviners who interpreted omens or entered ecstatic states. In Israel, the prophet was a member of the divine council — one who had been granted access to YHWH's deliberations and was then sent to deliver the verdict. First Kings 22:19-23 provides a remarkable window into this process: Micaiah ben Imlah describes 'And Micaiah said, "Therefore hear the word of YHWH: I saw YHWH sitting on His throne, and all the host of heaven standing by Him on His right and on His left. And YHWH said, 'Who will entice Ahab to go up and fall at Ramoth-gilead?' And one said this while another said that. Then a spirit came forward and stood before YHWH and said, 'I will entice him.' And YHWH said to him, 'How?' And he said, 'I will go out and be a deceiving spirit in the mouth of all his prophets.' Then He said, 'You are to entice him and also prevail. Go and do so.' Now therefore, behold, YHWH has put a deceiving spirit in the mouth of all these your prophets; and YHWH has proclaimed disaster against you."'. YHWH asks the council, 'Who will entice Ahab?' and a spirit volunteers. The prophet reports what he witnessed in the heavenly court. This is not ecstasy or divination — it is eyewitness testimony from the divine assembly.
 
 #### Second Temple and related sources
 **Prologue to Sirach (c. 132 BC).** The grandson of Ben Sira, translating his grandfather's work into Greek, refers three times to 'the Law and the Prophets and the other books' or 'the rest of the books.' This is the earliest explicit reference to a threefold division of Israelite scripture.
@@ -167,9 +169,10 @@ The authority of the prophetic books is rooted directly in the divine council. J
 
 In the 3rd-2nd centuries BC, the Hebrew Scriptures were translated into Greek at Alexandria, producing the Septuagint (LXX) — the Bible that shaped early Christianity. The LXX was not a 'bad translation.' In critical passages like Deuteronomy 32:8, the LXX preserves the older, original reading ('sons of God' / 'angels of God') against the Masoretic Text's later theological correction ('sons of Israel'). The Dead Sea Scrolls confirmed the LXX reading. This is not a minor textual variant — it changes the entire framework of how God governs the nations and where Israel fits in the divine council structure.
 
-> When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God.
+> When the Most High gave the nations their inheritance, when He separated the sons of
+> man, He set the boundaries of the peoples according to the number of the sons of God.
 >
-> — Deuteronomy 32:8 (LXX/DSS) (ESV (with DSS/LXX reading))
+> — Deuteronomy 32:8 (Flow)
 
 #### The Translation: From Hebrew to Greek
 
@@ -237,9 +240,13 @@ The Septuagint preserves the single most important divine council text in the Ol
 
 In 1947, Bedouin shepherds stumbled upon clay jars in a cave near the Dead Sea, triggering the greatest manuscript discovery of the 20th century. The Dead Sea Scrolls, dating from the 3rd century BC to the 1st century AD, included fragments of every Old Testament book except Esther, alongside texts like 1 Enoch and Jubilees in multiple copies — suggesting these books held near-canonical authority at Qumran. The scrolls shattered the assumption of a single, fixed OT text, revealing a pluriform textual landscape where multiple text-types coexisted. The canon was not as closed, and the text was not as settled, as previously thought.
 
-> As I looked, thrones were placed, and the Ancient of Days took his seat; his clothing was white as snow, and the hair of his head like pure wool; his throne was fiery flames; its wheels were burning fire. A stream of fire issued and came out from before him; a thousand thousands served him, and ten thousand times ten thousand stood before him; the court sat in judgment, and the books were opened.
+> I kept looking until thrones were placed, and the Ancient of Days sat down. His
+> clothing was like snow, white, and the hair of His head like clean wool. His throne
+> was flames of fire; its wheels were burning fire. A river of fire was flowing and
+> coming out from before Him; a thousand thousands served Him, and ten thousand times
+> ten thousand stood before Him. The court sat in judgment, and the books were opened.
 >
-> — Daniel 7:9-10 (ESV)
+> — Daniel 7:9-10 (Flow)
 
 #### The Discovery: Caves, Scrolls, and Revolution
 
@@ -315,9 +322,13 @@ The Qumran community operated entirely within a divine council worldview. The Wa
 
 The New Testament canon did not fall from the sky. It emerged from a community of believers who had walked with Jesus or with those who had walked with Jesus. The earliest Christians did not need a council to tell them which writings carried apostolic authority -- they could verify authorship, test doctrine against the received tradition (paradosis), and observe which texts the churches had used in worship from the beginning. Three criteria crystallized over time: apostolic origin or connection, doctrinal consistency with the apostolic deposit, and widespread acceptance across the churches. These were not arbitrary filters. They were the natural questions any first-century believer would ask: Who wrote this? Does it match what the apostles taught? Does the whole church recognize it?
 
-> And count the patience of our Lord as salvation, just as our beloved brother Paul also wrote to you according to the wisdom given him, as he does in all his letters when he speaks in them of these matters. There are some things in them that are hard to understand, which the ignorant and unstable twist to their own destruction, as they do the other Scriptures.
+> And count the longsuffering of our Lord as salvation, just as also our beloved brother
+> Paul, according to the wisdom given to him, wrote to you, as also in all his letters,
+> speaking in them concerning these things, in which are some things hard to understand,
+> which the unlearned and unstable distort, as also the rest of the Scriptures, to their
+> own destruction.
 >
-> — 2 Peter 3:15-16 (ESV)
+> — 2 Peter 3:15-16 (Flow)
 
 #### The Three Criteria — How the Early Church Evaluated Texts
 
@@ -384,9 +395,11 @@ The apostles received their commission from the risen Christ who had been given 
 
 Not every early Christian text made it into the canon, and the reasons for exclusion are as instructive as the reasons for inclusion. Some books were excellent, edifying, and widely read but lacked apostolic authorship. Others were apostolic forgeries -- texts falsely attributed to Peter, Paul, or Thomas to gain authority they did not deserve. The early church navigated these questions with remarkable discernment, aided by the heretic Marcion, whose radical truncation of the canon forced the mainstream church to articulate clearly what it had always believed. The Muratorian Fragment (~170 AD) shows us a church that already had a near-complete canon within living memory of the apostles.
 
-> Beloved, although I was very eager to write to you about our common salvation, I found it necessary to write appealing to you to contend for the faith that was once for all delivered to the saints.
+> Beloved, making all diligence to write to you concerning our common salvation, I had
+> necessity to write to you, exhorting you to contend earnestly for the faith once for
+> all delivered to the saints.
 >
-> — Jude 3 (ESV)
+> — Jude 3 (Flow)
 
 #### The Homologoumena — What Was Never Debated
 
@@ -454,9 +467,11 @@ The process of canon formation reflects the ongoing conflict between truth and d
 
 One of the most persistent myths in popular culture is that 'Emperor Constantine chose which books are in the Bible at the Council of Nicaea.' This is historically false. Nicaea (325 AD) dealt with the Arian controversy -- the question of whether the Son is of the same substance as the Father -- not with the biblical canon. The first list matching our exact 27-book New Testament comes from Athanasius of Alexandria in his 39th Festal Letter (367 AD), forty-two years AFTER Nicaea. And Athanasius did not impose this list by fiat -- he was articulating what the Egyptian churches had been practicing. The councils that followed (Hippo 393, Carthage 397) were regional North African synods, not ecumenical councils, and they affirmed rather than created the canon.
 
-> All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work.
+> All Scripture is God-breathed and profitable for teaching, for reproof, for
+> correction, for training in righteousness, that the man of God may be complete, having
+> been thoroughly equipped for every good work.
 >
-> — 2 Timothy 3:16-17 (ESV)
+> — 2 Timothy 3:16-17 (Flow)
 
 #### The Constantine Myth — Debunked
 
@@ -524,9 +539,12 @@ The Arian controversy that Nicaea addressed was itself a divine council question
 
 In December 1945, an Egyptian farmer named Muhammad Ali al-Samman discovered a sealed clay jar near the town of Nag Hammadi. Inside were 13 leather-bound codices containing 52 texts, most previously unknown. Among them were documents bearing the names of apostles -- the Gospel of Thomas, the Gospel of Philip, the Gospel of Judas, the Gospel of Truth. The popular narrative writes itself: hidden gospels, suppressed by the church, revealing a different Jesus. The reality is less dramatic but more instructive. These texts are genuinely ancient, genuinely fascinating, and genuinely incompatible with the apostolic witness. Understanding WHY they were rejected -- not just THAT they were rejected -- strengthens our confidence in the actual canon and reveals the theological clarity of the early church.
 
-> By this you know the Spirit of God: every spirit that confesses that Jesus Christ has come in the flesh is from God, and every spirit that does not confess Jesus is not from God. This is the spirit of the antichrist, which you heard was coming and now is in the world already.
+> By this you know the Spirit of God: every spirit that confesses Jesus Christ having
+> come in the flesh is from God, and every spirit that does not confess Jesus is not
+> from God; and this is the spirit of the antichrist, which you have heard that it is
+> coming, and now it is in the world already.
 >
-> — 1 John 4:2-3 (ESV)
+> — 1 John 4:2-3 (Flow)
 
 #### The Nag Hammadi Discovery — What Was Actually Found
 
@@ -599,9 +617,11 @@ Gnostic theology represents a fundamental inversion of the biblical divine counc
 
 The Protestant canon of 66 books — 39 Old Testament, 27 New Testament — is the most widely recognized canon in global Christianity today, yet it is historically the youngest. It emerged from the Reformation principle of sola Scriptura: Scripture alone as the final authority for faith and practice. Martin Luther questioned the apostolicity of several books (James, Hebrews, Jude, Revelation) and relegated the Deuterocanonical books to an appendix. The Westminster Confession of 1646 formally codified the 66-book canon as Protestant dogma. This chapter examines the theological logic behind the Protestant canon, its genuine strengths, and the historical tensions it must honestly reckon with — including the fact that the early church overwhelmingly used the Septuagint, which contained the very books Protestantism later removed.
 
-> All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work.
+> All Scripture is God-breathed and profitable for teaching, for reproof, for
+> correction, for training in righteousness, that the man of God may be complete, having
+> been thoroughly equipped for every good work.
 >
-> — 2 Timothy 3:16-17 (ESV)
+> — 2 Timothy 3:16-17 (Flow)
 
 #### Sola Scriptura and the Reformation Logic
 
@@ -808,9 +828,10 @@ The Orthodox canonical tradition, by virtue of its breadth, preserves additional
 
 The Ethiopian Orthodox Tewahedo Church holds the largest biblical canon in all of Christianity: 81 books. This is not a modern innovation — it reflects an ancient tradition that was never subjected to the narrowing pressures of the Reformation or the counter-Reformation. Ethiopia's canon includes the complete text of 1 Enoch (the only Christian tradition to preserve it in full), the Book of Jubilees, the unique Meqabyan books, and additional material in both testaments. The Ethiopian church traces its origin to Acts 8:26-40 — the baptism of the Ethiopian eunuch by Philip — and claims the Kingdom of Aksum as the first Christian nation. This chapter examines why the Ethiopian canon is so large, what its unique books contain, and why this tradition is invaluable for recovering the Second Temple worldview that shaped the New Testament.
 
-> It was also about these that Enoch, the seventh from Adam, prophesied, saying, 'Behold, the Lord comes with ten thousands of his holy ones, to execute judgment on all and to convict all the ungodly of all their deeds of ungodliness that they have committed in such an ungodly way, and of all the harsh things that ungodly sinners have spoken against him.'
+> And Enoch, the seventh from Adam, prophesied also to these, saying, "Behold, the Lord
+> came with His holy ten thousands,
 >
-> — Jude 14-15 (ESV)
+> — Jude 14-15 (Flow)
 
 #### The Largest Canon in Christianity
 
@@ -870,7 +891,7 @@ The eunuch was reading Isaiah from a scroll — almost certainly a Greek or Ge'e
 - **Acts 8:26-40** — The Ethiopian eunuch's baptism by Philip — the founding event of Ethiopian Christianity and the basis of Ethiopia's claim as the oldest Christian nation
 - **Genesis 5:21-24** — 'Enoch walked with God, and he was not, for God took him' — the biblical basis for the Enochic tradition of heavenly revelation
 - **1 Kings 10:1-13** — The Queen of Sheba visits Solomon — the biblical foundation for the Ethiopian national tradition (Kebra Nagast) connecting Ethiopia's royal line to Solomon
-- **Psalm 68:31** — 'Ethiopia shall hasten to stretch out her hands to God' (KJV) — a prophetic text treasured by the Ethiopian church as a divine promise concerning their nation
+- **Psalm 68:31** — 'Ethiopia shall hasten to stretch out her hands to God' — a prophetic text treasured by the Ethiopian church as a divine promise concerning their nation
 - **Matthew 12:42** — Jesus says 'the queen of the South will rise up at the judgment' — a reference to the Queen of Sheba that the Ethiopian tradition reads as a vindication of its ancient connection to Israel
 
 #### Council line

@@ -5,8 +5,6 @@ description: "Micah 6 is the textbook covenant lawsuit. The mountains are summon
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×4. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Micah 6 is the textbook covenant lawsuit. The mountains are summoned as witnesses. The verdict is three Hebrew words: mishpat, chesed, hatsnea halakh. This is how the prophets actually worked.
 
 ### 1. The Riv Opens -- Hear, O Peoples {#micah-riv-1}
@@ -21,9 +19,10 @@ Valid inference: the opening uses the formal summons of witnesses. Heaven, earth
 
 Reader takeaway: Micah is not opening with religious mood music. He is calling court to order.
 
-> Hear, you peoples, all of you; pay attention, O earth, and all that is in it, and let the Lord God be a witness against you, the Lord from his holy temple.
+> Hear, O peoples, all of you; attend, O earth, and all that fills it; and let my Lord
+> YHWH be a witness against you, my Lord from his holy temple.
 >
-> — Micah 1:2 (ESV)
+> — Micah 1:2 (Flow)
 
 #### The Universal Summons (1:1-2)
 
@@ -108,9 +107,10 @@ Valid inference: the three-part verdict -- do mishpat, love chesed, walk humbly 
 
 Ancient comparison: Hittite treaty patterns studied by Mendenhall, Baltzer, and Huffmon help explain why the summons, history, witnesses, and verdict all function as legal moves.
 
-> He has told you, O man, what is good; and what does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?
+> He has told you, O man, what is good; and what does YHWH require of you but to do
+> justice (mishpat), and to love kindness (hesed), and to walk humbly with your God?
 >
-> — Micah 6:8 (ESV)
+> — Micah 6:8 (Flow)
 
 #### The Call to Court (6:1-2)
 
@@ -224,9 +224,11 @@ Valid inference: the Hebrew phrase motzaotav miqqedem mimei olam presses beyond 
 
 Canonical reading: the divine council is the biblical heavenly court around YHWH. In that framework, this identifies the Bethlehem ruler as the divine Son at YHWH's side entering human history, not merely a human king who later becomes important.
 
-> But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.
+> But you, O Bethlehem Ephrathah, who are too little to be among the clans ('alphey) of
+> Judah, from you shall come forth for me one who is to be ruler (moshel) in Israel,
+> whose goings forth are from of old, from the days of eternity ('olam).
 >
-> — Micah 5:2 (ESV)
+> — Micah 5:2 (Flow)
 
 #### Bethlehem: Small Enough to Matter (5:2a)
 
@@ -322,9 +324,12 @@ Ancient Near Eastern treaty studies compare biblical covenant language with Hitt
 
 Reader takeaway: 'Thus says YHWH' is not casual religious language. It functions like royal messenger protocol: the prophet delivers the great king's official legal word.
 
-> Hear what the LORD says: Arise, plead your case before the mountains, and let the hills hear your voice. Hear, you mountains, the indictment of the LORD, and you enduring foundations of the earth, for the LORD has an indictment against his people, and he will contend with Israel.
+> Hear now what YHWH is saying: Arise, contend before the mountains, and let the hills
+> hear your voice. Hear, O mountains, the controversy (riv) of YHWH, and you enduring
+> foundations of the earth; for YHWH has a controversy with His people, and with Israel
+> He will contend.
 >
-> — Micah 6:1-2 (ESV)
+> — Micah 6:1-2 (Flow)
 
 #### The Riv as Legal Genre: What the Scholars Found
 

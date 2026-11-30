@@ -5,8 +5,6 @@ description: "The eight-stage prophetic sequence from current age to new creatio
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×11, KJV ×1. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 The eight-stage prophetic sequence from current age to new creation — what the texts actually say vs. what you were told
 
 This is not a single ancient text but a comprehensive thematic study reconstructing the prophetic sequence as the original writers understood it — before Darby (1830s), before Scofield (1909), before dispensationalism became the default lens. Draws from canonical Scripture (Daniel, Zechariah, Isaiah, Matthew, 1-2 Thessalonians, 1 Corinthians, Revelation), Second Temple literature (1 Enoch, 4 Ezra), and patristic sources. Each claim is tagged with evidence classification: A (direct Scripture), B (valid inference), C (ancient parallels).
@@ -21,19 +19,16 @@ Tone is expectation and awe, not fear or sensationalism. The king is coming back
 
 10 chapters organized in 5 eras covering the full prophetic sequence from doctrinal corruption through new creation.
 
-Source note on translation: Scripture quotations primarily from ESV with original-language interlinear parsing where relevant
-
-## Part I: What Everyone Was Told {#rapture-origins}
-
-### 1. The Rapture Doctrine — Zero Attestation Before 1830 {#rapture-origins-1}
+Source note on translation: Scripture quotations are Flow. The Rapture Doctrine — Zero Attestation Before 1830 {#rapture-origins-1}
 
 *1 Thessalonians 4:16-17; Matthew 24:27; Revelation 1:7; John 17:15*
 
 The pre-tribulation rapture -- the belief that Christ will secretly return to remove believers from earth before a seven-year tribulation -- is the most widely held eschatological position in American evangelicalism. It is also the youngest major doctrine in Christian history. No church father taught it. No Reformer held it. No creed confesses it. No council affirmed it. It was introduced by John Nelson Darby in the 1830s as part of a comprehensive theological system called dispensationalism. This chapter traces its origins with historical precision and asks the question every serious student must face: if the entire ekklesia for 1,800 years never saw this doctrine in the text, what does that tell us?
 
-> I do not ask that you take them out of the world, but that you keep them from the evil one.
+> I do not ask that you take them out of the world, but that you keep them from the evil
+> one.
 >
-> — John 17:15 (ESV)
+> — John 17:15 (Flow)
 
 #### Before 1830 — What Nobody Taught
 
@@ -96,9 +91,12 @@ The rapture doctrine removes believers from the very theater of cosmic war where
 
 How does a doctrine with zero attestation before 1830 become the dominant eschatological position in American Christianity by 1970? Three vectors: the Scofield Reference Bible (1909), which embedded dispensationalist interpretation on the same page as Scripture; Dallas Theological Seminary (1924), which trained an entire generation of pastors in the system; and the Left Behind novel series (1995-2007), which translated theology into popular narrative. This chapter traces the machinery of transmission and asks why this particular doctrine found such fertile ground in American evangelicalism.
 
-> For the time is coming when people will not endure sound teaching, but having itching ears they will accumulate for themselves teachers to suit their own desires, and will turn away from listening to the truth and wander off into myths.
+> For there will be a time when they will not endure the sound doctrine, but according
+> to their own desires they will heap up for themselves teachers, having their ears
+> tickled, and from the truth indeed they will turn away their ears, and will be turned
+> aside to myths.
 >
-> — 2 Timothy 4:3-4 (ESV)
+> — 2 Timothy 4:3-4 (Flow)
 
 #### The Scofield Reference Bible — Notes That Became Scripture
 
@@ -158,9 +156,11 @@ The dispensationalist framework inadvertently serves the agenda of the corrupt d
 
 The most misread verse in modern eschatology is 1 Thessalonians 4:17. English translations say believers will be 'caught up... to meet the Lord in the air.' Most readers assume 'meet' means a rendezvous point where believers are taken away. But the Greek word Paul uses -- apantesis -- is a technical term from Hellenistic civic life. When a king or dignitary approached a city, the citizens would go OUT to meet him on the road and ESCORT HIM BACK INTO the city. The movement was always toward the city, never away from it. Paul uses this exact word: believers rise to meet the descending Lord and escort him to earth. This single word, properly understood, dismantles the rapture framework entirely.
 
-> Then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air, and so we will always be with the Lord.
+> Then we who are living, who remain, shall be caught up together with them in the
+> clouds, unto a meeting of the Lord in the air; and so we shall always be with the
+> Lord.
 >
-> — 1 Thessalonians 4:17 (ESV)
+> — 1 Thessalonians 4:17 (Flow)
 
 #### The Word Paul Chose — And Why It Matters
 
@@ -224,9 +224,10 @@ The apantesis has cosmic significance beyond its linguistic meaning. When believ
 
 The New Testament uses three different Greek words for the return of Christ: parousia (arrival, royal visit), apokalypsis (revelation, unveiling), and epiphaneia (appearing, manifestation). Dispensationalism assigns these to two different events -- the rapture and the second coming. But the texts use all three words interchangeably for the same event. Paul uses parousia and epiphaneia in the same sentence (2 Thessalonians 2:8). Peter uses apokalypsis for the event at which believers receive their reward (1 Peter 1:7). There is no textual basis for splitting these into two separate events separated by seven years.
 
-> For as the lightning comes from the east and shines as far as the west, so will be the coming of the Son of Man.
+> "For just as the lightning comes forth from the east and shines as far as the west, so
+> shall be the coming of the Son of Man."
 >
-> — Matthew 24:27 (ESV)
+> — Matthew 24:27 (Flow)
 
 #### Three Words, One Event
 
@@ -288,9 +289,11 @@ The single visible return of Christ is the definitive resolution of the cosmic c
 
 The first four stages of the prophetic sequence take us from the present moment to the visible return of Christ. Stage 1 is NOW -- the period between Christ's first and second comings, where the decisive battle has been won at the Cross but the war continues. Stage 2 is the final tribulation, culminating in the Antichrist's desecration of the temple. Stage 3 is the cosmic signs that immediately precede the return. Stage 4 is the return itself -- visible, physical, geographical, unmistakable. These four stages are presented in sequence by Jesus himself in Matthew 24 and confirmed by Paul, Peter, and John across the epistles and Revelation.
 
-> Then will appear in heaven the sign of the Son of Man, and then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of heaven with power and great glory.
+> "And then the sign of the Son of Man shall appear in heaven, and then all the tribes
+> of the earth shall mourn, and they shall see the Son of Man coming upon the clouds of
+> heaven with power and great glory."
 >
-> — Matthew 24:30 (ESV)
+> — Matthew 24:30 (Flow)
 
 #### Stage 1 — NOW: The Already and the Not Yet
 
@@ -350,9 +353,17 @@ The four-stage sequence from present age to Christ's return is fundamentally a d
 
 After Christ's visible return, the prophetic sequence unfolds in four more stages: the first resurrection of believers (Stage 5), the millennium -- one thousand years of Christ reigning on earth with Satan bound (Stage 6), the final rebellion of Gog and Magog -- POST-millennium, after Satan's release (Stage 7), and the Great White Throne judgment followed by the new creation (Stage 8). These stages are presented most fully in Revelation 20-22, with extensive Old Testament support from Isaiah, Ezekiel, Daniel, and Zechariah. The critical distinction: Gog-Magog is POST-millennium (Revelation 20:7-10), not a current event and not pre-tribulational.
 
-> They came to life and reigned with Christ for a thousand years. The rest of the dead did not come to life until the thousand years were ended. This is the first resurrection.
+> And I saw thrones, and they sat upon them, and judgment was given to them; and I saw
+> the souls of those who had been beheaded on account of the testimony of Jesus and on
+> account of the word of God, and such as did not worship the beast nor his image, and
+> did not receive the mark upon their forehead and upon their hand; and they lived and
+> reigned with Christ for a thousand years. The rest of the dead did not live until the
+> thousand years were completed. This is the first resurrection. Blessed and holy is the
+> one having a part in the first resurrection; over these the second death has no
+> authority, but they shall be priests of God and of Christ, and shall reign with him a
+> thousand years.
 >
-> — Revelation 20:4-6 (ESV)
+> — Revelation 20:4-6 (Flow)
 
 #### Stage 5 — The First Resurrection
 
@@ -415,9 +426,13 @@ Stages 5-8 represent the final resolution of the cosmic conflict. The millennium
 
 Revelation 20:1-6 uses the phrase 'a thousand years' six times in seven verses to describe a period following Christ's return and preceding the final judgment. During this period, Satan is bound, the saints are resurrected and reign with Christ, and the 'rest of the dead' do not come to life until the thousand years end. But Revelation 20 is not the source of the millennium -- it is its culmination. The Old Testament prophets describe conditions that fit no other era: Isaiah 11's wolf dwelling with the lamb, Zechariah 14's nations going up to Jerusalem annually, Micah 4's swords beaten into plowshares, Isaiah 65's reduced but not eliminated death. These conditions do not describe the current age, the eternal state, or any known historical period. They describe the millennium.
 
-> They came to life and reigned with Christ for a thousand years.
+> And I saw thrones, and they sat upon them, and judgment was given to them; and I saw
+> the souls of those who had been beheaded on account of the testimony of Jesus and on
+> account of the word of God, and such as did not worship the beast nor his image, and
+> did not receive the mark upon their forehead and upon their hand; and they lived and
+> reigned with Christ for a thousand years.
 >
-> — Revelation 20:4 (ESV)
+> — Revelation 20:4 (Flow)
 
 #### Revelation 20 — Six Times for a Reason
 
@@ -481,9 +496,12 @@ The millennium is the divine council narrative's penultimate chapter. Since Babe
 
 Three major views of the millennium exist in Christian theology: premillennialism (Christ returns BEFORE the millennium and reigns physically on earth), amillennialism (the millennium is symbolic of the current church age), and postmillennialism (the world improves through Christian influence until Christ returns to a largely Christianized world). This chapter examines all three against the texts and demonstrates why premillennialism is the reading demanded by the biblical data -- particularly Revelation 20's insistence on a 'first resurrection' that is physical, a binding of Satan that is future, and a Gog-Magog rebellion that is post-millennial.
 
-> The rest of the dead did not come to life until the thousand years were ended. This is the first resurrection. Blessed and holy is the one who shares in the first resurrection! Over such the second death has no power, but they will be priests of God and of Christ, and they will reign with him for a thousand years.
+> The rest of the dead did not live until the thousand years were completed. This is the
+> first resurrection. Blessed and holy is the one having a part in the first
+> resurrection; over these the second death has no authority, but they shall be priests
+> of God and of Christ, and shall reign with him a thousand years.
 >
-> — Revelation 20:5-6 (ESV)
+> — Revelation 20:5-6 (Flow)
 
 #### The Amillennial Problem — What 'First Resurrection' Means
 
@@ -544,9 +562,10 @@ The millennium demonstrates a critical truth about the divine council conflict: 
 
 Two final events close out the old creation before the new one begins. First: the Gog-Magog rebellion -- POST-millennium, after one thousand years of Christ's physical reign on earth. Satan is released, immediately gathers a following 'like the sand of the sea,' and surrounds Jerusalem. Fire from heaven ends it. Satan is permanently cast into the lake of fire. Second: the Great White Throne judgment. ALL the dead -- 'great and small' -- stand before the throne. Books are opened. The book of life is opened. Death and Hades themselves are thrown into the lake of fire. The last enemy is destroyed. The old order -- with its rebellion, its death, its separation from God -- ends permanently.
 
-> Then Death and Hades were thrown into the lake of fire. This is the second death, the lake of fire.
+> And Death and Hades were cast into the lake of fire. This is the second death: the
+> lake of fire.
 >
-> — Revelation 20:14 (ESV)
+> — Revelation 20:14 (Flow)
 
 #### Gog-Magog — The Rebellion That Proves Everything
 
@@ -610,9 +629,11 @@ The Gog-Magog rebellion and the Great White Throne represent the final resolutio
 
 The final state is not heaven. It is a renewed earth with God dwelling physically, permanently, with his redeemed humanity. The New Jerusalem does not float in the sky -- it 'comes down out of heaven from God' (Revelation 21:2). The movement is downward. God comes to us. 'The dwelling place of God is with man' (21:3). The tree of life, barred since Genesis 3:24, is reopened -- lining both sides of the river in the garden-city. Nations and kings continue. Human civilization -- redeemed, perfected, glorified -- carries on into eternity. 'They will reign forever and ever' (Revelation 22:5). Not escape from humanity. The completion of it.
 
-> And I heard a loud voice from the throne saying, 'Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God.'
+> And I heard a great voice out of the throne, saying, "Behold, the tabernacle of God is
+> with men, and He shall dwell with them, and they shall be His peoples, and God Himself
+> shall be with them."
 >
-> — Revelation 21:3 (ESV)
+> — Revelation 21:3 (Flow)
 
 #### The Direction Is Down — God Comes to Us
 

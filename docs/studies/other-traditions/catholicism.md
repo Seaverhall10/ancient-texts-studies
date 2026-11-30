@@ -5,8 +5,6 @@ description: "Research Lens: Catholic distinctive doctrines examined against the
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×8. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Research Lens: Catholic distinctive doctrines examined against the biblical text — Peter and the Rock, Mary, purgatory, transubstantiation, papal infallibility, the canon
 
 Catholic doctrine draws from Scripture, Sacred Tradition, and the Magisterium (teaching authority of the Church). This study examines Catholic distinctive doctrines primarily against the biblical text, while acknowledging that Catholic theology does not claim to derive all doctrine from Scripture alone (sola scriptura is a Protestant principle, not a Catholic one).
@@ -19,9 +17,10 @@ Catholic doctrine draws from Scripture, Sacred Tradition, and the Magisterium (t
 
 Matthew 16:18 is the single most important verse in the Catholic case for papal primacy. Jesus says to Simon: 'You are Petros, and on this petra I will build my ekklesia.' Catholic theology reads this as the appointment of Peter as the foundation of the visible institution, with successors inheriting his authority through apostolic succession. The argument is strengthened by the Aramaic layer: Jesus almost certainly spoke Aramaic, where the word Kepha functions for both the name and the noun with no gender distinction. The Catholic reading has genuine patristic support -- but the Fathers are far from unanimous, and the Greek text preserves a distinction that Matthew clearly intended. The question is not whether Peter held a significant role among the apostles (he did), but whether Matthew 16:18 establishes an office of papal primacy transmissible across centuries through Roman bishops. That claim requires exegetical, historical, and theological evidence that the text itself does not supply.
 
-> And I tell you, you are Peter, and on this rock I will build my church, and the gates of hell shall not prevail against it.
+> And I also say to you that you are Peter, and upon this rock I will build my assembly,
+> and the gates of Hades shall not prevail against it.
 >
-> — Matthew 16:18 (ESV)
+> — Matthew 16:18 (Flow)
 
 #### The Catholic Case at Its Strongest
 
@@ -86,9 +85,9 @@ The divine council framework illuminates why ekklesia language matters so much i
 
 Catholic Mariology represents one of the most significant theological developments in Christian history -- a trajectory that moves from the biblical portrait of Mary (a faithful Jewish woman, chosen as the mother of the Messiah, who identifies herself as a servant needing a savior) to a doctrinal edifice that includes sinless conception, perpetual virginity, bodily assumption into heaven, and co-redemptrix/mediatrix status. The question is not whether Mary deserves honor (she does -- Luke 1:48, 'all generations will call me blessed'). The question is whether the Catholic doctrinal development reflects what Scripture teaches or whether it represents a theological trajectory that departed from the biblical witness under the influence of late antique devotional culture, Hellenistic religious patterns, and the doctrinal authority claims of the papal magisterium. Two of the four major Marian dogmas -- the Immaculate Conception (1854) and the Assumption (1950) -- were defined as infallible dogma more than 1,800 years after Mary's life, without any scriptural basis and against the objections of significant Catholic theologians, including Thomas Aquinas on the Immaculate Conception.
 
-> For there is one God, and there is one mediator between God and men, the man Christ Jesus.
+> For there is one God, and one mediator of God and men, the man Christ Jesus,
 >
-> — 1 Timothy 2:5 (ESV)
+> — 1 Timothy 2:5 (Flow)
 
 #### What Scripture Actually Says About Mary
 
@@ -149,9 +148,9 @@ The divine council framework clarifies why the Mediatrix doctrine is theological
 
 Purgatory is the Catholic doctrine that the souls of those who die in God's grace but are not yet fully purified undergo a process of purification after death before entering heaven (CCC 1030-1032). The doctrine was formally defined at the Council of Florence (1439) and reaffirmed at Trent (1563). Catholic scholarship marshals several texts in its defense: 2 Maccabees 12:43-45 (prayers and sacrifice for the dead), 1 Corinthians 3:12-15 (works tested by fire, the person saved 'yet so as through fire'), and Matthew 12:32 (sin not forgiven 'in this age or the age to come,' possibly implying post-mortem forgiveness of some sins). These texts deserve careful examination on their own terms. But the doctrine of purgatory depends on a philosophical framework that is foreign to biblical thought: the Platonic soul-body dualism that entered Christian theology through Alexandrian influence. The Hebrew concept of afterlife is Sheol, then bodily resurrection, then new creation -- not disembodied souls undergoing purification in an intermediate realm. Purgatory is a solution to a problem that biblical anthropology does not create.
 
-> And just as it is appointed for man to die once, and after that comes judgment.
+> And inasmuch as it is appointed for men to die once, and after this, judgment,
 >
-> — Hebrews 9:27 (ESV)
+> — Hebrews 9:27 (Flow)
 
 #### The Catholic Case -- Presented Fairly
 
@@ -219,9 +218,10 @@ The divine council framework places the afterlife in its proper biblical context
 
 When Jesus said 'This is my body,' did He mean that the bread literally becomes His flesh? Catholic theology says yes -- the Fourth Lateran Council (1215) formally defined transubstantiation using Aristotelian categories of substance and accidents. The early witness is strong: Ignatius of Antioch (Epistle to the Smyrnaeans 7:1, c. 110 AD) called the Eucharist 'the flesh of our Savior Jesus Christ,' and Justin Martyr (First Apology 66, c. 155 AD) described the bread and wine as 'the flesh and blood of that Jesus who was made flesh.' But the Greek of John 6:63 complicates the literal reading: 'It is the Spirit who gives life; the flesh profits nothing.' Jesus used metaphor constantly -- 'I am the door,' 'I am the vine' -- and Paul frames the Lord's Supper as memorial proclamation: 'you proclaim the Lord's death until He comes' (1 Cor 11:26). The real question is whether a 13th-century Aristotelian philosophical framework should be imposed on a 1st-century Jewish Passover meal.
 
-> For as often as you eat this bread and drink the cup, you proclaim the Lord's death until he comes.
+> For as often as you eat this bread and drink the cup, you proclaim the death of the
+> Lord until He comes.
 >
-> — 1 Corinthians 11:26 (ESV)
+> — 1 Corinthians 11:26 (Flow)
 
 #### The Catholic Case: Strongest Form
 
@@ -292,9 +292,10 @@ In the divine council framework, YHWH alone possesses the power to create, trans
 
 If the saints are alive in Christ and aware of earthly events, does it make sense to ask them to intercede? Catholic theology distinguishes veneration (dulia) from worship (latria) and points to the 'great cloud of witnesses' (Hebrews 12:1) and the prayers of the saints in Revelation 5:8 and 8:3-4. The early church honored its martyrs from the second century onward, and the practice has deep roots. But the biblical response is equally clear: Hebrews 4:16 invites believers to 'draw near to the throne of grace' directly, 1 Timothy 2:5 names 'one mediator between God and men,' and Deuteronomy 18:10-12 forbids consulting the dead. The historical development tells a story: early commemoration of martyrs gradually absorbed Greco-Roman hero cult and ancestor veneration patterns, becoming something the apostolic church would not have recognized.
 
-> Let us then with confidence draw near to the throne of grace, that we may receive mercy and find grace to help in time of need.
+> Let us therefore draw near with boldness to the throne of grace, that we may receive
+> mercy and find grace for timely help.
 >
-> — Hebrews 4:16 (ESV)
+> — Hebrews 4:16 (Flow)
 
 #### The Catholic Case: Strongest Form
 
@@ -364,9 +365,10 @@ The divine council model is directly relevant here. In the heavenly court, there
 
 Papal infallibility is narrower than most people think. Vatican I (Pastor Aeternus, 1870) declared that the pope is infallible ONLY when speaking ex cathedra (from the chair of Peter), on matters of faith and morals, with the explicit intention of binding the whole ekklesia. It has been formally invoked only twice: the Immaculate Conception (1854, retroactively covered) and the Assumption of Mary (1950). The political context is revealing -- Vatican I was held during Italian unification, as the Papal States were being conquered. Temporal power was ending, so spiritual power was elevated. The biblical response is devastating: Peter himself was fallible in the extreme -- rebuked by Jesus ('Get behind me, Satan'), denied Christ three times, and was publicly corrected by Paul. James, not Peter, led the Jerusalem Council. And the ekklesia was built on 'the apostles and prophets' (plural), with Christ alone as cornerstone.
 
-> But when Cephas came to Antioch, I opposed him to his face, because he stood condemned.
+> But when Cephas came to Antioch, I opposed him to his face, because he stood
+> condemned.
 >
-> — Galatians 2:11 (ESV)
+> — Galatians 2:11 (Flow)
 
 #### What Infallibility Actually Claims
 
@@ -439,9 +441,11 @@ The divine council framework is the strongest argument against papal infallibili
 
 On April 8, 1546, the Council of Trent issued the Decretum de Canonicis Scripturis, formally defining the Catholic canon: 73 books including Tobit, Judith, Wisdom of Solomon, Sirach (Ecclesiasticus), Baruch, 1-2 Maccabees, and additions to Daniel and Esther. But Trent did not create this canon from nothing. These books had circulated in the Septuagint (LXX), the Greek translation of the Hebrew Scriptures that was the Bible of the early church. Church fathers had cited them for over a millennium. Yet the canon question is not as simple as either side wants it to be. Behind Trent lies the most consequential canon debate in Christian history: Jerome vs. Augustine. Jerome, the greatest textual scholar of the patristic era, insisted on Hebraica veritas -- the truth of the Hebrew canon. Augustine, the greatest theologian, insisted the ekklesia's usage determines the list. Trent sided with Augustine. The Reformers sided with Jerome. The canon was a historical process, not a single decision. Books were recognized, not created, by councils.
 
-> All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work.
+> All Scripture is God-breathed and profitable for teaching, for reproof, for
+> correction, for training in righteousness, that the man of God may be complete, having
+> been thoroughly equipped for every good work.
 >
-> — 2 Timothy 3:16-17 (ESV)
+> — 2 Timothy 3:16-17 (Flow)
 
 #### The Catholic Case — Why These Books Belong
 
@@ -508,9 +512,9 @@ The canon debate has a direct connection to the divine council worldview that th
 
 This is the most important chapter in this study. If the previous six chapters examined Catholic doctrines against Scripture and found tensions, this chapter examines what the Catholic tradition preserved that much of Protestantism has lost. The liturgical calendar that keeps the story of salvation before believers 52 weeks a year. The monastic scriptoria that copied manuscripts through the Dark Ages -- without which we would not have the texts we study. The church fathers who are first-hand witnesses to how the earliest Christians read Scripture. The institutional continuity that traces an unbroken thread from the apostles to today. The deuterocanonical texts that preserve Hanukkah history, pre-Christian wisdom, and the Christological vocabulary that shaped Paul and Hebrews. The sacramental seriousness that the earliest ekklesia practiced and that much of Protestantism has reduced to casual observance. This is not a backhanded compliment. It is genuine credit for genuine contributions to the faith.
 
-> Test everything; hold fast what is good.
+> But test all things; hold fast the good.
 >
-> — 1 Thessalonians 5:21 (ESV)
+> — 1 Thessalonians 5:21 (Flow)
 
 #### The Liturgical Calendar — 52 Weeks of the Whole Story
 

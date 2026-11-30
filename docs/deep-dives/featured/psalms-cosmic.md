@@ -5,8 +5,6 @@ description: "Psalm 82 says God judged the gods. Psalm 29 dismantles Baal. Psalm
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×5. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Psalm 82 says God judged the gods. Psalm 29 dismantles Baal. Psalm 110 installs the Melchizedek king. Five psalms that reveal the invisible war behind Israel’s worship.
 
 ### 29. The Storm God of Israel -- Baal Cycle Inversion {#ps-29-cosmic}
@@ -15,9 +13,9 @@ Psalm 82 says God judged the gods. Psalm 29 dismantles Baal. Psalm 110 installs 
 
 Psalm 29 opens with a direct address to the divine council: 'Ascribe to the LORD, O heavenly beings (b'nei 'elim), ascribe to the LORD glory and strength' (29:1). The psalm maps onto the Ugaritic Baal Cycle with precision — every attribute the Canaanite texts assign to Baal (storm command, thunder, mastery over the sea, the divine voice that shatters cedars) is transferred wholesale to Yahweh in an act of deliberate theological polemic. <span class="tag tag-a">[A]</span> The seven repetitions of qol Yahweh ('voice of the LORD') structure the psalm as a theophanic thunderstorm, climaxing in Yahweh's enthronement over the cosmic flood (mabbul, the Genesis deluge) in verse 10. <span class="tag tag-c">[C]</span> Ugaritic texts from Ras Shamra (1929) confirm that 'rider of the clouds' (rkb 'rpt) was a fixed title for Baal — the same language Israel's poets claimed for Yahweh alone. <span class="tag tag-b">[B]</span> The psalm's closing gift of shalom to his people affirms that cosmic sovereignty and covenant care are inseparable in Yahweh's character.
 
-> The LORD sits enthroned over the flood; the LORD sits enthroned as king forever.
+> YHWH sat as King at the flood; yes, YHWH sits as King forever.
 >
-> — Psalm 29:10 (ESV)
+> — Psalm 29:10 (Flow)
 
 #### The Command to the Council: Ascribe Glory and Strength
 
@@ -93,9 +91,10 @@ Psalm 29:1-2 opens with a direct command to the b'nei 'elim -- the sons of the m
 
 Psalm 68 is one of the most structurally complex psalms in the Psalter — a divine warrior hymn that moves from the Exodus-Sinai march to the conquest of Canaan to Yahweh's enthronement on Zion, and then projects forward to the eschatological procession. <span class="tag tag-a">[A]</span> Verse 17 counts the divine army: 'The chariots of God are twice ten thousand, thousands upon thousands' — the heavenly host accompanying the warrior king. <span class="tag tag-a">[A]</span> Verse 18 describes the ascent with captives and the reception of tribute, which Paul quotes in Ephesians 4:8, applying it to Christ's post-resurrection ascension. <span class="tag tag-b">[B]</span> The triumphal procession framework (Ps 68:18) maps onto Colossians 2:15's thriambeusas — the Roman triumphal march of a victorious general displaying conquered enemies. <span class="tag tag-c">[C]</span> The divine warrior genre appears across ANE literature (Marduk defeating Tiamat, Baal defeating Yam), but Israel's version moves through history — Sinai, Canaan, Zion, Pentecost.
 
-> You ascended on high, leading a host of captives in your train and receiving gifts among men, even among the rebellious, that the LORD God may dwell there.
+> The chariots of God are myriads, thousands upon thousands; the Lord is among them as
+> at Sinai, in holiness.
 >
-> — Psalm 68:18 (ESV)
+> — Psalm 68:18 (Flow)
 
 #### The Battle Cry: Let God Arise
 
@@ -171,9 +170,10 @@ Psalm 68:17 explicitly numbers the divine council's military wing: 'The chariots
 
 Psalm 82 is the most explicit divine council text in the Hebrew Bible. Verse 1 stages the scene: 'Elohim (Yahweh) takes his stand (nitsav) in the divine assembly ('adat-El); in the midst of the gods (b'qerev 'elohim) he renders judgment.' <span class="tag tag-a">[A]</span> The Ugaritic cognate phr 'ilm (assembly of the gods) from the Ras Shamra texts provides the exact structural parallel, confirming this is a genuine divine council scene, not a metaphor for human judges. <span class="tag tag-a">[A]</span> Verses 6-7 are decisive: 'I said, You are gods (elohim), sons of the Most High (b'nei 'Elyon), all of you; nevertheless, you shall die like men (ke'adam).' The ke- preposition is comparative — they die LIKE men, not AS men, because they are not men. <span class="tag tag-a">[A]</span> Jesus quotes verse 6 in John 10:34-36 to make a Christological argument about his own divine identity, presupposing the divine beings interpretation. <span class="tag tag-b">[B]</span> The corruption of the council members destabilizes created order itself (v.5) — the theological framework behind the nations' chaos in history.
 
-> God has taken his place in the divine council; in the midst of the gods he holds judgment.
+> A Psalm of Asaph. God takes His stand in the congregation of God; He judges in the
+> midst of the gods.
 >
-> — Psalm 82:1 (ESV)
+> — Psalm 82:1 (Flow)
 
 #### The Scene: Yahweh Rises to Prosecute His Own Council
 
@@ -249,9 +249,10 @@ Psalm 82 is the divine council text. Every line operates within the council fram
 
 Psalm 89 opens with the most exalted theological framework in the Psalter — the incomparability of Yahweh in the divine council — and then crashes into the most raw covenant anguish in the Bible. <span class="tag tag-a">[A]</span> Verses 5-8 establish Yahweh's absolute supremacy over the sod qedoshim (council of the holy ones): 'Who among the heavenly beings is like the LORD?' <span class="tag tag-a">[A]</span> Verses 19-37 recount the Davidic covenant in extraordinary detail, sworn before the council's witness. <span class="tag tag-a">[A]</span> Verses 38-51 then pivot to devastating lament: the covenant appears shattered, the Davidic king defeated and humiliated. <span class="tag tag-b">[B]</span> The divine council framework makes the anguish sharper, not softer — Yahweh is established as the unchallenged sovereign of the assembly, and yet the covenant made in that assembly's hearing seems broken. The tension is unresolved in the psalm itself; it awaits the Messiah who will be the true Son of David and fulfill what the historical kings could not.
 
-> a God greatly to be feared in the council of the holy ones, and awesome above all who are around him.
+> For who in the skies is comparable to YHWH? Who among the sons of the mighty is like
+> YHWH,
 >
-> — Psalm 89:7 (ESV)
+> — Psalm 89:7 (Flow)
 
 #### The Incomparable Sovereign: Yahweh Above His Own Council
 
@@ -327,9 +328,10 @@ Psalm 89:5-8 is the most theologically precise description of the divine council
 
 Psalm 110 is the most quoted Old Testament text in the New Testament and the theological culmination of the Psalter's cosmic kingship sequence. <span class="tag tag-a">[A]</span> Verse 1 records a divine oracle (ne'um Yahweh — prophetic declaration formula): Yahweh speaks to 'my Lord' (l'adoni), inviting him to sit at the divine right hand — the highest position in the divine council beside Yahweh himself. <span class="tag tag-a">[A]</span> Verse 4 adds the Melchizedekian priesthood by irrevocable oath: 'You are a priest forever after the order of Melchizedek.' <span class="tag tag-a">[A]</span> Hebrews 7 unpacks this: Jesus holds a priesthood that transcends the Levitical order because Melchizedek preceded Levi and received tithes from Abraham. <span class="tag tag-b">[B]</span> The 11QMelchizedek DSS scroll connects Psalm 110 to Psalm 82's judgment — Melchizedek as divine council member executing eschatological judgment. <span class="tag tag-a">[A]</span> Jesus' question in Matthew 22:44 uses the psalm to establish that the Messiah is more than a Davidic descendant — he is David's divine Lord enthroned at Yahweh's right hand.
 
-> The LORD says to my Lord: 'Sit at my right hand, until I make your enemies your footstool.'
+> A Psalm of David. YHWH says to my Lord: "Sit at My right hand until I make Your
+> enemies a footstool for Your feet."
 >
-> — Psalm 110:1 (ESV)
+> — Psalm 110:1 (Flow)
 
 #### The Oracle: Yahweh Speaks to David's Lord
 

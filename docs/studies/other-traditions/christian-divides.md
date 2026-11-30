@@ -5,8 +5,6 @@ description: "An atlas of disputed Christian questions, beginning with baptism: 
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×5. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 An atlas of disputed Christian questions, beginning with baptism: water and Spirit, infants and believers, sign and sacrament, salvation and obedience
 
 This module is not Scripture. It is a map of Christian disputes tested against Scripture and historical evidence. Tradition claims are presented in their strongest readable form before evaluation.
@@ -19,9 +17,9 @@ This module is not Scripture. It is a map of Christian disputes tested against S
 
 Christians divide over many questions, but not every divide is the same kind of divide. Some touch the identity of Jesus, the gospel, or Scripture's authority. Some concern sacraments, congregational order, and covenant continuity. Some are serious but not first-order. This atlas exists to prevent two errors: pretending hard questions do not matter, and treating every disagreement as proof that the other side is outside Christ.
 
-> one Lord, one faith, one baptism
+> one Lord, one faith, one baptism,
 >
-> — Ephesians 4:5 (ESV)
+> — Ephesians 4:5 (Flow)
 
 #### The atlas separates the kind of question
 
@@ -54,9 +52,10 @@ Baptism is the right pilot because it touches Jesus' command, Acts, Paul, Peter,
 
 The New Testament speaks of baptism in water and baptism with the Holy Spirit. These are related, but they are not always described with the same timing. Jesus commands baptism in the triune name. Acts shows people baptized in water after believing, while also showing the Spirit falling before water in Cornelius's house and being associated with apostolic laying on of hands in Samaria and Ephesus. Any doctrine that pretends the sequence is always simple has skipped data.
 
-> Can anyone withhold water for baptizing these people, who have received the Holy Spirit just as we have?
+> "Can anyone forbid the water, so that these should not be baptized, who received the
+> Holy Spirit even as we also did?"
 >
-> — Acts 10:47 (ESV)
+> — Acts 10:47 (Flow)
 
 #### Water baptism is commanded, not optional decoration
 
@@ -90,9 +89,10 @@ Jerusalem hears, repents, and is baptized with the promise of the Spirit. Samari
 
 The New Testament never gives a simple sentence saying 'baptize infants' or 'do not baptize infants.' That is why the debate turns on covenant inference, household texts, circumcision parallels, the meaning of discipleship, and the pattern of repentance and faith. Believer's-baptism traditions emphasize explicit profession. Infant-baptism traditions emphasize covenant continuity and household inclusion. Both sides are making arguments from real data.
 
-> For the promise is for you and for your children and for all who are far off
+> For the promise is to you and to your children, and to all who are far off, as many as
+> the Lord our God shall call."
 >
-> — Acts 2:39 (ESV)
+> — Acts 2:39 (Flow)
 
 #### The believer's-baptism case
 
@@ -126,9 +126,11 @@ The hinge is not whether one side loves children more or takes obedience more se
 
 The New Testament uses strong baptism language. Peter says baptism now saves you, while clarifying that he does not mean removal of dirt from the body but an appeal or pledge through the resurrection of Jesus Christ. Paul connects baptism with death and resurrection in Christ. Acts links repentance, forgiveness, baptism, and the Spirit. At the same time, salvation is by grace through faith, not earned by a ritual act. The dispute is how God joins sign, faith, promise, and grace.
 
-> Baptism, which corresponds to this, now saves you, not as a removal of dirt from the body
+> Which also, as an antitype, now saves you—baptism—not a putting away of the filth of
+> the flesh, but an appeal of a good conscience toward God, through the resurrection of
+> Jesus Christ,
 >
-> — 1 Peter 3:21 (ESV)
+> — 1 Peter 3:21 (Flow)
 
 #### The sacramental reading
 
@@ -162,9 +164,10 @@ The shallow sacramental answer treats the rite as automatic. The shallow symboli
 
 Baptism is only the pilot. The same structure should be reused for other divides: Scripture and tradition, canon, Eucharist, icons, Mary and the saints, justification, election, spiritual gifts, women and congregational order, Sabbath and law. It should also handle Israel and the church, eschatology, hell, divorce and remarriage, and church and state. The goal is not to make controversy louder. The goal is to make it readable, fair, sourced, and text-first.
 
-> Each one should be fully convinced in his own mind.
+> One indeed judges one day above another day, and another judges every day alike. Let
+> each one be fully assured in his own mind.
 >
-> — Romans 14:5 (ESV)
+> — Romans 14:5 (Flow)
 
 #### The atlas needs a question queue
 

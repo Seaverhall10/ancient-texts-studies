@@ -5,8 +5,6 @@ description: "The final week of Jesus' life told through the divine council fram
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×29. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 The final week of Jesus' life told through the divine council framework — cosmic warfare, Hebrew/Greek depth, evidence tier toggle. The story they never told you.
 
 This study draws from the four canonical Gospels (Matthew, Mark, Luke, John), Acts, and the Epistles, with supporting evidence from 1 Enoch, the Dead Sea Scrolls, and Second Temple Jewish sources. All primary narrative texts are canonical Scripture; external sources provide historical and linguistic context at higher evidence tiers.
@@ -19,9 +17,11 @@ This study draws from the four canonical Gospels (Matthew, Mark, Luke, John), Ac
 
 Jesus does not sneak into Jerusalem. He stages a public entrance so loaded with prophetic symbolism that every literate Jew in the city would have recognized it. He comes from the Mount of Olives — the exact location Zechariah said God's feet would stand. He rides a donkey — the exact animal Zechariah's king rides. The crowds shout Psalm 118 — the coronation psalm. Nothing about this entry is accidental. Jesus is making a claim so audacious that the entire city shakes.
 
-> Rejoice greatly, O daughter of Zion! Shout aloud, O daughter of Jerusalem! Behold, your king is coming to you; righteous and having salvation is he, humble and mounted on a donkey, on a colt, the foal of a donkey.
+> Rejoice greatly, O daughter of Zion! Shout aloud, O daughter of Jerusalem! Behold,
+> your king is coming to you; righteous and having salvation is he, humble (ani) and
+> mounted on a donkey, on a colt, the foal of a donkey.
 >
-> — Zechariah 9:9 (ESV)
+> — Zechariah 9:9 (Flow)
 
 #### Figure: Giotto -- Entry into Jerusalem
 
@@ -30,11 +30,11 @@ Jesus does not sneak into Jerusalem. He stages a public entrance so loaded with 
 The King returns to His city. Giotto's "Entry into Jerusalem" (c. 1305) depicts Christ fulfilling Zechariah 9:9's prophecy of the humble king on a donkey. (Wikimedia Commons, public domain)
 #### The Procession from the Mount of Olives <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> Jesus sends two disciples to fetch a donkey and her colt. He mounts the colt — one that has never been ridden (Mark 11:2) — and begins riding from the Mount of Olives toward Jerusalem. The crowd spreads cloaks on the road. Others cut branches and carpet his path. They shout: 'Hosanna to the Son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!' (Matt 21:9, ESV). These are not random words. This is Psalm 118:25-26, the climax of the Hallel — the psalm cycle sung at every Passover. 'Son of David' is a royal title. The crowd is publicly crowning Jesus as the Messianic King in front of pilgrims from every nation. And Jesus does not stop them. He does not correct them. When the Pharisees say 'Teacher, rebuke your disciples,' he answers: 'If these were silent, the very stones would cry out' (Luke 19:40). Creation itself would declare what the religious leaders refuse to acknowledge.
+<span class="tag tag-a">[A]</span> Jesus sends two disciples to fetch a donkey and her colt. He mounts the colt — one that has never been ridden (Mark 11:2) — and begins riding from the Mount of Olives toward Jerusalem. The crowd spreads cloaks on the road. Others cut branches and carpet his path. They shout: 'And the crowds going before him and those following were crying out, saying, "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!"' (Matt 21:9, Flow). These are not random words. This is Psalm 118:25-26, the climax of the Hallel — the psalm cycle sung at every Passover. 'Son of David' is a royal title. The crowd is publicly crowning Jesus as the Messianic King in front of pilgrims from every nation. And Jesus does not stop them. He does not correct them. When the Pharisees say 'Teacher, rebuke your disciples,' he answers: 'If these were silent, the very stones would cry out' (Luke 19:40). Creation itself would declare what the religious leaders refuse to acknowledge.
 
 #### The City Shakes <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> 'And when he entered Jerusalem, the whole city was stirred up, saying, "Who is this?"' (Matt 21:10, ESV). The word Matthew uses for 'stirred' is eseisthe — the same root as 'earthquake' (seismos). The city does not merely notice Jesus. It trembles. Jerusalem at Passover held an estimated 300,000 to 400,000 people, swelled from its normal population by pilgrims fulfilling the Torah command to appear before the Lord three times a year (Deut 16:16). Into this packed, politically volatile city rides a man on a donkey with a crowd declaring him king. The Romans are watching from the Antonia Fortress, which overlooked the Temple Mount. Pilate has extra troops stationed for the festival. The Sanhedrin is calculating. And Jesus rides straight in. He knows exactly what he is doing. He is not walking into a trap. He IS the trap.
+<span class="tag tag-a">[A]</span> 'And when he entered into Jerusalem, all the city was shaken, saying, "Who is this?"' (Matt 21:10, Flow). The word Matthew uses for 'stirred' is eseisthe — the same root as 'earthquake' (seismos). The city does not merely notice Jesus. It trembles. Jerusalem at Passover held an estimated 300,000 to 400,000 people, swelled from its normal population by pilgrims fulfilling the Torah command to appear before the Lord three times a year (Deut 16:16). Into this packed, politically volatile city rides a man on a donkey with a crowd declaring him king. The Romans are watching from the Antonia Fortress, which overlooked the Temple Mount. Pilate has extra troops stationed for the festival. The Sanhedrin is calculating. And Jesus rides straight in. He knows exactly what he is doing. He is not walking into a trap. He IS the trap.
 
 #### The Geography That Changes Everything <span class="tag tag-b">[B]</span>
 
@@ -95,13 +95,14 @@ The Mount of Olives is where Ezekiel saw the glory of YHWH depart the Temple (Ez
 
 The day after Palm Sunday, Jesus returns to the Temple and overturns the tables of the money changers and merchants. This is not a tantrum about commerce. The merchants were in the Court of the Gentiles — the only place where non-Jews could approach the God of Israel. By filling it with livestock pens and currency exchanges, the Temple authorities had turned the nations' prayer court into a marketplace. Jesus is not cleaning up a building. He is reclaiming cosmic territory for the peoples who were supposed to have access to YHWH.
 
-> And he was teaching them and saying to them, "Is it not written, 'My house shall be called a house of prayer for all the nations'? But you have made it a den of robbers."
+> And he was teaching and saying to them, "Is it not written, 'My house shall be called
+> a house of prayer for all the nations'? But you have made it a den of robbers."
 >
-> — Mark 11:17 (ESV)
+> — Mark 11:17 (Flow)
 
 #### The Fig Tree and the Temple <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> Mark frames the Temple cleansing inside a fig tree story — a literary sandwich. Monday morning, Jesus sees a fig tree in full leaf but bearing no fruit: 'May no one ever eat fruit from you again' (Mark 11:14, ESV). He then enters the Temple and overturns the tables. Tuesday morning, the disciples see the fig tree withered to its roots. The fig tree IS the Temple. It has all the outward appearance of life — the rituals, the sacrifices, the festival crowds — but it is producing nothing God actually wants. The Temple was supposed to be the place where heaven touched earth, where any person from any nation could draw near to the living God. Instead it had become a religious industry. Jesus does not reform the system. He pronounces judgment on it. The withered fig tree is a prophecy: within one generation, the Temple itself will be destroyed.
+<span class="tag tag-a">[A]</span> Mark frames the Temple cleansing inside a fig tree story — a literary sandwich. Monday morning, Jesus sees a fig tree in full leaf but bearing no fruit: 'And answering he said to it, "May no one eat fruit from you unto the age." And his disciples were hearing.' (Mark 11:14, Flow). He then enters the Temple and overturns the tables. Tuesday morning, the disciples see the fig tree withered to its roots. The fig tree IS the Temple. It has all the outward appearance of life — the rituals, the sacrifices, the festival crowds — but it is producing nothing God actually wants. The Temple was supposed to be the place where heaven touched earth, where any person from any nation could draw near to the living God. Instead it had become a religious industry. Jesus does not reform the system. He pronounces judgment on it. The withered fig tree is a prophecy: within one generation, the Temple itself will be destroyed.
 
 #### Figure: The Temple Mount — The Contested Cosmic Geography
 
@@ -114,7 +115,7 @@ The thirty-five-acre platform Jesus cleared. Aerial view of Herod's Temple Mount
 
 #### The Lord Suddenly Comes to His Temple <span class="tag tag-b">[B]</span>
 
-<span class="tag tag-b">[B]</span> Malachi 3:1-3 prophesied: 'The Lord whom you seek will suddenly come to his temple... he will purify the sons of Levi and refine them like gold and silver' (ESV). The Hebrew word pit’om (פִתְאֹם) — 'suddenly' — implies an unexpected, jarring arrival. Jesus arrives at the Temple and immediately acts with sovereign authority over its operations. He does not petition the Sanhedrin. He does not file a complaint. He walks in and starts overturning tables as if he owns the place. Because according to Malachi, the Lord DOES own the place. The Greek katharizō (καθαρίζω) used for 'cleansing' is a priestly word — ritual purification. Jesus is acting as both the Lord of the Temple (Malachi's prophecy) and its purifying priest. He holds an authority the Levitical priesthood does not recognize because it does not come through Levitical channels. His priesthood is Melchizedekian — prior to and superior to the Levitical order (Heb 7:13-14).
+<span class="tag tag-b">[B]</span> Malachi 3:1-3 prophesied: '"Behold, I am sending my messenger, and he shall prepare the way before me. And suddenly there shall come to his temple the Lord (ha-adon) whom you are seeking, and the messenger of the covenant in whom you delight — behold, he is coming," says YHWH of hosts. But who can endure the day of his coming? And who can stand when he appears? For he is like a refiner's fire and like fullers' soap (borit). And he shall sit as a refiner and purifier of silver, and he shall purify the sons of Levi and refine them like gold and like silver, and they shall be to YHWH those who bring offerings in righteousness.'. The Hebrew word pit’om (פִתְאֹם) — 'suddenly' — implies an unexpected, jarring arrival. Jesus arrives at the Temple and immediately acts with sovereign authority over its operations. He does not petition the Sanhedrin. He does not file a complaint. He walks in and starts overturning tables as if he owns the place. Because according to Malachi, the Lord DOES own the place. The Greek katharizō (καθαρίζω) used for 'cleansing' is a priestly word — ritual purification. Jesus is acting as both the Lord of the Temple (Malachi's prophecy) and its purifying priest. He holds an authority the Levitical priesthood does not recognize because it does not come through Levitical channels. His priesthood is Melchizedekian — prior to and superior to the Levitical order (Heb 7:13-14).
 
 #### Figure: Fra Angelico’s Transfiguration — Temple Reality Revealed in Flesh
 
@@ -168,13 +169,15 @@ The Court of the Gentiles existed because of Deuteronomy 32:8-9. When God divide
 
 Sitting on the Mount of Olives — directly opposite the Temple he just condemned — Jesus tells his disciples what is coming. The Temple will be destroyed. False messiahs will arise. There will be tribulation. And then 'they will see the Son of Man coming on the clouds of heaven with power and great glory.' That phrase — Son of Man on the clouds — is not poetic imagery. It is the most explosive claim Jesus ever makes. Only God rides the clouds. Jesus is claiming the divine prerogative, and when he repeats it at his trial, it will be the specific words that get him killed.
 
-> Then will appear in heaven the sign of the Son of Man, and then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of heaven with power and great glory.
+> "And then the sign of the Son of Man shall appear in heaven, and then all the tribes
+> of the earth shall mourn, and they shall see the Son of Man coming upon the clouds of
+> heaven with power and great glory."
 >
-> — Matthew 24:30 (ESV)
+> — Matthew 24:30 (Flow)
 
 #### The Temple Will Fall <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> As Jesus leaves the Temple, his disciples point out its massive stones — some weighing over 500 tons. Jesus responds: 'Do you see these great buildings? There will not be left here one stone upon another that will not be thrown down' (Mark 13:2, ESV). This is not a vague prophecy. It is specific and falsifiable. And in AD 70, Roman legions under Titus did exactly this. They burned the Temple, and the gold melted between the stones, so the soldiers pried every stone apart to recover it. Not one was left on another. Jesus then sits on the Mount of Olives, directly across the Kidron Valley from the Temple, and four disciples — Peter, James, John, and Andrew — ask privately: 'Tell us, when will these things be, and what will be the sign of your coming and of the end of the age?' (Matt 24:3). Jesus answers with the most detailed prophetic discourse in the Gospels.
+<span class="tag tag-a">[A]</span> As Jesus leaves the Temple, his disciples point out its massive stones — some weighing over 500 tons. Jesus responds: 'And Jesus said to him, "Do you see these great buildings? There shall by no means be left here stone upon stone which shall by no means be thrown down."' (Mark 13:2, Flow). This is not a vague prophecy. It is specific and falsifiable. And in AD 70, Roman legions under Titus did exactly this. They burned the Temple, and the gold melted between the stones, so the soldiers pried every stone apart to recover it. Not one was left on another. Jesus then sits on the Mount of Olives, directly across the Kidron Valley from the Temple, and four disciples — Peter, James, John, and Andrew — ask privately: 'Tell us, when will these things be, and what will be the sign of your coming and of the end of the age?' (Matt 24:3). Jesus answers with the most detailed prophetic discourse in the Gospels.
 
 #### Figure: The Holy Sepulchre — The Center of the Jerusalem That Was About to Fall
 
@@ -183,11 +186,11 @@ Sitting on the Mount of Olives — directly opposite the Temple he just condemne
 The city Jesus wept over and prophesied would fall. Dome of the Church of the Holy Sepulchre, Jerusalem, destroyed exactly as predicted in AD 70. (Wikimedia Commons, public domain)
 #### The Son of Man on the Clouds <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> After describing tribulation, false prophets, and cosmic signs, Jesus declares: 'Then will appear in heaven the sign of the Son of Man, and then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of heaven with power and great glory' (Matt 24:30, ESV). 'Son of Man' is Jesus' most frequent self-designation — used over eighty times in the Gospels. It comes from Daniel 7:13-14, where 'one like a son of man' approaches the Ancient of Days and receives 'dominion and glory and a kingdom, that all peoples, nations, and languages should serve him.' In Daniel, this figure's dominion is 'everlasting' and 'shall not be destroyed.' Jesus does not just predict the future here. He places himself at the center of it — the one who comes on the clouds, the one all tribes see, the one who sends out angels to gather the elect. No prophet ever spoke this way about himself.
+<span class="tag tag-a">[A]</span> After describing tribulation, false prophets, and cosmic signs, Jesus declares: '"And then the sign of the Son of Man shall appear in heaven, and then all the tribes of the earth shall mourn, and they shall see the Son of Man coming upon the clouds of heaven with power and great glory."' (Matt 24:30, Flow). 'Son of Man' is Jesus' most frequent self-designation — used over eighty times in the Gospels. It comes from Daniel 7:13-14, where 'one like a son of man' approaches the Ancient of Days and receives 'dominion and glory and a kingdom, that all peoples, nations, and languages should serve him.' In Daniel, this figure's dominion is 'everlasting' and 'shall not be destroyed.' Jesus does not just predict the future here. He places himself at the center of it — the one who comes on the clouds, the one all tribes see, the one who sends out angels to gather the elect. No prophet ever spoke this way about himself.
 
 #### Why the High Priest Tore His Robes <span class="tag tag-b">[B]</span>
 
-<span class="tag tag-b">[B]</span> At his trial before the Sanhedrin, Jesus will repeat this claim: 'You will see the Son of Man seated at the right hand of Power and coming on the clouds of heaven' (Mark 14:62, ESV). The high priest tears his robes and says, 'What further witnesses do we need? You have heard his blasphemy' (14:63-64). The question is: what exactly is the blasphemy? Claiming to be the Messiah was not blasphemy. Many had claimed it. Bar Kokhba would claim it sixty years later and Rabbi Akiva endorsed him. The blasphemy is the CLOUD-RIDER claim. In Hebrew Scripture, only YHWH rides clouds (Ps 68:4, rokev ba’aravot; Ps 104:3). In Ugaritic literature, only Baal, the chief deity, holds the title 'Rider of the Clouds.' Jesus is not claiming to be a human Messiah. He is claiming to be the divine figure of Daniel 7 who shares the throne with the Ancient of Days. THAT is what tears the high priest's robes. Not 'I am the Messiah.' Rather: 'I am the One who rides the clouds — the prerogative of God alone.'
+<span class="tag tag-b">[B]</span> At his trial before the Sanhedrin, Jesus will repeat this claim: 'And Jesus said, "I am; and you shall see the Son of Man sitting at the right hand of the Power and coming with the clouds of heaven."' (Mark 14:62, Flow). The high priest tears his robes and says, 'What further witnesses do we need? You have heard his blasphemy' (14:63-64). The question is: what exactly is the blasphemy? Claiming to be the Messiah was not blasphemy. Many had claimed it. Bar Kokhba would claim it sixty years later and Rabbi Akiva endorsed him. The blasphemy is the CLOUD-RIDER claim. In Hebrew Scripture, only YHWH rides clouds (Ps 68:4, rokev ba’aravot; Ps 104:3). In Ugaritic literature, only Baal, the chief deity, holds the title 'Rider of the Clouds.' Jesus is not claiming to be a human Messiah. He is claiming to be the divine figure of Daniel 7 who shares the throne with the Ancient of Days. THAT is what tears the high priest's robes. Not 'I am the Messiah.' Rather: 'I am the One who rides the clouds — the prerogative of God alone.'
 
 #### Figure: William Blake — The Cloud-Rider and the Divine Throne
 
@@ -200,7 +203,7 @@ Cloud-riding claims divine prerogative in Daniel's vision. William Blake's The F
 
 #### Daniel's Timeline Converges <span class="tag tag-c">[C]</span>
 
-<span class="tag tag-c">[C]</span> Daniel 9:24-27 prophesies seventy 'weeks' (Hebrew: shavu’im, units of seven) from the decree to rebuild Jerusalem until 'an anointed one shall be cut off and shall have nothing' (Dan 9:26, ESV). The chronological calculation — whether starting from Artaxerxes' decree in 458 BC or 445 BC — converges on the first century AD. The Qumran community knew this. The 11QMelchizedek scroll applies the Jubilee cycle to eschatological expectation, connecting Daniel 9:25 with Isaiah 61:1-2. They expected a divine figure named Melchizedek to execute judgment in the tenth and final Jubilee. Jesus — a priest in the order of Melchizedek (Heb 5:6, 7:17), not in the Levitical line — arrives at precisely the moment the seventy weeks anticipate. According to 4 Ezra 13, written after AD 70, a figure 'like a man' rises from the sea, flies with the clouds, and destroys enemies with breath alone. The Daniel 7 Son of Man was understood as a divine deliverer. Jesus sits on the Mount of Olives and says: that figure is me.
+<span class="tag tag-c">[C]</span> Daniel 9:24-27 prophesies seventy 'weeks' (Hebrew: shavu’im, units of seven) from the decree to rebuild Jerusalem until 'And after the sixty-two weeks, an anointed one shall be cut off and shall have nothing. And the people of the prince who is to come shall destroy the city and the sanctuary. Its end shall come with a flood, and to the end there shall be war. Desolations are decreed.' (Dan 9:26, Flow). The chronological calculation — whether starting from Artaxerxes' decree in 458 BC or 445 BC — converges on the first century AD. The Qumran community knew this. The 11QMelchizedek scroll applies the Jubilee cycle to eschatological expectation, connecting Daniel 9:25 with Isaiah 61:1-2. They expected a divine figure named Melchizedek to execute judgment in the tenth and final Jubilee. Jesus — a priest in the order of Melchizedek (Heb 5:6, 7:17), not in the Levitical line — arrives at precisely the moment the seventy weeks anticipate. According to 4 Ezra 13, written after AD 70, a figure 'like a man' rises from the sea, flies with the clouds, and destroys enemies with breath alone. The Daniel 7 Son of Man was understood as a divine deliverer. Jesus sits on the Mount of Olives and says: that figure is me.
 
 #### Words
 
@@ -214,7 +217,7 @@ Cloud-riding claims divine prerogative in Daniel's vision. William Blake's The F
 Cloud-riding is exclusively a divine prerogative in the ancient Near East. In Ugaritic texts, Baal is called rkb ʿrpt — 'Rider of the Clouds.' In the Hebrew Bible, YHWH alone rides the clouds: 'who rides on the clouds' (Psalm 68:4, Hebrew: rokev ba’aravot), 'who makes the clouds his chariot' (Psalm 104:3). No human, no angel, no lesser divine being is ever described as riding clouds in Israelite tradition. When Daniel 7:13 depicts 'one like a son of man' coming with the clouds of heaven, this figure is exercising a prerogative that belongs to YHWH alone. Jesus claiming to be the cloud-riding Son of Man is a claim to full deity — not merely messiahship.
 
 #### Second Temple and related sources
-**Daniel 9:24-27 (Seventy Weeks).** Daniel's prophecy of seventy 'weeks' (units of seven years) foretells that 'an anointed one shall be cut off and shall have nothing' (Dan 9:26, ESV) and that 'the people of the prince who is to come shall destroy the city and the sanctuary.' The timeline points to the first century AD.
+**Daniel 9:24-27 (Seventy Weeks).** Daniel's prophecy of seventy 'weeks' (units of seven years) foretells that 'And after the sixty-two weeks, an anointed one shall be cut off and shall have nothing. And the people of the prince who is to come shall destroy the city and the sanctuary. Its end shall come with a flood, and to the end there shall be war. Desolations are decreed.' (Dan 9:26, Flow) and that 'the people of the prince who is to come shall destroy the city and the sanctuary.' The timeline points to the first century AD.
 
 Jesus speaks of the Temple's destruction within the framework of Daniel's prophecy. He IS the anointed one who will be 'cut off.' The seventy weeks converge on this exact moment.
 
@@ -249,13 +252,15 @@ The Olivet Discourse is Jesus describing the endgame of the cosmic conflict. The
 
 In the middle of a week filled with theological confrontation and cosmic claims, something quiet happens. A woman breaks open an alabaster jar of pure nard — worth an entire year's wages — and pours it over Jesus' head. The disciples call it waste. Jesus calls it the most important act anyone will perform for him: 'She has anointed my body beforehand for burial.' This is the only thing Jesus says will be remembered alongside the gospel itself. The woman who pours perfume understands what the twelve do not: the King is about to die.
 
-> She has done what she could; she has anointed my body beforehand for burial. And truly, I say to you, wherever the gospel is proclaimed in the whole world, what she has done will be told in memory of her.
+> What she had, she did; she came beforehand to anoint my body for the burial. Truly I
+> say to you, wherever the gospel is proclaimed in the whole world, what this woman has
+> done shall also be spoken of, as a memorial of her."
 >
-> — Mark 14:8-9 (ESV)
+> — Mark 14:8-9 (Flow)
 
 #### The Jar That Could Not Be Resealed <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> Jesus is at dinner in Bethany, in the home of Simon the leper (Mark 14:3). A woman enters with an alabaster flask of pure nard, worth 300 denarii — roughly a full year's wages for a common laborer. She breaks the flask and pours the entire contents over Jesus' head. The flask had to be broken; alabaster perfume jars were sealed vessels with narrow necks, designed to preserve the oil. Once broken, everything pours out. There is no saving half for later. Some present react with indignation: 'Why was the ointment wasted like that? It could have been sold for more than three hundred denarii and given to the poor' (Mark 14:4-5, ESV). They see economics. Jesus sees something else entirely: 'She has done a beautiful thing to me... she has anointed my body beforehand for burial' (14:6, 8). In a room full of people who expect a triumphant king, one woman understands that the king is going to die.
+<span class="tag tag-a">[A]</span> Jesus is at dinner in Bethany, in the home of Simon the leper (Mark 14:3). A woman enters with an alabaster flask of pure nard, worth 300 denarii — roughly a full year's wages for a common laborer. She breaks the flask and pours the entire contents over Jesus' head. The flask had to be broken; alabaster perfume jars were sealed vessels with narrow necks, designed to preserve the oil. Once broken, everything pours out. There is no saving half for later. Some present react with indignation: 'And there were some being indignant among themselves, "For what purpose has this waste of the ointment come about?" For this ointment could have been sold for more than three hundred denarii and given to the poor." And they were sternly rebuking her.' (Mark 14:4-5, Flow). They see economics. Jesus sees something else entirely: 'She has done a beautiful thing to me... she has anointed my body beforehand for burial' (14:6, 8). In a room full of people who expect a triumphant king, one woman understands that the king is going to die.
 
 #### Figure: Rembrandt’s Lazarus — Why Bethany Was Dangerous for Jesus
 
@@ -264,7 +269,7 @@ In the middle of a week filled with theological confrontation and cosmic claims,
 The miracle that sealed Jesus's fate. Rembrandt's Raising of Lazarus (c. 1630) depicts the resurrection that prompted the Sanhedrin to plot Jesus's death. (Wikimedia Commons, public domain)
 #### The Only Act Remembered with the Gospel <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> Jesus then makes a statement found nowhere else in the Gospels: 'Truly, I say to you, wherever the gospel is proclaimed in the whole world, what she has done will be told in memory of her' (Mark 14:9, ESV). Think about what this means. Jesus does not say this about Peter's confession. He does not say this about any miracle. He does not say this about any sermon or teaching. The one act he singles out to be remembered alongside the proclamation of the gospel itself is a woman pouring perfume on his head in preparation for his death. Why? Because she alone grasps what the Cross means before it happens. The twelve are still expecting a political kingdom. The crowds are still shouting for a military deliverer. This woman knows: the King is going to be buried. And she acts on that knowledge with everything she has. Her entire life savings, broken open and poured out — the same pattern as the one she anoints, who will pour out his life unto death (Isa 53:12).
+<span class="tag tag-a">[A]</span> Jesus then makes a statement found nowhere else in the Gospels: 'Truly I say to you, wherever the gospel is proclaimed in the whole world, what this woman has done shall also be spoken of, as a memorial of her."' (Mark 14:9, Flow). Think about what this means. Jesus does not say this about Peter's confession. He does not say this about any miracle. He does not say this about any sermon or teaching. The one act he singles out to be remembered alongside the proclamation of the gospel itself is a woman pouring perfume on his head in preparation for his death. Why? Because she alone grasps what the Cross means before it happens. The twelve are still expecting a political kingdom. The crowds are still shouting for a military deliverer. This woman knows: the King is going to be buried. And she acts on that knowledge with everything she has. Her entire life savings, broken open and poured out — the same pattern as the one she anoints, who will pour out his life unto death (Isa 53:12).
 
 #### Making Jesus the Christos <span class="tag tag-b">[B]</span>
 
@@ -272,7 +277,7 @@ The miracle that sealed Jesus's fate. Rembrandt's Raising of Lazarus (c. 1630) d
 
 #### The Bride's Perfume <span class="tag tag-b">[B]</span>
 
-<span class="tag tag-b">[B]</span> The perfume is nard — nardos (νάρδος) in Greek, nerd (נֵרד) in Hebrew. In the Song of Solomon, nard is the bride's signature fragrance: 'While the king was on his couch, my nard gave forth its fragrance' (Song 1:12, ESV). The bride's garden contains 'nard and saffron, calamus and cinnamon' (Song 4:13-14). Nard is not a generic luxury perfume. In Israel's literary tradition, it is the perfume of the bride in the presence of the bridegroom. The bridal overtones transform the scene. This is not just a woman honoring a teacher. This is the bride anointing the bridegroom before his self-sacrifice. Ephesians 5:25-27 will later describe Christ's relationship to the ekklesia in exactly these terms: 'Christ loved the church and gave himself up for her.' The bridegroom is about to lay down his life. The bride's perfume fills the room. The fragrance of devotion meets the fragrance of death.
+<span class="tag tag-b">[B]</span> The perfume is nard — nardos (νάρδος) in Greek, nerd (נֵרד) in Hebrew. In the Song of Solomon, nard is the bride's signature fragrance: 'While the king was on his couch, my nard gave forth its fragrance.' (Song 1:12, Flow). The bride's garden contains 'nard and saffron, calamus and cinnamon' (Song 4:13-14). Nard is not a generic luxury perfume. In Israel's literary tradition, it is the perfume of the bride in the presence of the bridegroom. The bridal overtones transform the scene. This is not just a woman honoring a teacher. This is the bride anointing the bridegroom before his self-sacrifice. Ephesians 5:25-27 will later describe Christ's relationship to the ekklesia in exactly these terms: 'Christ loved the church and gave himself up for her.' The bridegroom is about to lay down his life. The bride's perfume fills the room. The fragrance of devotion meets the fragrance of death.
 
 #### Figure: David’s Anointing — The Ceremony Mary Echoes at Bethany
 
@@ -303,7 +308,7 @@ The woman at Bethany performs the same physical act — pouring oil on the head 
 
 The bridal overtones are unmistakable. Nard is the perfume of intimacy, of the bride approaching the bridegroom. The woman anoints the bridegroom before he lays down his life for his bride.
 
-**Isaiah 61:1-3.** 'The Spirit of the Lord GOD is upon me, because the LORD has anointed me to bring good news to the poor' (ESV). Jesus read this passage in the Nazareth synagogue (Luke 4:18-21) and declared: 'Today this Scripture has been fulfilled in your hearing.'
+**Isaiah 61:1-3.** 'The Spirit of the Lord YHWH is upon me, because YHWH has anointed me to bring good news to the afflicted; He has sent me to bind up the brokenhearted, to proclaim liberty to captives and freedom to prisoners; to proclaim the favorable year of YHWH and the day of vengeance of our God; to comfort all who mourn, to grant those who mourn in Zion, giving them a garland instead of ashes, the oil of gladness instead of mourning, the mantle of praise instead of a spirit of fainting. So they will be called oaks of righteousness, the planting of YHWH, that He may be glorified.'. Jesus read this passage in the Nazareth synagogue (Luke 4:18-21) and declared: 'Today this Scripture has been fulfilled in your hearing.'
 
 Isaiah 61 describes the anointing that defines Jesus' entire ministry. The Bethany anointing is the physical fulfillment of what Isaiah described spiritually. The same Jesus who declared Isaiah 61 fulfilled now receives the literal oil.
 
@@ -332,9 +337,10 @@ The anointing at Bethany operates on multiple levels simultaneously. On the surf
 
 It is Thursday night. Jesus and the Twelve gather in an upper room for the Passover meal — the annual remembrance of the night God struck Egypt and passed over the blood-marked houses of Israel. But this Passover is different. Jesus takes bread, blesses it, breaks it, and says: 'This is my body, which is given for you.' He takes the cup and says: 'This cup that is poured out for you is the new covenant in my blood.' He is not improvising. He is claiming to inaugurate what Jeremiah promised six centuries earlier — the berit chadashah, the new covenant — and he is doing it at a Passover table, binding the Exodus deliverance to what is about to happen on a Roman cross.
 
-> And likewise the cup after they had eaten, saying, “This cup that is poured out for you is the new covenant in my blood.”
+> And the cup likewise after the supper, saying, "This cup is the new covenant in my
+> blood, which is poured out on behalf of you.
 >
-> — Luke 22:20 (ESV)
+> — Luke 22:20 (Flow)
 
 #### Figure: Leonardo -- The Last Supper
 
@@ -343,7 +349,7 @@ It is Thursday night. Jesus and the Twelve gather in an upper room for the Passo
 Jesus transforms Passover into the new covenant. Leonardo da Vinci's "The Last Supper" (1495-1498) captures the moment Christ inaugurates the new covenant with His blood. (Wikimedia Commons, public domain)
 #### The Passover Table <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> It is the night of Passover. Jesus sends Peter and John to prepare the meal (Luke 22:8). When the hour comes, he reclines at table with the apostles and says: 'I have earnestly desired to eat this Passover with you before I suffer. For I tell you I will not eat it until it is fulfilled in the kingdom of God' (Luke 22:15-16, ESV). He takes bread, gives thanks, breaks it, and gives it to them: 'This is my body, which is given for you. Do this in remembrance of me' (22:19). After supper he takes the cup: 'This cup that is poured out for you is the new covenant in my blood' (22:20). In the same meal, he tells them: 'One of you will betray me' (Mark 14:18). The table holds both the covenant and the betrayal. The bread is broken. The wine is poured. The Lamb identifies himself.
+<span class="tag tag-a">[A]</span> It is the night of Passover. Jesus sends Peter and John to prepare the meal (Luke 22:8). When the hour comes, he reclines at table with the apostles and says: 'And he said to them, "With desire I have desired to eat this Passover with you before my suffering. For I say to you that I shall by no means eat of it until it is fulfilled in the kingdom of God."' (Luke 22:15-16, Flow). He takes bread, gives thanks, breaks it, and gives it to them: 'This is my body, which is given for you. Do this in remembrance of me' (22:19). After supper he takes the cup: 'This cup that is poured out for you is the new covenant in my blood' (22:20). In the same meal, he tells them: 'One of you will betray me' (Mark 14:18). The table holds both the covenant and the betrayal. The bread is broken. The wine is poured. The Lamb identifies himself.
 
 #### The Servant King <span class="tag tag-a">[A]</span>
 
@@ -356,7 +362,7 @@ Jesus transforms Passover into the new covenant. Leonardo da Vinci's "The Last S
 The old covenant becomes the new. Duccio's Last Supper (c. 1308–1311) shows Jesus transforming the Passover cup into covenant blood. (Wikimedia Commons, public domain)
 #### The Covenant Echoes <span class="tag tag-b">[B]</span>
 
-<span class="tag tag-b">[B]</span> Jesus' words at the table are not spontaneous — they are surgically precise echoes of Exodus 24. At Sinai, Moses took the blood of the covenant sacrifice and threw it on the people, saying: 'Behold the blood of the covenant that the LORD has made with you' (Exodus 24:8, ESV). Jesus says: 'This is my blood of the covenant, which is poured out for many' (Mark 14:24). The parallel is exact — except for one devastating difference. In the Exodus ceremony, an animal died. Here the covenant mediator himself IS the sacrifice. The Passover lamb typology is precise: unblemished (Exodus 12:5), no bones broken (Exodus 12:46, fulfilled in John 19:36), blood applied for protection (Exodus 12:7). Paul makes the identification explicit: 'Christ, our Passover lamb, has been sacrificed' (1 Corinthians 5:7). Jesus does not merely observe the Passover. He fulfills it.
+<span class="tag tag-b">[B]</span> Jesus' words at the table are not spontaneous — they are surgically precise echoes of Exodus 24. At Sinai, Moses took the blood of the covenant sacrifice and threw it on the people, saying: 'So Moses took the blood and sprinkled it on the people, and said, "Behold the blood of the covenant, which YHWH has made with you in accordance with all these words."' (Exodus 24:8, Flow). Jesus says: 'This is my blood of the covenant, which is poured out for many' (Mark 14:24). The parallel is exact — except for one devastating difference. In the Exodus ceremony, an animal died. Here the covenant mediator himself IS the sacrifice. The Passover lamb typology is precise: unblemished (Exodus 12:5), no bones broken (Exodus 12:46, fulfilled in John 19:36), blood applied for protection (Exodus 12:7). Paul makes the identification explicit: 'Christ, our Passover lamb, has been sacrificed' (1 Corinthians 5:7). Jesus does not merely observe the Passover. He fulfills it.
 
 #### Remembrance as Re-Presentation <span class="tag tag-b">[B]</span>
 
@@ -414,9 +420,10 @@ The Last Supper is a covenant inauguration ceremony — and covenants in the bib
 
 After the meal, Jesus leads the disciples to the Garden of Gethsemane — Gat Shmanim in Hebrew, 'the oil press.' At the base of the Mount of Olives, in a garden named for the crushing of olives, Jesus faces the full weight of what is coming. He takes Peter, James, and John deeper into the garden and tells them: 'My soul is very sorrowful, even to death' (Mark 14:34). Then he falls on the ground and prays: 'Abba, Father, all things are possible for you. Remove this cup from me. Yet not what I will, but what you will' (Mark 14:36). This is not a man afraid of pain. This is the only being in the cosmos who fully comprehends what absorbing the wrath of an infinite God means.
 
-> And he said, “Abba, Father, all things are possible for you. Remove this cup from me. Yet not what I will, but what you will.”
+> And he was saying, "Abba, Father, all things are possible to you. Remove this cup from
+> me. Yet not what I will, but what you will."
 >
-> — Mark 14:36 (ESV)
+> — Mark 14:36 (Flow)
 
 #### Figure: Carl Bloch -- Christ in Gethsemane
 
@@ -425,11 +432,11 @@ After the meal, Jesus leads the disciples to the Garden of Gethsemane — Gat Sh
 Christ drinks the cup of divine wrath anyway. Carl Bloch's 1873 painting shows the angel strengthening Jesus in Gethsemane. (Wikimedia Commons, public domain)
 #### The Oil Press <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> After the supper, Jesus goes out to the Mount of Olives, 'as was his custom' (Luke 22:39). He enters a place called Gethsemane — 'oil press' — and tells his disciples: 'Sit here while I pray' (Mark 14:32). He takes Peter, James, and John deeper into the garden. 'And he began to be greatly distressed and troubled. And he said to them, "My soul is very sorrowful, even to death. Remain here and watch"' (Mark 14:33-34, ESV). He goes a little farther, falls on the ground, and prays: 'Abba, Father, all things are possible for you. Remove this cup from me. Yet not what I will, but what you will' (14:36). Three times he prays. Three times he returns to find the disciples sleeping. 'The spirit indeed is willing, but the flesh is weak' (14:38).
+<span class="tag tag-a">[A]</span> After the supper, Jesus goes out to the Mount of Olives, 'as was his custom' (Luke 22:39). He enters a place called Gethsemane — 'oil press' — and tells his disciples: 'Sit here while I pray' (Mark 14:32). He takes Peter, James, and John deeper into the garden. 'And he takes along Peter and James and John with him, and he began to be greatly amazed and deeply distressed. And he says to them, "My soul is deeply grieved, to the point of death. Remain here and keep watch."' (Mark 14:33-34, Flow). He goes a little farther, falls on the ground, and prays: 'Abba, Father, all things are possible for you. Remove this cup from me. Yet not what I will, but what you will' (14:36). Three times he prays. Three times he returns to find the disciples sleeping. 'The spirit indeed is willing, but the flesh is weak' (14:38).
 
 #### The Sweat and the Angel <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> Luke alone records the intensity: 'And being in agony he prayed more earnestly; and his sweat became like great drops of blood falling down to the ground' (Luke 22:44, ESV). And Luke alone records the help: 'And there appeared to him an angel from heaven, strengthening him' (22:43). The one who commands legions of angels (Matthew 26:53) receives strength from a single one. He could summon twelve legions. He does not. He submits. 'Not my will, but yours, be done' (Luke 22:42). Then he rises, returns to the disciples, and says: 'The hour has come. The Son of Man is betrayed into the hands of sinners. Rise, let us be going; see, my betrayer is at hand' (Mark 14:41-42). He walks toward the arrest, not away from it.
+<span class="tag tag-a">[A]</span> Luke alone records the intensity: 'And being in agony, he was praying more earnestly, and his sweat became like great drops of blood falling down upon the ground.' (Luke 22:44, Flow). And Luke alone records the help: 'And there appeared to him an angel from heaven, strengthening him' (22:43). The one who commands legions of angels (Matthew 26:53) receives strength from a single one. He could summon twelve legions. He does not. He submits. 'Not my will, but yours, be done' (Luke 22:42). Then he rises, returns to the disciples, and says: 'The hour has come. The Son of Man is betrayed into the hands of sinners. Rise, let us be going; see, my betrayer is at hand' (Mark 14:41-42). He walks toward the arrest, not away from it.
 
 #### Figure: The Garden of Gethsemane — The Physical Oil Press
 
@@ -500,19 +507,20 @@ Gethsemane reveals the cosmic dimension of the Cross. Jesus names it explicitly:
 
 *Mark 14:53-65, Matt 26:57-68, Luke 22:66-71, Dan 7:13-14, Ps 110:1*
 
-This is the chapter that changes everything. Jesus stands before the Sanhedrin in the dead of night. False witnesses contradict each other. The case is collapsing. The high priest makes one final attempt: 'Are you the Christ, the Son of the Blessed?' And Jesus answers with a sentence that detonates the courtroom: 'I am, and you will see the Son of Man seated at the right hand of Power, and coming with the clouds of heaven' (Mark 14:62). The high priest tears his garments. 'What further witnesses do we need? You have heard his blasphemy.' For two thousand years, people have assumed the blasphemy was claiming to be the Messiah. It was not. The blasphemy was claiming to be the cloud-rider of Daniel 7 — a claim that, in the entire Hebrew Bible and all ancient Near Eastern literature, belongs exclusively to God.
+This is the chapter that changes everything. Jesus stands before the Sanhedrin in the dead of night. False witnesses contradict each other. The case is collapsing. The high priest makes one final attempt: 'Are you the Christ, the Son of the Blessed?' And Jesus answers with a sentence that detonates the courtroom: 'And Jesus said, "I am; and you shall see the Son of Man sitting at the right hand of the Power and coming with the clouds of heaven."' (Mark 14:62). The high priest tears his garments. 'What further witnesses do we need? You have heard his blasphemy.' For two thousand years, people have assumed the blasphemy was claiming to be the Messiah. It was not. The blasphemy was claiming to be the cloud-rider of Daniel 7 — a claim that, in the entire Hebrew Bible and all ancient Near Eastern literature, belongs exclusively to God.
 
-> And Jesus said, “I am, and you will see the Son of Man seated at the right hand of Power, and coming with the clouds of heaven.”
+> And Jesus said, "I am; and you shall see the Son of Man sitting at the right hand of
+> the Power and coming with the clouds of heaven."
 >
-> — Mark 14:62 (ESV)
+> — Mark 14:62 (Flow)
 
 #### The Failed Case <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> They lead Jesus to the high priest. The chief priests and the whole council seek testimony against him to put him to death, 'but they found none. For many bore false witness against him, but their testimony did not agree' (Mark 14:55-56, ESV). Some claim he said he would destroy the temple and rebuild it in three days, but 'even about this their testimony did not agree' (14:59). The case is failing. They cannot produce two consistent witnesses — the minimum required under Jewish law (Deuteronomy 19:15). The high priest stands up and asks Jesus directly: 'Have you no answer? What is it that these men testify against you?' Jesus is silent. He does not defend himself. Isaiah 53:7: 'He was oppressed and he was afflicted, yet he opened not his mouth; like a lamb that before its shearers is silent.' The Lamb does not bleat.
+<span class="tag tag-a">[A]</span> They lead Jesus to the high priest. The chief priests and the whole council seek testimony against him to put him to death, 'Now the chief priests and the whole Sanhedrin were seeking testimony against Jesus so as to put him to death, and they were not finding any. For many were bearing false witness against him, and their testimonies were not in agreement.' (Mark 14:55-56, Flow). Some claim he said he would destroy the temple and rebuild it in three days, but 'even about this their testimony did not agree' (14:59). The case is failing. They cannot produce two consistent witnesses — the minimum required under Jewish law (Deuteronomy 19:15). The high priest stands up and asks Jesus directly: 'Have you no answer? What is it that these men testify against you?' Jesus is silent. He does not defend himself. Isaiah 53:7: 'He was oppressed and he was afflicted, yet he opened not his mouth; like a lamb that before its shearers is silent.' The Lamb does not bleat.
 
 #### The Question and the Answer <span class="tag tag-a">[A]</span>
 
-<span class="tag tag-a">[A]</span> The high priest asks the direct question: 'Are you the Christ, the Son of the Blessed?' (Mark 14:61). Jesus answers: 'I am, and you will see the Son of Man seated at the right hand of Power, and coming with the clouds of heaven' (14:62, ESV). The reaction is immediate and violent. The high priest tears his garments: 'What further witnesses do we need? You have heard his blasphemy. What is your decision?' And they all condemn him as deserving death (14:63-64). They spit on him. They blindfold him and strike him, saying: 'Prophesy!' The guards receive him with blows (14:65). The one who spoke the universe into existence stands blindfolded while men hit his face and mock his power. Outside, Peter denies him three times before the rooster crows — just as Jesus predicted (14:66-72). The night is total.
+<span class="tag tag-a">[A]</span> The high priest asks the direct question: 'Are you the Christ, the Son of the Blessed?' (Mark 14:61). Jesus answers: 'And Jesus said, "I am; and you shall see the Son of Man sitting at the right hand of the Power and coming with the clouds of heaven."' (mark 14:62, Flow). The reaction is immediate and violent. The high priest tears his garments: 'What further witnesses do we need? You have heard his blasphemy. What is your decision?' And they all condemn him as deserving death (14:63-64). They spit on him. They blindfold him and strike him, saying: 'Prophesy!' The guards receive him with blows (14:65). The one who spoke the universe into existence stands blindfolded while men hit his face and mock his power. Outside, Peter denies him three times before the rooster crows — just as Jesus predicted (14:66-72). The night is total.
 
 #### Figure: The Caiaphas Ossuary — The High Priest, Named in Bone
 
@@ -597,9 +605,10 @@ The trial before the Sanhedrin is the moment when Jesus reveals his identity in 
 
 They brought him to Golgotha. They nailed him to the stauros. And darkness covered the land from noon to three in the afternoon — not a weather event but a cosmic sign, the Day of YHWH imagery crashing into history. At the ninth hour Jesus cries out in Aramaic: 'Eloi, Eloi, lema sabachthani?' — 'My God, my God, why have you forsaken me?' He is quoting Psalm 22:1 — the opening line of a psalm that describes his crucifixion a thousand years before crucifixion was invented, and that ENDS in triumph. Then he says 'It is finished' — tetelestai, a commercial term meaning 'paid in full.' And the temple veil tears from top to bottom. God tears the parokhet. The barrier between the Holy Place and the Holy of Holies is gone. The way into the presence of God is open. A Roman centurion — a pagan, a Gentile, an agent of the empire that executed him — says what the Sanhedrin refused to say: 'Truly this man was the Son of God.' But the powers that orchestrated this execution have made the worst miscalculation in cosmic history. They thought they were destroying God's champion. They walked into a trap.
 
-> None of the rulers of this age understood this, for if they had, they would not have crucified the Lord of glory.
+> which none of the rulers of this age has known; for if they had known it, they would
+> not have crucified the Lord of glory.
 >
-> — 1 Corinthians 2:8 (ESV)
+> — 1 Corinthians 2:8 (Flow)
 
 #### Figure: Velazquez -- Christ Crucified
 
@@ -680,9 +689,12 @@ The cross is the first of the three great reversals. Eden introduced death and e
 
 Between the cross and the resurrection, something extraordinary happens. Peter says Jesus 'went and proclaimed to the spirits in prison' (1 Pet 3:19). Paul says he 'descended into the lower regions' (Eph 4:9). This is the part of the story nobody tells. After his death and before his resurrection, Jesus descends to the realm of the imprisoned Watchers — the bene ha'elohim of Genesis 6 who violated their boundary, took human wives, and produced the Nephilim. They have been held in chains of gloomy darkness since before the Flood (Jude 6, 2 Pet 2:4). And now the Son of God enters their prison. He does not preach the gospel to them. The Greek word is kerusso — to PROCLAIM, to herald, to announce as a royal messenger. He announces their defeat. The rebellion that began on Mount Hermon when 200 Watchers swore an oath to corrupt creation — it is OVER. The Cross reversed Eden. The Proclamation reverses Hermon. And the imprisoned spirits hear it from the mouth of the divine judge himself. This reading — that Christ proclaimed victory to imprisoned Watchers rather than preaching salvation — is the interpretation most consistent with the divine council framework <span class="tag tag-b">[B]</span>. Other traditions read this as the 'harrowing of hell' (Christ liberating OT saints from Sheol) or as a reference to Christ's spirit preaching through Noah before the flood. The kerusso/euangelizo verb distinction and the identification of the 'spirits in prison' as the Genesis 6 rebels remain the strongest exegetical case.
 
-> For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but made alive in the spirit, in which he went and proclaimed to the spirits in prison.
+> Because Christ also suffered once for sins, the righteous on behalf of the
+> unrighteous, that he might bring you to God, being put to death indeed in the flesh,
+> but made alive in the Spirit, in which also, having gone, he proclaimed to the spirits
+> in prison,
 >
-> — 1 Peter 3:18-19 (ESV)
+> — 1 Peter 3:18-19 (Flow)
 
 #### He Went and Proclaimed <span class="tag tag-a">[A]</span>
 
@@ -761,9 +773,10 @@ The Descent is the SECOND great reversal. The Hermon rebellion (Genesis 6:1-4) w
 
 On the first day of the week, the women come to the tomb at dawn and find the stone rolled away. An angel says: 'He is not here, for he has risen' (Matt 28:6). The tomb is empty. Over the next forty days, the risen Jesus appears to Mary Magdalene, to the Eleven, to two disciples on the road to Emmaus, to Thomas who puts his fingers in the nail marks, to more than 500 people at once. This is not a vision or a spiritual experience. He eats broiled fish (Luke 24:42-43). He walks on roads and breaks bread (Luke 24:30). He invites physical contact (John 20:27). This is BODILY resurrection — the prototype of what every person in covenant with Christ will experience. Paul calls it 'firstfruits' — aparche, the first portion of the harvest that guarantees the full harvest is coming. Then the Ascension: a cloud takes him up (Acts 1:9). The cloud is not weather. It is the divine vehicle — the same cloud that led Israel through the wilderness, that filled the temple at its dedication, that Daniel saw carrying the Son of Man to the Ancient of Days. The cloud-rider returns to the throne room. He sits at the right hand of Power. And he will remain there until every enemy is made his footstool.
 
-> But in fact Christ has been raised from the dead, the firstfruits of those who have fallen asleep.
+> But now Christ has been raised from the dead, the firstfruits of those who have fallen
+> asleep.
 >
-> — 1 Corinthians 15:20 (ESV)
+> — 1 Corinthians 15:20 (Flow)
 
 #### He Is Not Here <span class="tag tag-a">[A]</span>
 

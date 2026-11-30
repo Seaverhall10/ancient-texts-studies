@@ -5,8 +5,6 @@ description: "Salvation vs reward, the bema seat, five crowns, the parable of th
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×13. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Salvation vs reward, the bema seat, five crowns, the parable of the minas, and your role in the new creation — the reward system the church stopped teaching
 
 This is not a single ancient text but a comprehensive thematic study drawing from canonical Scripture (Matthew, Luke, Romans, 1 Corinthians, 2 Corinthians, 1 Thessalonians, 2 Timothy, James, 1 Peter, Revelation), Second Temple literature (1 Enoch, 4 Ezra), and Greco-Roman athletic and civic background. Each claim is tagged with evidence classification: A (direct Scripture), B (valid inference), C (ancient parallels).
@@ -21,19 +19,16 @@ The tone throughout is VISION, not pressure. Not fear-inducing, not performance-
 
 12 chapters organized in 6 eras: The Critical Distinction, The Bema Seat, The Five Crowns, The Parable of the Minas, Reigning With Christ, and Treasures in Heaven.
 
-Source note on translation: Scripture quotations primarily from ESV with original-language parsing
-
-## Part I: The Critical Distinction {#salvation-vs-reward}
-
-### 1. Salvation Is Not Reward {#salvation-vs-reward-1}
+Source note on translation: Scripture quotations are Flow. Salvation Is Not Reward {#salvation-vs-reward-1}
 
 *Ephesians 2:8-9; Luke 23:42-43; 1 Corinthians 3:14-15*
 
 The NT maintains a sharp, consistent distinction between salvation and reward that most Western Christianity has collapsed. Salvation is the entrance into the kingdom -- given by grace through faith alone, demonstrated perfectly by the thief on the cross who received paradise with zero works, zero theology, zero track record. Reward is what you do with your life inside the covenant relationship -- and it is evaluated, differentiated, and permanent. These are not the same category. Confusing them produces either works-based anxiety or reward-irrelevant passivity -- both of which the NT explicitly rejects.
 
-> For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.
+> For by grace you are having been saved through faith; and this not of yourselves, it
+> is the gift of God— not of works, lest anyone should boast.
 >
-> — Ephesians 2:8-9 (ESV)
+> — Ephesians 2:8-9 (Flow)
 
 #### The Floor and the Ceiling -- Two Categories, Not One
 
@@ -91,9 +86,10 @@ The salvation-vs-reward distinction has direct divine council implications. Salv
 
 The salvation-reward distinction is not an academic exercise -- it reshapes the entire motivation for the Christian life. Wrong motivation (fear of hell, guilt, trying to earn salvation) produces external compliance without internal transformation. Right motivation (vision, stewardship, the king is coming) produces the kind of person the king is preparing for governing authority in the new creation. Paul's climactic statement after the great resurrection chapter says it all: 'Your labor is NOT in vain in the Lord' (1 Cor 15:58). Everything counts.
 
-> Therefore, my beloved brothers, be steadfast, immovable, always abounding in the work of the Lord, knowing that in the Lord your labor is not in vain.
+> Therefore, my beloved brothers, be steadfast, immovable, always abounding in the work
+> of the Lord, knowing that your labor is not empty in the Lord.
 >
-> — 1 Corinthians 15:58 (ESV)
+> — 1 Corinthians 15:58 (Flow)
 
 #### The Wrong Motivations -- Fear, Guilt, and Earning
 
@@ -153,9 +149,11 @@ The motivation question connects directly to the divine council framework. The f
 
 Paul tells the Corinthians -- who knew the bema at the Isthmian Games intimately -- that every believer will appear before the judgment seat (bema) of Christ to receive what is due for what was done in the body. The Greek word bema is not a courtroom for condemnation but an evaluation platform for award. This is separate from the Great White Throne judgment of Revelation 20, which is for the unbelieving dead. The bema is specifically for believers -- every single one, without exception -- at the return of Christ.
 
-> For we must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or evil.
+> For we must all be made manifest before the judgment seat of Christ, so that each one
+> may receive the things done through the body, according to what he practiced, whether
+> good or worthless.
 >
-> — 2 Corinthians 5:10 (ESV)
+> — 2 Corinthians 5:10 (Flow)
 
 #### The Word Bema -- Not a Courtroom
 
@@ -214,9 +212,13 @@ The bema of Christ is where the divine council replacement program becomes perso
 
 Paul gives the most detailed picture of the bema evaluation in 1 Corinthians 3:12-15 using a building metaphor. Every believer builds on the one foundation -- Christ. But the materials differ: some build with gold, silver, precious stones; others with wood, hay, straw. The Day reveals each person's work through fire. What survives receives reward. What burns is lost. The builder whose work is destroyed is still saved -- 'but only as through fire' -- alive but impoverished, having entered the new creation with nothing to show for the life they were given.
 
-> each one's work will become manifest, for the Day will disclose it, because it will be revealed by fire, and the fire will test what sort of work each one has done. If the work that anyone has built on the foundation survives, he will receive a reward. If anyone's work is burned up, he will suffer loss, though he himself will be saved, but only as through fire.
+> each one's work will become manifest, for the Day will disclose it, because it is
+> revealed in fire; and the fire itself will test each one's work, of what sort it is.
+> If anyone's work which he built upon it remains, he will receive a reward. If anyone's
+> work is burned up, he will suffer loss; but he himself will be saved, yet so as
+> through fire.
 >
-> — 1 Corinthians 3:13-15 (ESV)
+> — 1 Corinthians 3:13-15 (Flow)
 
 #### One Foundation, Different Materials
 
@@ -281,9 +283,10 @@ The building metaphor reveals how believers qualify for specific council roles. 
 
 The NT identifies five specific stephanos (crowns/wreaths) available to believers, each awarded for a different type of faithfulness. This chapter examines the first three: the Imperishable Crown for disciplined living (1 Cor 9:24-27), the Crown of Rejoicing for souls won (1 Thess 2:19-20), and the Crown of Righteousness for loving Christ's appearing (2 Tim 4:8). Each crown corresponds to a specific arena of faithfulness, and each uses athletic or military honor language that Paul's Greco-Roman audience understood as public recognition of achievement.
 
-> Every athlete exercises self-control in all things. They do it to receive a perishable wreath, but we an imperishable.
+> And everyone who contends exercises self-control in all things. They indeed do it that
+> they may receive a perishable crown, but we an imperishable one.
 >
-> — 1 Corinthians 9:25 (ESV)
+> — 1 Corinthians 9:25 (Flow)
 
 #### The Imperishable Crown -- 1 Corinthians 9:24-27
 
@@ -342,9 +345,13 @@ The stephanos crowns represent specific qualifications for council roles. The Im
 
 The final two crowns complete the picture: the Crown of Life for endurance under trial and persecution (James 1:12, Rev 2:10), and the Crown of Glory for faithful shepherding (1 Pet 5:4). But the most striking revelation is what the crowns are FOR. Revelation 4:10-11 shows the twenty-four elders casting their crowns before the throne, saying 'Worthy are you, our Lord and God.' The crowns are not kept as personal trophies -- they are given back to Christ. Greater faithfulness produces greater crowns to give back. The reward is ultimately doxological: more to offer the king who made it all possible.
 
-> the twenty-four elders fall down before him who is seated on the throne and worship him who lives forever and ever. They cast their crowns before the throne, saying, 'Worthy are you, our Lord and God, to receive glory and honor and power, for you created all things, and by your will they existed and were created.'
+> the twenty-four elders shall fall before the One sitting upon the throne, and shall
+> worship the One living unto the ages of the ages, and shall cast their crowns before
+> the throne, saying, "Worthy are You, the Lord and our God, to receive the glory and
+> the honor and the power, for You created all things, and on account of Your will they
+> existed and were created."
 >
-> — Revelation 4:10-11 (ESV)
+> — Revelation 4:10-11 (Flow)
 
 #### The Crown of Life -- James 1:12 and Revelation 2:10
 
@@ -404,9 +411,10 @@ The crown-casting scene in Revelation 4 is a divine council scene. The twenty-fo
 
 Jesus tells the parable of the minas specifically to correct the disciples' assumption that the kingdom would appear immediately (Luke 19:11). A nobleman departs to receive a kingdom and returns. He gives ten servants one mina each -- equal starting point, equal gift, equal calling: 'Engage in business until I come.' The first servant earns ten minas more and receives authority over TEN CITIES. The second earns five and receives FIVE CITIES. The reward is not metaphorical blessing -- it is actual governing authority over actual territories in the age to come, proportional to faithfulness.
 
-> And he said to him, 'Well done, good servant! Because you have been faithful in a very little, you shall have authority over ten cities.'
+> And he said to him, "Well done, good servant! Because you were faithful in a very
+> small thing, have authority over ten cities."
 >
-> — Luke 19:17 (ESV)
+> — Luke 19:17 (Flow)
 
 #### The Setup -- A Nobleman Goes to Receive a Kingdom
 
@@ -465,9 +473,10 @@ The parable of the minas is the divine council replacement program in narrative 
 
 The third servant in the parable of the minas reveals the most sobering aspect of the reward framework: the possibility of entering the kingdom with nothing. He buried his mina in a cloth -- motivated by fear rather than faithfulness. His mina is taken and given to the ten-mina servant. He is not condemned to hell (the wicked citizens face that judgment separately in verse 27). He is a servant who failed to steward what the king gave him. His loss is permanent, and the principle Jesus draws from it reverberates through the entire reward framework: to everyone who has, more will be given.
 
-> I tell you that to everyone who has, more will be given, but from the one who has not, even what he has will be taken away.
+> "I say to you, that to everyone who has, more shall be given; but from the one who
+> does not have, even what he has shall be taken away.
 >
-> — Luke 19:26 (ESV)
+> — Luke 19:26 (Flow)
 
 #### The Third Servant -- Fear Without Faithfulness
 
@@ -531,9 +540,10 @@ The third servant illustrates what happens when a potential council member refus
 
 The NT makes a promise that most Western Christians have never internalized: believers will REIGN with Christ. Not observe his reign from a distance. Not float in ethereal bliss. Reign. With actual governing authority, on actual thrones, over the renewed creation. The texts are explicit and repeated across multiple NT authors: Paul (2 Tim 2:12, 1 Cor 6:2-3), Jesus (Rev 3:21), and John (Rev 20:4, 22:5). This is not metaphorical language for spiritual blessing. It is divine council language for governing authority in the age to come.
 
-> The one who conquers, I will grant him to sit with me on my throne, as I also conquered and sat down with my Father on his throne.
+> The one who conquers, I will grant to him to sit with me on my throne, as I also
+> conquered and sat down with my Father on his throne.
 >
-> — Revelation 3:21 (ESV)
+> — Revelation 3:21 (Flow)
 
 #### 2 Timothy 2:12 -- If We Endure, We Will Reign
 
@@ -597,9 +607,10 @@ These reigning texts constitute the most explicit description of the divine coun
 
 The divine council replacement program provides the theological backbone for the entire reward framework. The fallen sons of God received governing authority over the nations at Babel (Deut 32:8-9, DSS/LXX) and corrupted it. Their sentence in Psalm 82 is that they will die like men -- their positions vacated. Redeemed humanity fills those positions through faithful stewardship evaluated at the bema. The trajectory runs from Deut 32:8 (DSS/LXX) through Psalm 82 through 1 Cor 6:3 to Revelation 22:5: the corrupted council is replaced by a redeemed one. Forever.
 
-> I said, 'You are gods, sons of the Most High, all of you; nevertheless, like men you shall die, and fall like any prince.'
+> I said, "You are gods, and all of you are sons of the Most High. Nevertheless you will
+> die like men and fall like one of the princes."
 >
-> — Psalm 82:6-7 (ESV)
+> — Psalm 82:6-7 (Flow)
 
 #### Deuteronomy 32:8-9 -- The Nations Assigned
 
@@ -660,9 +671,11 @@ This chapter IS the divine council replacement program in its fullest articulati
 
 Jesus' command to 'lay up treasures in heaven' uses economic language that his audience understood literally: thesauros (treasure, storehouse), thesaurizete (present imperative -- keep on accumulating), balantion (moneybags that do not grow old). Something real is being deposited in the heavenly realm through earthly faithfulness. This is not metaphor for 'feeling good about doing good.' It is actual, permanent accumulation of something in the age to come -- an investment that moth cannot destroy and thieves cannot steal.
 
-> but lay up for yourselves treasures in heaven, where neither moth nor rust destroys and where thieves do not break in and steal. For where your treasure is, there your heart will be also.
+> but store up for yourselves treasures in heaven, where neither moth nor rust destroys,
+> and where thieves do not break through nor steal. For where your treasure is, there
+> will be your heart also.
 >
-> — Matthew 6:20-21 (ESV)
+> — Matthew 6:20-21 (Flow)
 
 #### Thesauros -- Not Metaphor, Actual Accumulation
 
@@ -722,9 +735,11 @@ Heavenly treasure accumulation is the personal dimension of the divine council r
 
 The new creation is not uniform bliss. It is not everyone floating in identical clouds with identical harps. It is the full flowering of human civilization, freed from corruption and death, with real structure, real governance, real differentiation. Isaiah sees different houses and vineyards. Revelation sees nations and kings bringing differentiated glory. Daniel sees some shining like stars with differentiated brightness. Paul says resurrection bodies differ 'as star differs from star in glory.' The age to come is a rich, diverse, structured society -- and what you did in this life shapes your place in it permanently.
 
-> There is one glory of the sun, and another glory of the moon, and another glory of the stars; for star differs from star in glory. So is it with the resurrection of the dead.
+> There is one glory of the sun, and another glory of the moon, and another glory of the
+> stars; for star differs from star in glory. So also is the resurrection of the dead.
+> It is sown in corruption; it is raised in incorruption.
 >
-> — 1 Corinthians 15:41-42 (ESV)
+> — 1 Corinthians 15:41-42 (Flow)
 
 #### Isaiah 65:21-23 -- Real Houses, Real Vineyards, Real Life
 

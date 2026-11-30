@@ -5,8 +5,6 @@ description: "Plain-English guide to the Septuagint, Masoretic Text, Dead Sea Sc
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×24, KJV ×2. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Plain-English guide to the Septuagint, Masoretic Text, Dead Sea Scrolls confirmation, translation choices, canon formation, 1 Enoch, Jubilees, and the texts that shaped the world the apostles lived in
 
 This is not a single ancient text but a comprehensive thematic study examining the textual traditions behind modern Bibles. It covers the Septuagint (the Greek Old Testament) as the Bible of the apostles, the Masoretic Text (the later standardized Hebrew tradition) and its post-temple standardization, the Dead Sea Scrolls as independent older witnesses, the translation choices that shaped New Testament vocabulary, the historical process of canon formation, the enduring authority of 1 Enoch, and the illuminating value of Jubilees, the Book of Giants, and 4 Ezra. Each claim is tagged with evidence classification: A (direct Scripture), B (valid inference), C (ancient parallels).
@@ -21,19 +19,16 @@ The three-tier framework: Tier 1 (canonical = authoritative), Tier 2 (DSS-confir
 
 17 chapters organized in 6 eras covering Septuagint/Masoretic traditions, the translation process, DSS confirmation, canon history, 1 Enoch, other Second Temple texts, and the deep manuscript evidence connecting the Septuagint to the Dead Sea Scrolls (named scrolls, text-types, NT quotation alignment, and the Greek Bible's later history).
 
-Source note on translation: Scripture quotations primarily from ESV with original-language comparisons across LXX, MT, and DSS traditions
-
-## Part I: Two Text Traditions {#lxx-mt}
-
-### 1. The Septuagint — The Bible the Apostles Used {#lxx-mt-1}
+Source note on translation: Scripture quotations are Flow. The Septuagint — The Bible the Apostles Used {#lxx-mt-1}
 
 *Hebrews 1:6; Deuteronomy 32:43 LXX; Acts 2:17-21*
 
 The Septuagint (LXX) is the Greek translation of the Hebrew scriptures produced by Jewish scholars in Alexandria, Egypt between roughly 250 and 150 BC. Named after the tradition of seventy (or seventy-two) translators, it became the Bible of the Jewish diaspora and then the Bible of the early church. When NT writers quote the Old Testament -- approximately 300 direct quotations -- the majority follow the LXX wording, not the later Hebrew Masoretic Text. This is not a footnote in textual history. It is the foundation of how the apostles read, preached, and wrote Scripture.
 
-> And again, when he brings the firstborn into the world, he says, ‘Let all God’s angels worship him.’
+> And when again He brings the Firstborn into the inhabited world, He says, "And let all
+> the angels of God worship Him."
 >
-> — Hebrews 1:6 (ESV)
+> — Hebrews 1:6 (Flow)
 
 #### What the Septuagint Is — And Why It Was Made
 
@@ -88,11 +83,12 @@ The LXX's significance for divine council theology cannot be overstated. In Deut
 
 *Deuteronomy 32:8-9; Genesis 3:15; Hebrews 1:6*
 
-The Masoretic Text (MT) is the Hebrew text standardized by Jewish scholars called the Masoretes between the 7th and 10th centuries AD. It became the basis for almost all Protestant Old Testament translations -- KJV, ESV, NIV, NASB. The Masoretes did careful, largely faithful work. But they were working 600-1000 years after the original texts, after the destruction of the temple, after the rabbinic restructuring of Judaism. In key passages -- especially those touching the divine council -- the MT contains readings that the Dead Sea Scrolls proved to be later alterations.
+The Masoretic Text (MT) is the Hebrew text standardized by Jewish scholars called the Masoretes between the 7th and 10th centuries AD. It became the basis for almost all Protestant Old Testament translations -- KJV, NIV, NASB, and other English editions. The Masoretes did careful, largely faithful work. But they were working 600-1000 years after the original texts, after the destruction of the temple, after the rabbinic restructuring of Judaism. In key passages -- especially those touching the divine council -- the MT contains readings that the Dead Sea Scrolls proved to be later alterations.
 
-> When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God.
+> When the Most High gave the nations their inheritance, when He separated the sons of
+> man, He set the boundaries of the peoples according to the number of the sons of God.
 >
-> — Deuteronomy 32:8 (ESV (following DSS/LXX reading))
+> — Deuteronomy 32:8 (Flow)
 
 #### What the Masoretes Did — And When They Did It
 
@@ -149,9 +145,10 @@ The Masoretic Text's alteration of Deuteronomy 32:8 from 'sons of God' to 'sons 
 
 The Septuagint was not a mechanical word swap from Hebrew into Greek. It was a Jewish translation made before Christianity, by readers who had to decide how Hebrew words, idioms, covenant language, divine-name language, and prophetic texts should sound in the common language of the Mediterranean world. That matters because the New Testament was written in Greek, and its vocabulary is saturated with Septuagint choices. Kyrios means 'Lord,' but in the Greek Old Testament it is also the normal way to represent the divine name YHWH. Christos means 'Anointed One,' carrying the Hebrew idea of Messiah into Greek. Diatheke means covenant in the biblical Greek world, even though in ordinary Greek it could mean a will or testament. Ekklesia means an assembly, but the Septuagint uses it for the gathered people of God. When the apostles preach Jesus as Lord, Messiah, covenant mediator, and head of the ekklesia, they are speaking Greek with a Hebrew Bible echoing underneath every word.
 
-> Consequently, when Christ came into the world, he said, 'Sacrifices and offerings you have not desired, but a body have you prepared for me.'
+> Therefore, coming into the world, he says, "Sacrifice and offering you did not desire,
+> but a body you prepared for me;
 >
-> — Hebrews 10:5 (ESV)
+> — Hebrews 10:5 (Flow)
 
 #### Define the Terms First
 
@@ -207,9 +204,11 @@ The Septuagint's translation choices also carry the heavenly-court worldview int
 
 The Letter of Aristeas tells the famous origin story of the Septuagint: Ptolemy II Philadelphus wants a copy of the Jewish Law for the Library of Alexandria, seventy-two Jewish elders come from Jerusalem, and the Torah is translated into Greek with astonishing agreement. The account is not a simple newspaper report. It is apologetic, polished, and likely written after the translation began. But it preserves something important: Greek-speaking Jews believed the translation of Torah into Greek was a major act of providence, not a casual classroom exercise. Historically, we can safely say the Torah was translated in Alexandria in the third century BC and that the rest of the Greek Scriptures followed over time. The legend of perfect agreement shows the reverence later Jewish readers had for the Greek Bible. The careful reader should hold both truths at once: Aristeas is not Scripture, and the Septuagint's authority in the apostolic world is not a myth.
 
-> Then he said to them, 'These are my words that I spoke to you while I was still with you, that everything written about me in the Law of Moses and the Prophets and the Psalms must be fulfilled.'
+> And he said to them, "These are my words which I spoke to you while I was still with
+> you, that all things written in the Law of Moses and the Prophets and the Psalms
+> concerning me must be fulfilled."
 >
-> — Luke 24:44 (ESV)
+> — Luke 24:44 (Flow)
 
 #### What Aristeas Claims
 
@@ -266,9 +265,10 @@ The Aristeas story does not decide every textual question, but it explains why t
 
 The discovery of the Dead Sea Scrolls near Qumran in 1947 provided manuscript evidence over a thousand years older than the Masoretic Text. Among the scrolls: fragments of every Old Testament book except Esther, the complete Great Isaiah Scroll (1QIsa-a), multiple copies of 1 Enoch in Aramaic, and the critical fragment 4QDeut-j that confirmed the LXX reading of Deuteronomy 32:8 -- 'sons of God' rather than 'sons of Israel.' The DSS did not just add another manuscript to the pile. They proved that multiple Hebrew text traditions existed simultaneously before the Masoretic standardization, and that the LXX was translating from a legitimate and often older Hebrew tradition.
 
-> When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God.
+> When the Most High gave the nations their inheritance, when He separated the sons of
+> man, He set the boundaries of the peoples according to the number of the sons of God.
 >
-> — Deuteronomy 32:8 (4QDeut-j) (ESV (following 4QDeut-j / LXX reading))
+> — Deuteronomy 32:8 (Flow)
 
 #### A Stone in a Cave — The Discovery That Changed Everything
 
@@ -329,9 +329,10 @@ The Dead Sea Scrolls are the decisive witness for the divine council worldview. 
 
 The MT alteration of Deuteronomy 32:8 was not a scribal accident. When post-temple Jewish scribes changed 'sons of God' to 'sons of Israel,' they were making a theological decision -- removing the divine council from the foundational text of YHWH's governance of nations. The DSS confirmation of the LXX reading does not merely settle a textual dispute. It restores the worldview that the biblical authors actually held: Yahweh is the Most High who rules over all divine beings, the nations are under the authority of lesser divine beings who have become corrupt, and God's plan to reclaim all nations runs through Israel and culminates in Christ.
 
-> God has taken his place in the divine council; in the midst of the gods he holds judgment.
+> A Psalm of Asaph. God takes His stand in the congregation of God; He judges in the
+> midst of the gods.
 >
-> — Psalm 82:1 (ESV)
+> — Psalm 82:1 (Flow)
 
 #### Not an Accident — Deliberate Theological Editing
 
@@ -347,7 +348,7 @@ When you restore 'sons of God' to Deuteronomy 32:8, an entire biblical framework
 
 #### What This Means for the Reader Today
 
-If you are reading an ESV, you are reading the corrected text. The ESV translates Deuteronomy 32:8 as 'sons of God,' following the DSS and LXX evidence. If you are reading a KJV or NKJV, you are reading the MT's 'children of Israel.' The NIV reads 'sons of Israel' with a footnote for 'angels of God.' Every English translation forces this choice, and the textual evidence is now overwhelming: the original reading was 'sons of God.' The practical implication: the Bible you read is shaped by which manuscript tradition your translation follows. For most of the Old Testament, the MT and LXX agree closely. But in the divine council passages -- exactly the passages that matter most for understanding God's cosmic governance, spiritual warfare, and Christ's victory -- the text traditions diverge. The Dead Sea Scrolls settled the question. The LXX preserves the original in these passages. Serious Bible study requires awareness of both traditions and the willingness to follow the evidence wherever it leads -- even if it means reconsidering readings you have trusted your entire life.
+If you are reading a current English edition that follows the scrolls, you are reading the corrected text. The former English rendering gives Deuteronomy 32:8 as 'sons of God,' following the DSS and LXX evidence. If you are reading a KJV or NKJV, you are reading the MT's 'children of Israel.' The NIV reads 'sons of Israel' with a footnote for 'angels of God.' Every English translation forces this choice, and the textual evidence is now overwhelming: the original reading was 'sons of God.' The practical implication: the Bible you read is shaped by which manuscript tradition your translation follows. For most of the Old Testament, the MT and LXX agree closely. But in the divine council passages -- exactly the passages that matter most for understanding God's cosmic governance, spiritual warfare, and Christ's victory -- the text traditions diverge. The Dead Sea Scrolls settled the question. The LXX preserves the original in these passages. Serious Bible study requires awareness of both traditions and the willingness to follow the evidence wherever it leads -- even if it means reconsidering readings you have trusted your entire life.
 
 #### Words
 
@@ -390,9 +391,10 @@ The theological stakes of the Deuteronomy 32:8 variant are total. With 'sons of 
 
 The biblical canon -- the list of books recognized as Scripture -- was not decided by a single council, a single vote, or a single emperor. It emerged through centuries of use, debate, and recognition across scattered communities of faith. The Old Testament canon was shaped by the Jewish council at Yavneh (c. 90 AD), Jerome's Vulgate translation (382-405 AD), and the Council of Trent (1546 AD). The New Testament canon was substantially settled by the mid-2nd century through organic church usage, with the first complete list matching the modern NT appearing in Athanasius's 39th Festal Letter in 367 AD. Meanwhile, the Ethiopian Orthodox Church -- one of the oldest continuous Christian traditions -- has included 1 Enoch and Jubilees in their 81-book canon for 1,700 years.
 
-> All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness.
+> All Scripture is God-breathed and profitable for teaching, for reproof, for
+> correction, for training in righteousness,
 >
-> — 2 Timothy 3:16 (ESV)
+> — 2 Timothy 3:16 (Flow)
 
 #### The Old Testament Canon — From Torah to Yavneh
 
@@ -449,9 +451,10 @@ The canon formation process has direct implications for divine council theology.
 
 Several texts that the Qumran community treated as authoritative, that the NT authors quoted or drew upon, and that the Ethiopian Orthodox Church has preserved for 1,700 years were excluded from the Protestant and Catholic canons. The reasons were not primarily theological. 1 Enoch was quoted by Jude as prophecy, confirmed by the DSS, and passes every theological test applied to canonical texts. Jubilees was found in more copies at Qumran than some canonical books. The Book of Giants provides essential background for understanding the Nephilim. These texts failed politics, not theology.
 
-> It was also about these that Enoch, the seventh from Adam, prophesied, saying, ‘Behold, the Lord comes with ten thousands of his holy ones, to execute judgment on all.’
+> And Enoch, the seventh from Adam, prophesied also to these, saying, "Behold, the Lord
+> came with His holy ten thousands,
 >
-> — Jude 14-15 (ESV)
+> — Jude 14-15 (Flow)
 
 #### 1 Enoch — The Case for Its Authority
 
@@ -509,9 +512,10 @@ The texts excluded from the Western canon are precisely the texts that most expl
 
 1 Enoch is not a single text but a collection of five originally independent works compiled into one. The Book of the Watchers (chapters 1-36) is the core, recording the descent of 200 Watchers on Mount Hermon and the corruption that followed. The Parables of Enoch (37-71) present the most developed pre-Christian Son of Man theology. The Book of Astronomy (72-82) establishes the 364-day solar calendar. The Book of Dreams (83-90) encodes all of human history in symbolic vision. The Epistle of Enoch (91-108) delivers ethical teaching and eschatological hope. The Dead Sea Scrolls confirmed Aramaic fragments of all sections except the Parables -- making 1 Enoch among the most widely attested non-canonical texts in ancient Judaism.
 
-> It was also about these that Enoch, the seventh from Adam, prophesied, saying, ‘Behold, the Lord comes with ten thousands of his holy ones, to execute judgment on all.’
+> And Enoch, the seventh from Adam, prophesied also to these, saying, "Behold, the Lord
+> came with His holy ten thousands,
 >
-> — Jude 14-15 (ESV)
+> — Jude 14-15 (Flow)
 
 #### Book of the Watchers (1 Enoch 1–36) — The Core Narrative
 
@@ -577,9 +581,10 @@ When Jesus says 'You will see the Son of Man coming with the clouds' before the 
 
 Not all ancient texts are equal -- but the binary of 'canonical' versus 'irrelevant' is too blunt. A principled framework requires three tiers. Tier 1: Canonical texts (the 66-book Bible) are authoritative and primary. Tier 2: DSS-confirmed, NT-quoted texts like 1 Enoch are highly valuable background material that the canonical writers assumed their audiences knew. Tier 3: Other ancient texts (4 Ezra, Sibylline Oracles) illuminate the cultural and theological world of Scripture. The governing rule: 'According to 1 Enoch...' -- never 'the Bible says' for non-canonical material. And always lead with the canonical connection before the Enochic content. Let the canonical endorsement carry the weight.
 
-> Beloved, do not believe every spirit, but test the spirits to see whether they are from God, for many false prophets have gone out into the world.
+> Beloved, do not believe every spirit, but test the spirits, whether they are from God,
+> because many false prophets have gone out into the world.
 >
-> — 1 John 4:1 (ESV)
+> — 1 John 4:1 (Flow)
 
 #### Tier 1 — The Canonical Text (Always Primary)
 
@@ -638,9 +643,11 @@ The three-tier framework is essential for divine council theology because the ca
 
 Jubilees and the Book of Giants were not fringe documents at Qumran -- they were core library holdings, found in multiple copies across multiple caves. Jubilees ('Little Genesis') retells Genesis through Exodus 14 within a precise 49-year jubilee cycle, adds the Mastema framework for understanding evil spirits, and confirms the Deuteronomy 32:8 national angel assignment. The Book of Giants names the Nephilim (Ohyah, Hahyah, Mahaway), records their dream visions of coming judgment, and contains a reference to Gilgamesh that connects Mesopotamian epic to the biblical Nephilim tradition. Both texts illuminate the canonical narrative without contradicting it.
 
-> The Nephilim were on the earth in those days, and also afterward, when the sons of God came in to the daughters of man and they bore children to them. These were the mighty men who were of old, the men of renown.
+> The Nephilim were on the earth in those days — and also afterward — when the sons of
+> God went in to the daughters of man and they bore children to them. These were the
+> mighty ones of old, the men of renown.
 >
-> — Genesis 6:4 (ESV)
+> — Genesis 6:4 (Flow)
 
 #### Jubilees — The Little Genesis That Reframes Everything
 
@@ -703,9 +710,10 @@ Jubilees and the Book of Giants fill critical gaps in the divine council framewo
 
 Beyond the Tier 2 texts of 1 Enoch, Jubilees, and the Book of Giants, the wider Second Temple literary world preserves traditions that illuminate the canonical text from multiple angles. 4 Ezra (2 Esdras) provides the most complete non-canonical eschatological sequence, including the intermediate state, the messianic reign, and the final judgment. The Sibylline Oracles preserve new creation imagery consistent with Isaiah 65 and Revelation 21-22. 4 Ezra's account of Ezra restoring 94 books -- 24 public and 70 hidden -- provides an ancient Jewish framework for understanding why some texts are canonical and others are preserved 'for the wise.' These are Tier 3 texts: illuminating, consistent with the canon, but not carrying the weight of DSS-confirmed and NT-quoted Tier 2 material.
 
-> Then I saw a new heaven and a new earth, for the first heaven and the first earth had passed away, and the sea was no more.
+> And I saw a new heaven and a new earth; for the first heaven and the first earth
+> passed away, and the sea is no more.
 >
-> — Revelation 21:1 (ESV)
+> — Revelation 21:1 (Flow)
 
 #### 4 Ezra — The Eschatology That Parallels Revelation
 
@@ -852,7 +860,7 @@ Direct text: both editions of Jeremiah sat in the same desert library -- 4QJer-a
 - **Deuteronomy 32:43** — The verse in three forms: MT (short, no bowing line), LXX (long: 'let all the sons of God worship him'), 4QDeut-q (long: 'bow down to him, all you gods'). Scroll and Greek differ slightly in wording -- 'gods' vs 'sons of God' -- but agree on the longer verse where heavenly beings bow.
 - **Hebrews 1:6** — 'Let all God's angels worship him' -- the NT quotes the longer Deuteronomy 32:43 that 4QDeut-q confirms existed in Hebrew. The argument for the Son's supremacy rests on the older text form.
 - **1 Samuel 17:4** — 4QSam-a, the major LXX manuscripts, and Josephus agree: 'four cubits and a span' (~6'9"). The MT's 'six cubits' (~9'9") is likely a copying inflation -- perhaps a scribe's eye drawn to the 'six hundred' of the spearhead in 17:7, as P. Kyle McCarter and others suggest.
-- **1 Samuel 10:27-11:1** — 4QSam-a preserves a paragraph about Nahash gouging out right eyes that explains the Jabesh-gilead crisis. Josephus knew it (Antiquities 6.68-71); the NRSV prints it, while most translations (ESV, NIV) leave it in the margin. Neither MT nor LXX kept it.
+- **1 Samuel 10:27-11:1** — 4QSam-a preserves a paragraph about Nahash gouging out right eyes that explains the Jabesh-gilead crisis. Josephus knew it (Antiquities 6.68-71); the NRSV prints it, while most English editions (including NIV) leave it in the margin. Neither MT nor LXX kept it.
 - **Jeremiah 25:13** — In the short edition (LXX, 4QJer-b/d type), the oracles against the nations follow this verse; in the MT they sit at chapters 46-51. Two arrangements of the same inspired material circulated side by side.
 - **Exodus 1:5** — 4QExod-b (and 4QGen-Exod-a) read 'seventy-five persons' with the LXX, against the MT's seventy. Stephen says 'seventy-five' in Acts 7:14 -- quoting the Bible his hearers knew.
 - **Acts 7:14** — Stephen's 'seventy-five souls' matches the LXX and the Qumran Exodus scrolls, not the MT. A New Testament speech preserves the alternative Hebrew tradition's number.
@@ -875,9 +883,9 @@ Direct text: the roughly 230 biblical scrolls from Qumran sort into families: a 
 
 Valid inference: two honest conclusions follow at once. First, the Masoretic Text is not a late invention -- its ancestor was already the single largest family at Qumran, copied with reverent precision. Second, it was not the only Bible on the shelf, and in specific passages other families preserve the older reading. Both statements are true. This chapter teaches you to hold them together.
 
-> The grass withers, the flower fades, but the word of our God will stand forever.
+> The grass withers, the flower fades, but the word of our God stands forever."
 >
-> — Isaiah 40:8 (ESV)
+> — Isaiah 40:8 (Flow)
 
 #### One Library, Several Bibles
 
@@ -966,9 +974,12 @@ Direct text: Hebrews 1:6 quotes a Deuteronomy 32:43 line found in the LXX and 4Q
 
 Valid inference: the apostles treated the Greek Scriptures as fully usable Scripture, and in at least one case (Hebrews 1:6) the scrolls prove the Greek carried the older Hebrew. But the four cases are not equally strong, and this chapter grades each one honestly instead of stacking them into a slogan.
 
-> After this I will return, and I will rebuild the tent of David that has fallen... that the remnant of mankind may seek the Lord, and all the Gentiles who are called by my name.
+> "After these things I will return, and I will rebuild the tent of David which has
+> fallen, and its ruins I will rebuild, and I will raise it up again, so that the
+> remnant of men may seek the Lord, and all the Gentiles upon whom My name has been
+> called upon them, says the Lord, who does these things,
 >
-> — Acts 15:16-17 (ESV (quoting Amos 9:11-12 in its Septuagint form))
+> — Acts 15:16-17 (Flow)
 
 #### How To Grade a Quotation -- The Rules Before the Cases
 
@@ -1063,9 +1074,10 @@ Direct text: the Greek Minor Prophets scroll from Nahal Hever (8HevXIIgr), copie
 
 Valid inference: this history matters for method. The complete LXX manuscripts we own (Vaticanus, Sinaiticus) were copied centuries after Qumran, downstream of all this revising. Anyone quoting 'the LXX' responsibly has to ask WHICH Greek -- and the scrolls are the anchor that lets scholars tell the layers apart.
 
-> These are the things that you shall do: Speak the truth to one another; render in your gates judgments that are true and make for peace.
+> "These are the things that you shall do: Speak truth (emet), each man with his
+> neighbor; render in your gates judgments that are true and make for shalom (shalom);"
 >
-> — Zechariah 8:16 (ESV (among the verses on the 8HevXIIgr fragments excavated in 2021))
+> — Zechariah 8:16 (Flow)
 
 #### A Greek Scroll in a Cave of Bones
 
@@ -1154,17 +1166,19 @@ Valid inference: that scribal choice preaches. In a Greek world thick with theoi
 
 Plain definition: this chapter is the practical manual -- what to actually do, mid-study, when your Bible's footnote says 'Septuagint reads...' or 'Dead Sea Scrolls and Septuagint read...'
 
-Direct text: those footnotes are the translators showing their work. The ESV's 'sons of God' at Deuteronomy 32:8, the NRSV's restored Nahash paragraph at 1 Samuel 10:27, the bracketed 'he shall see light' at Isaiah 53:11 -- each one is a place where the committee weighed the witnesses this study has named.
+Direct text: those footnotes are the translators showing their work. That edition's 'sons of God' at Deuteronomy 32:8, the NRSV's restored Nahash paragraph at 1 Samuel 10:27, the bracketed 'he shall see light' at Isaiah 53:11 -- each one is a place where the committee weighed the witnesses this study has named.
 
 Valid inference: a reader who knows what MT, LXX, and DSS mean -- and the four weighing rules from chapter 2 -- can follow any footnote to an informed judgment instead of a shrug. That is the Berean posture: examining the Scriptures to see if these things are so. The footnotes are not cracks in the Bible's authority; they are invitations into the evidence.
 
-> Now these Jews were more noble than those in Thessalonica; they received the word with all eagerness, examining the Scriptures daily to see if these things were so.
+> Now these were more noble-minded than those in Thessalonica, who received the word
+> with all eagerness, examining the Scriptures daily to see whether these things were
+> so.
 >
-> — Acts 17:11 (ESV)
+> — Acts 17:11 (Flow)
 
 #### The Footnote Is the Translators Showing Their Work
 
-Open an ESV to Deuteronomy 32:8. The text says 'sons of God'; the footnote says, in effect: Dead Sea Scrolls and Septuagint; Masoretic Text reads 'sons of Israel.' That little note is a compressed verdict from everything this study has covered -- a translation committee weighed 4QDeut-j and the Greek against the MT and followed the older witnesses.
+Open a current English edition to Deuteronomy 32:8. The text says 'sons of God'; the footnote says, in effect: Dead Sea Scrolls and Septuagint; Masoretic Text reads 'sons of Israel.' That little note is a compressed verdict from everything this study has covered -- a translation committee weighed 4QDeut-j and the Greek against the MT and followed the older witnesses.
 
 Most readers skim past such notes, or worse, feel vaguely unsettled by them. Both responses waste the gift. The footnote is not the Bible apologizing; it is the Bible's translators showing their work, the way the Masoretes' own ketiv/qere margins did a thousand years ago.
 
@@ -1215,7 +1229,7 @@ Ancient parallel: a pre-Christian Jewish translator telling his readers, in prin
 - **Acts 17:11** — The Berean standard: eager reception PLUS daily examination. The two postures this chapter trains -- trusting Scripture and checking witnesses -- are one posture in Luke's telling.
 - **2 Timothy 2:15** — 'Rightly handling the word of truth' -- the workman's obligation that includes handling its text history: right reading, right witness, right strength of claim.
 - **Proverbs 18:17** — 'The one who states his case first seems right, until the other comes and examines him.' The proverb behind every Reading A / Reading B presentation in this app.
-- **Deuteronomy 32:8** — Footnote case one: ESV text 'sons of God' with the note naming DSS/LXX against MT 'sons of Israel.' Chapter 2's weighing rules, applied by a major committee, in your own Bible.
+- **Deuteronomy 32:8** — Footnote case one: the edition's text 'sons of God' with the note naming DSS/LXX against MT 'sons of Israel.' Chapter 2's weighing rules, applied by a major committee, in your own Bible.
 - **Isaiah 53:11** — Footnote case two: 'he shall see light' (1QIsa-a, 1QIsa-b, 4QIsa-d + LXX) where the MT lacks 'light' -- the Servant's vindication after death, strengthened by the scrolls. Quietly adopted by several modern versions.
 - **1 Samuel 10:27** — Footnote case three: the NRSV restores the Nahash paragraph from 4QSam-a (with Josephus); most translations keep it in the margin. Committees weigh boldness differently -- now you can watch them do it.
 - **Psalm 145:13** — Footnote case four: the psalm is an alphabet acrostic, but the MT lacks the nun line. One Hebrew manuscript, the DSS Psalms scroll (11QPs-a), and the LXX supply it: 'The LORD is faithful in all his words.' Many modern Bibles restore it with a note.
@@ -1224,7 +1238,7 @@ Ancient parallel: a pre-Christian Jewish translator telling his readers, in prin
 
 Plain definition: applying this chapter to council theology means knowing which divine-council readings carry footnotes and why.
 
-Direct text: at Deuteronomy 32:8 the ESV prints 'sons of God' and footnotes the MT; at 32:43 the ESV prints the longer text with 'bow down to him, all gods' noted; Psalm 82 stands in every tradition without a variant -- the council text no scribe managed to soften.
+Direct text: at Deuteronomy 32:8 that edition prints 'sons of God' and footnotes the MT; at 32:43 that edition prints the longer text with 'bow down to him, all gods' noted; Psalm 82 stands in every tradition without a variant -- the council text no scribe managed to soften.
 
 Valid inference: the council framework does not hang on exotic manuscripts. Its key texts are either undisputed (Psalm 82; Job 1-2; Daniel 7) or footnoted in mainstream Bibles with the scrolls' support stated plainly. A reader armed with this chapter can verify the entire foundation from a standard study Bible.
 

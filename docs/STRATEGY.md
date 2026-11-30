@@ -50,9 +50,7 @@ The sharpest overlaps:
 
 ## Translation
 
-Seaver's Flow translation is the standard. This import does not replace a quotation the source labels ESV or KJV. Forty pages still carry an ESV label. Eight carry a KJV label. The largest are Heavenly Court (ESV ×211, and `info.py` says the quotations are primarily ESV), Nephilim & Giants (ESV ×45, including the Origin part), and The Case and Physical Evidence. Genesis part 3 (`data/genesis/era_03_antediluvian.py`) is book commentary and stayed in the app. Rendered only to count, it labels ESV four times, including Genesis 5:24.
-
-Two short articles carry an ESV label: [Stoicheia](deep-dives/stoicheia.md) and [What Paul Actually Said About Women](deep-dives/paul-women.md). The Ekklesia short mentions the King James wording of "church." Those lines stay as imported and are flagged on the page and on the board. Flow text lives in the app. It was not copied here, and Bible-Full was not copied here.
+Seaver's Flow translation is the standard, and the labeled quotations on these pages are now Flow. Where Flow has no verse, the line is public-domain Brenton or WEB. The replacement log, and every place the surrounding argument still leans on an older English wording, is on the [board](BOARD.md). Bible-Full was not copied here. A verse was read from it only when `data/flow` had no line.
 
 ## Proposed library
 
@@ -106,7 +104,7 @@ Fourteen flagships, with short reads attached as doors. The theme shelves on thi
 The order is by dependency. Nothing in a later phase is worth doing while the copies in an earlier phase are still live.
 
 1. **Copies.** Retire the orphan. Stop publishing the five doorway cards as if they were books. Decide the fate of the Complete Narrative. No theological rewrite in this phase.
-2. **Quotations.** In the app, replace source-labeled ESV and KJV lines with Flow, starting with Heavenly Court, Nephilim Origin, Genesis part 3, Stoicheia, and the Romans 16 short. This site flags those lines and does not invent the Flow wording. A line kept for a textual comparison (Masoretic against Greek, or a King James word such as "church") stays labeled as a witness, not as the site's voice.
+2. **Quotations.** This site's labeled quotations are now Flow. The same pass still has to be done inside the app, including Genesis part 3, which stayed there. A King James word kept as a witness to an older English choice, such as "church," stays in the argument and is flagged.
 3. **Spines.** Cut the flagships in the table above. Heavenly Court first, because it is a third of the word count and the chapter counts already disagree. Then giants, the text, the seed, Sheol, and the covenant.
 4. **Fair reading.** On the disputed chapters (Genesis 6, Psalm 82, the rapture, Zion, baptism, Catholic distinctives, the Quran, Rabbinic Judaism), check that the other reading is stated strongly enough to be recognized, and that Seaver's reading is still stated at full strength. Tags stay honest. Second Temple literature is <span class="tag tag-c">[C]</span> even where an older Heavenly Court note let <span class="tag tag-b">[B]</span> cover it.
 5. **Publication.** Only after Seaver's go. This repository does not enable Pages and does not deploy.
@@ -122,5 +120,5 @@ The order is by dependency. Nothing in a later phase is worth doing while the co
 7. Do the physical claims (Chaco, Paracas, the Brittany report, Baalbek, ancient DNA, the Shroud) stay public as tagged questions?
 8. Is the Zionism study public, and if so is modern political Zionism a disputed section or out of this library?
 9. Are the Islam study and the Rabbinic study public in full?
-10. Who runs the Flow quotation pass, and which ESV lines if any remain on purpose as witnesses to another text?
+10. Who runs the same Flow pass inside the app, and which older English lines, if any, stay on purpose as witnesses to another text?
 11. When this draft may be published. Until that word, it stays a draft.

@@ -5,8 +5,6 @@ description: "Research Lens: Islam examined through the biblical witness — Muh
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×6. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Research Lens: Islam examined through the biblical witness — Muhammad's call, Isa vs Jesus, borrowed sources, jinn, crucifixion denial, textual integrity
 
 The Quran is not part of the biblical canon in any Christian or Jewish tradition. This study engages it as a historically significant religious text (7th century AD) that makes specific claims about biblical figures and events. Those claims are examined against the biblical witness and the manuscript evidence.
@@ -19,9 +17,10 @@ The Quran is not part of the biblical canon in any Christian or Jewish tradition
 
 How does Muhammad's call compare to the biblical prophetic pattern? In 610 AD, on Mount Hira near Mecca, Muhammad reported an overwhelming encounter with an angelic being who commanded him to 'Read!' (Iqra). The experience was physically violent — the angel squeezed him three times until he could barely breathe — and left him terrified, uncertain whether the source was divine or demonic. Compare this with Isaiah's throne room vision (Isaiah 6), where seraphim surround YHWH's throne crying 'Holy, holy, holy'; Jeremiah's commissioning, where God says 'Before I formed you in the womb I knew you' (Jeremiah 1:5); and Moses at the burning bush, where YHWH reveals his covenant name (Exodus 3:14). The biblical prophetic pattern is remarkably consistent across a millennium of Israelite history: the prophet encounters God or his divine agent directly, receives a specific message for a specific covenant audience, and the message is verifiable against prior revelation. Muhammad's call shares surface similarities with this pattern — an angelic mediator, a divine command, initial human reluctance — but diverges at critical structural points. This chapter examines where the patterns align and where they fundamentally break.
 
-> For the Lord GOD does nothing without revealing his secret to his servants the prophets.
+> "For surely the Lord (Adonai) YHWH does nothing without revealing His secret counsel
+> (sod) to His servants the prophets."
 >
-> — Amos 3:7 (ESV)
+> — Amos 3:7 (Flow)
 
 #### The Cave on Mount Hira — Islam's Founding Moment
 
@@ -1796,7 +1795,7 @@ The Quran's portrait of Jesus — called Isa ibn Maryam — is one of the most r
 
 > In the beginning was the Word, and the Word was with God, and the Word was God.
 >
-> — John 1:1 (ESV)
+> — John 1:1 (Flow)
 
 #### What the Quran Affirms About Isa — More Than Most Christians Realize
 
@@ -4195,9 +4194,11 @@ The divine council framework illuminates the deepest layer of the Isa-versus-Jes
 
 Ibrahim, Musa, Yusuf, Dawud, Sulayman — the Quran retells dozens of biblical stories, and Muslims regard these as the original, uncorrupted versions of narratives the Bible allegedly distorted. But when the Quranic retellings are placed alongside the Hebrew text and the known literary history, a striking pattern emerges: the Quran's additions and alterations consistently trace not to independent divine revelation but to specific Jewish midrashic traditions (rabbinic expansions of biblical narratives), pseudepigraphal texts, and even the Talmud — all composed between the 2nd and 6th centuries AD. The binding of the son on the mountain: Genesis names Isaac; the Quran leaves the son unnamed, and Islamic tradition substitutes Ishmael. Yusuf (Joseph): Surah 12 retells Genesis 37-50 with compressed narrative and specific additions that appear in Midrash Tanchuma. Ibrahim smashing his father's idols: not in Genesis at all, but found in Genesis Rabbah 38:13 and the Talmud. The pattern is consistent enough to reconstruct the pipeline: Jewish midrash and pseudepigrapha circulating in Arabia through the Jewish communities of Medina and Yemen were absorbed into the oral tradition and repackaged in the Quran as direct divine revelation. This chapter traces the textual evidence.
 
-> He said, 'Take your son, your only son Isaac, whom you love, and go to the land of Moriah, and offer him there as a burnt offering on one of the mountains of which I shall tell you.'
+> Then God said, "Take your son, your only son, whom you love — Isaac — and go to the
+> region of Moriah. Sacrifice him there as a burnt offering on a mountain I will show
+> you."
 >
-> — Genesis 22:2 (ESV)
+> — Genesis 22:2 (Flow)
 
 #### The Binding — Isaac or Ishmael?
 
@@ -6183,9 +6184,10 @@ The source-critical question intersects the divine council framework at a fundam
 
 Islam possesses a rich theology of jinn -- beings created from smokeless fire, existing alongside humans and angels as a distinct order of creation. Jinn are capable of good or evil, organized into tribes and religions, and interact with the physical world in ways that overlap with but significantly diverge from the biblical framework of spiritual beings. The Quran devotes an entire Surah (72, al-Jinn) to jinn who hear the Quran and convert to Islam. How does this compare to the biblical taxonomy of the unseen realm? The Bible, read through the divine council framework, presents four distinct categories of spiritual beings: imprisoned Watchers, territorial princes allotted at Babel, disembodied Nephilim spirits (demons), and Satan. Each category has a specific origin, a specific role, and a specific fate. The Quran collapses this entire framework into a single category -- jinn -- and the result is a simpler but less textured account of the spiritual realm that maps more closely to pre-Islamic Arabian spirit beliefs than to the Hebrew Scriptures.
 
-> They sacrificed to demons that were no gods, to gods they had never known, to new gods that had come recently, whom your fathers had never dreaded.
+> They sacrificed to demons who were not God, to gods whom they have not known, new gods
+> who came recently, whom your fathers did not dread.
 >
-> — Deuteronomy 32:17 (ESV)
+> — Deuteronomy 32:17 (Flow)
 
 #### The Quranic Jinn -- A Fair Hearing
 
@@ -6245,9 +6247,11 @@ This chapter sits at the heart of the divine council framework. The Bible's spir
 
 This is the point where everything turns. If Jesus was crucified and rose bodily from the dead, Islam's Christology collapses -- because the Quran explicitly denies that he died on the cross. If Jesus was not crucified, Christianity's foundation collapses -- because Paul says plainly that if Christ has not been raised, our faith is futile (1 Corinthians 15:17). There is no middle ground. Surah 4:157 states it directly: 'They did not kill him, nor did they crucify him, but it was made to appear so to them' (shubbiha lahum). Against this stands the earliest Christian evidence -- a creedal formula in 1 Corinthians 15:3-8 that critical scholars date to within three to five years of the event itself. The question is not what the two traditions assert about themselves. The question is: what does the historical evidence support? The crucifixion of Jesus is attested by Christian, Jewish, and Roman sources within decades of the event. The denial comes from a single source, six centuries later, with no independent access to eyewitness testimony.
 
-> For I delivered to you as of first importance what I also received: that Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day in accordance with the Scriptures.
+> For I delivered to you among the first things that which I also received: that Christ
+> died on behalf of our sins according to the Scriptures, and that he was buried, and
+> that he has been raised on the third day according to the Scriptures,
 >
-> — 1 Corinthians 15:3-4 (ESV)
+> — 1 Corinthians 15:3-4 (Flow)
 
 #### The Quranic Denial -- Presented Faithfully
 
@@ -6312,9 +6316,9 @@ The crucifixion is the linchpin of the entire divine council narrative. Genesis 
 
 Islam claims the Quran is perfectly preserved — 'We have sent down the reminder and We will preserve it' (Surah 15:9). This is not a peripheral doctrine but a load-bearing pillar: if the Quran has changed, the theological implications are severe, because Islam's claim to supersede previous revelation depends on the Quran being incorruptible where the Bible was supposedly corrupted. But the Satanic Verses incident (acknowledged in early Islamic sources), the abrogation principle (nasikh wa mansukh), and pre-Uthmanic manuscript evidence complicate this claim. This chapter examines the textual integrity of both the Quran and the Bible honestly — and finds that the Bible's massive, messy, transparent manuscript tradition is paradoxically stronger than the Quran's controlled, standardized one.
 
-> The grass withers, the flower fades, but the word of our God will stand forever.
+> The grass withers, the flower fades, but the word of our God stands forever."
 >
-> — Isaiah 40:8 (ESV)
+> — Isaiah 40:8 (Flow)
 
 #### The Islamic Claim — Perfect Preservation
 

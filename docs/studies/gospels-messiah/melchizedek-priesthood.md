@@ -5,8 +5,6 @@ description: "From Genesis 14 through Psalm 110 to Hebrews 7 — the priest-king
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×14. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 From Genesis 14 through Psalm 110 to Hebrews 7 — the priest-king order that bypasses Levi and culminates in Christ
 
 ## Part I: Origins — Genesis 14 and El Elyon {#melchizedek-origins}
@@ -17,9 +15,12 @@ From Genesis 14 through Psalm 110 to Hebrews 7 — the priest-king order that by
 
 After Abraham's victory over the four-king coalition that had captured Lot, a figure appears who has no introduction, no genealogy, and no explanation: Melchizedek, king of Salem and priest of El Elyon (God Most High). He brings bread and wine -- not a military feast but a priestly offering <span class="tag tag-b">[B]</span>. He blesses Abraham, and Abraham gives him a tenth of everything. Hebrews 7:7 draws the unavoidable conclusion: 'It is beyond dispute that the inferior is blessed by the superior.' Abraham, the father of Israel, the bearer of the covenant promises, acknowledged Melchizedek's authority by tithing to him <span class="tag tag-a">[A]</span>. This means there was a legitimate priesthood operating before Levi was born, before Sinai was given, before the tabernacle was built. The Hebrew name malki-tsedeq combines melek ('king') and tsedeq ('righteousness') -- 'my king is righteousness.' Salem (shalem) means 'peace' or 'wholeness,' later identified with Jerusalem (Psalm 76:2). A king of righteousness ruling a city of peace, serving as priest of the Most High God -- the typology is unmistakable <span class="tag tag-b">[B]</span>.
 
-> And Melchizedek king of Salem brought out bread and wine. (He was priest of God Most High.) And he blessed him and said, “Blessed be Abram by God Most High, Possessor of heaven and earth; and blessed be God Most High, who has delivered your enemies into your hand!” And Abram gave him a tenth of everything.
+> Then Melchizedek king of Salem brought out bread and wine. He was priest of God Most
+> High, and he blessed Abram, saying, "Blessed be Abram by God Most High, Creator of
+> heaven and earth. And praise be to God Most High, who delivered your enemies into your
+> hand." Then Abram gave him a tenth of everything.
 >
-> — Genesis 14:18-20 (ESV)
+> — Genesis 14:18-20 (Flow)
 
 #### A Priest Before Israel — The Genesis 14 Encounter
 
@@ -80,9 +81,11 @@ Melchizedek's priesthood operates at the El Elyon level -- the highest tier of t
 
 Melchizedek serves as priest of El Elyon -- 'God Most High.' This title is not incidental. In the Deuteronomy 32:8-9 worldview (DSS/LXX reading), El Elyon is the one who 'divided mankind' and 'fixed the borders of the peoples according to the number of the sons of God,' assigning the nations to divine beings while keeping Israel as YHWH's own inheritance <span class="tag tag-a">[A]</span>. Melchizedek serves this supreme deity before Israel exists as a nation -- his priesthood predates the Mosaic covenant, the Levitical system, and the national identity of God's people. Abraham's response in Genesis 14:22 is theologically decisive: he raises his hand to 'YHWH, El Elyon, Possessor of heaven and earth,' explicitly identifying his covenant God YHWH with Melchizedek's El Elyon <span class="tag tag-a">[A]</span>. There is no theological distance between the God Melchizedek serves and the God who called Abraham out of Ur. The Canaanite divine title has been claimed and filled by the God of Israel. Psalm 82:1 shows Elohim standing in the divine assembly, judging among the gods -- and the DSS identify this Elohim with Melchizedek <span class="tag tag-c">[C]</span>.
 
-> When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God. But the LORD’s portion is his people, Jacob his allotted heritage.
+> When the Most High gave the nations their inheritance, when He separated the sons of
+> man, He set the boundaries of the peoples according to the number of the sons of God.
+> For YHWH's portion is His people; Jacob is the allotment of His inheritance.
 >
-> — Deuteronomy 32:8-9 (ESV (with DSS/LXX reading 'sons of God'))
+> — Deuteronomy 32:8-9 (Flow)
 
 #### El Elyon in the Canaanite and Israelite World
 
@@ -143,9 +146,11 @@ This chapter sits at the heart of divine council theology. Melchizedek serves El
 
 Hebrews 7:13-14 states the problem with surgical precision: 'For the one of whom these things are spoken belonged to another tribe, from which no one has ever served at the altar. For it is evident that our Lord was descended from Judah, and in connection with that tribe Moses said nothing about priests' <span class="tag tag-a">[A]</span>. Jesus cannot be a Levitical priest. He is from the wrong tribe. The Levitical system required Aaronic descent within the tribe of Levi -- specific genealogy, physical qualifications (Lev 21:16-23), ordination rituals, and tribal identity. Jesus meets none of these criteria. But Hebrews does not treat this as a problem -- it treats it as the point. If 'perfection had been attainable through the Levitical priesthood... what further need would there have been for another priest to arise after the order of Melchizedek?' (Heb 7:11) <span class="tag tag-a">[A]</span>. The Levitical system was designed to be temporary. Its priests died (7:23). Its sacrifices had to be repeated endlessly (10:1-4). Its access was restricted -- no one but the high priest could enter the Most Holy Place, and only once a year (9:7). The system pointed to its own obsolescence. It was a shadow, not the substance (10:1) <span class="tag tag-a">[A]</span>.
 
-> Now if perfection had been attainable through the Levitical priesthood (for under it the people received the law), what further need would there have been for another priest to arise after the order of Melchizedek, rather than one named after the order of Aaron?
+> If then perfection were through the Levitical priesthood — for upon it the people had
+> received the law — what further need was there for another priest to arise according
+> to the order of Melchizedek, and not to be called according to the order of Aaron?
 >
-> — Hebrews 7:11 (ESV)
+> — Hebrews 7:11 (Flow)
 
 #### The Tribal Barrier — Judah, Not Levi
 
@@ -210,9 +215,10 @@ The Levitical priesthood operated within the national covenant between YHWH and 
 
 Psalm 110 is the most quoted Old Testament chapter in the New Testament. Its opening verse -- 'The LORD says to my Lord: Sit at my right hand, until I make your enemies your footstool' -- is cited or alluded to in Matthew, Mark, Luke, Acts, Romans, 1 Corinthians, Ephesians, Colossians, and Hebrews <span class="tag tag-a">[A]</span>. But verse 4 is the theological earthquake: 'The LORD has sworn and will not change his mind, "You are a priest forever after the order of Melchizedek."' Three features demand attention. First, YHWH swears an oath -- the only time in Scripture God swears concerning priesthood. Levitical priests were appointed by law, not by oath; this priest is installed by divine oath, making the appointment irrevocable (Hebrews 7:20-22) <span class="tag tag-a">[A]</span>. Second, the priesthood is 'forever' (le'olam) -- not limited by death, genealogy, or succession <span class="tag tag-a">[A]</span>. Third, it is 'after the order of Melchizedek' (al-divrati malki-tsedeq), not after the order of Aaron <span class="tag tag-a">[A]</span>. Psalm 110 was written during the Levitical era, while the Temple priesthood was operational. The fact that God announced a different priesthood while the Levitical system was still running is the Old Testament's own declaration that Levi was temporary <span class="tag tag-b">[B]</span>.
 
-> The LORD has sworn and will not change his mind, “You are a priest forever after the order of Melchizedek.”
+> YHWH has sworn and will not change His mind, "You are a priest forever according to
+> the order of Melchizedek."
 >
-> — Psalm 110:4 (ESV)
+> — Psalm 110:4 (Flow)
 
 #### Sit at My Right Hand — The Enthronement Decree
 
@@ -275,9 +281,10 @@ Psalm 110:1 is a divine council enthronement scene. YHWH speaks to a figure Davi
 
 Among the Dead Sea Scrolls discovered at Qumran, one fragment transforms our understanding of how Second Temple Judaism read the Melchizedek tradition. 11QMelchizedek (11Q13), dated to the late second or early first century BC, presents Melchizedek as a heavenly figure -- not merely a historical king -- who will execute divine judgment in the eschatological jubilee year <span class="tag tag-c">[C]</span>. The scroll weaves together Isaiah 61:1-2 (the proclamation of liberty), Leviticus 25:13 (the jubilee restoration), Daniel 9:24-27 (the seventy weeks), and Psalm 82:1-2 (divine judgment in the assembly). Most remarkably, 11Q13 identifies Melchizedek with the Elohim of Psalm 82:1 -- the divine figure who 'stands in the divine assembly' and 'judges among the gods' <span class="tag tag-c">[C]</span>. This means the Qumran community read Melchizedek as a being who operates at the Elohim level of the cosmic hierarchy, executing YHWH's judgment on the corrupt sons of God who failed in their stewardship of the nations (Deut 32:8-9). When the author of Hebrews argues that Jesus is a priest 'after the order of Melchizedek,' this DSS background adds a dimension most modern readers miss entirely.
 
-> God has taken his place in the divine council; in the midst of the gods he holds judgment.
+> A Psalm of Asaph. God takes His stand in the congregation of God; He judges in the
+> midst of the gods.
 >
-> — Psalm 82:1 (ESV)
+> — Psalm 82:1 (Flow)
 
 #### The Qumran Discovery — A Heavenly Melchizedek
 
@@ -340,9 +347,11 @@ Another tradition of Melchizedek as a supernatural priestly figure -- the tradit
 
 The letter to the Hebrews contains the most sustained theological argument in the New Testament, and its centerpiece is the Melchizedekian priesthood of Christ. Across three chapters (5-7), the author constructs an airtight case: Jesus is not a Levitical priest (wrong tribe), yet he is a priest (appointed by God in Psalm 110:4), and his priesthood is superior to Levi's in every measurable way <span class="tag tag-a">[A]</span>. Hebrews 7:3 describes Melchizedek as 'without father or mother or genealogy, having neither beginning of days nor end of life, resembling the Son of God, he continues a priest forever.' This is not a claim about Melchizedek's biology but about his priestly qualification: no pedigree required <span class="tag tag-b">[B]</span>. Hebrews 7:16 drives the contrast home: Jesus became priest 'not on the basis of a legal requirement concerning bodily descent, but by the power of an indestructible life' <span class="tag tag-a">[A]</span>. The Levitical system qualified priests by genealogy and disqualified them by death. The Melchizedekian system qualifies by divine oath and is immune to death. The author's conclusion in 7:18-19 is that the former commandment is 'set aside because of its weakness and uselessness' -- not because the law was evil but because it 'made nothing perfect' <span class="tag tag-a">[A]</span>.
 
-> who has become a priest, not on the basis of a legal requirement concerning bodily descent, but by the power of an indestructible life. For it is witnessed of him, “You are a priest forever, after the order of Melchizedek.”
+> who has come to be not according to a law of fleshly commandment, but according to the
+> power of an indestructible life. For it is witnessed: "You are a priest unto the age,
+> according to the order of Melchizedek."
 >
-> — Hebrews 7:16-17 (ESV)
+> — Hebrews 7:16-17 (Flow)
 
 #### Without Father, Without Mother — The Silence That Speaks
 
@@ -408,9 +417,13 @@ Hebrews 6:19-20 provides the divine council geography of Jesus' Melchizedekian p
 
 The Hebrew prophets anticipated a figure who would unite two offices that Israel kept strictly separate: king and priest. Zechariah 6:12-13 is the most explicit: 'Behold, the man whose name is the Branch: for he shall branch out from his place, and he shall build the temple of the LORD... and shall bear royal honor, and shall sit and rule on his throne. And there shall be a priest on his throne, and the counsel of peace shall be between them both' <span class="tag tag-a">[A]</span>. The phrase 'a priest on his throne' (vehayyah kohen al-kis'o) is revolutionary -- in Israel, kings who attempted priestly acts were struck with leprosy (Uzziah, 2 Chron 26:16-21). The only precedent for a legitimate priest-king is Melchizedek. Isaiah 9:6 adds the name chain: Wonderful Counselor, Mighty God (El Gibbor), Everlasting Father, Prince of Peace (sar-shalom). The last title connects directly to Salem (shalem = peace) -- the city of the original priest-king <span class="tag tag-b">[B]</span>. Jeremiah 23:5-6 names the coming king 'YHWH is our righteousness' (YHWH tsidqenu) -- the divine name fused with tsedeq, the same root in Melchi-TSEDEQ <span class="tag tag-b">[B]</span>. The prophets were assembling the portrait of a figure only the Melchizedekian order could produce.
 
-> And say to him, ‘Thus says the LORD of hosts, “Behold, the man whose name is the Branch: for he shall branch out from his place, and he shall build the temple of the LORD. It is he who shall build the temple of the LORD and shall bear royal honor, and shall sit and rule on his throne. And there shall be a priest on his throne, and the counsel of peace shall be between them both.”’
+> and say to him, 'Thus says YHWH of hosts: Behold, the man whose name is the Branch
+> (Tsemach) — he shall branch up from his place, and he shall build the temple (heikhal)
+> of YHWH. It is he who shall build the temple of YHWH, and he shall bear royal honor,
+> and shall sit and rule upon his throne; and a priest shall be upon his throne, and a
+> counsel of peace (shalom) shall be between the two of them.'
 >
-> — Zechariah 6:12-13 (ESV)
+> — Zechariah 6:12-13 (Flow)
 
 #### Zechariah's Priest on His Throne
 
@@ -473,9 +486,13 @@ The union of priest and king in a single figure is a divine council concept. In 
 
 The first act Melchizedek performs in Scripture is not a sacrifice at an altar but an offering of bread and wine at a table (Genesis 14:18). The last act Jesus performs before the cross is not a Levitical sacrifice but a meal of bread and wine at a table (Matthew 26:26-28). The parallel is not coincidental -- it is typological <span class="tag tag-b">[B]</span>. The Melchizedekian priesthood operates through the table, not the altar. Melchizedek brings lechem (bread) and yayin (wine) to Abraham after his victory. Jesus takes artos (bread) and the cup (poterion) at the Passover and declares 'This is my body... This is my blood of the covenant, which is poured out for many for the forgiveness of sins' <span class="tag tag-a">[A]</span>. The Levitical system required animal blood on a bronze altar in a tent or temple. The Melchizedekian priest offers himself through bread and wine at a table in an upper room. Hebrews 9:11-14 completes the picture: Christ 'entered once for all into the holy places, not by means of the blood of goats and calves but by means of his own blood, thus securing an eternal redemption' <span class="tag tag-a">[A]</span>. The Melchizedekian offering is not repeated because it does not need to be -- it is final, complete, and effective forever.
 
-> Now as they were eating, Jesus took bread, and after blessing it broke it and gave it to the disciples, and said, “Take, eat; this is my body.” And he took a cup, and when he had given thanks he gave it to them, saying, “Drink of it, all of you, for this is my blood of the covenant, which is poured out for many for the forgiveness of sins.”
+> And as they were eating, Jesus, having taken bread and having blessed it, broke it
+> and, giving it to the disciples, said, "Take, eat; this is my body." And having taken
+> a cup and having given thanks, he gave it to them, saying, "Drink of it, all of you,
+> for this is my blood of the covenant, which is poured out for many for the forgiveness
+> of sins.
 >
-> — Matthew 26:26-28 (ESV)
+> — Matthew 26:26-28 (Flow)
 
 #### Genesis 14:18 — The First Priestly Act in Scripture
 
@@ -538,9 +555,11 @@ The bread-and-wine motif has a divine council dimension that is often overlooked
 
 The Melchizedekian priesthood does not end with Christ alone -- it extends to the ekklesia. 1 Peter 2:9 declares: 'But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light' <span class="tag tag-a">[A]</span>. The term 'royal priesthood' (basileion hierateuma) is a direct echo of Exodus 19:6 ('a kingdom of priests') -- but now applied to the international ekklesia, not national Israel. Revelation 1:5-6 confirms: Christ 'has made us a kingdom, priests to his God and Father' <span class="tag tag-a">[A]</span>. This is not Levitical service -- Levitical priesthood was limited to one tribe, one nation, one physical temple. The ekklesia's priesthood is Melchizedekian: it is royal (combining authority with access), it is universal (not limited to one tribe or nation), and it carries cosmic jurisdiction. Ephesians 3:10 states that 'through the ekklesia the manifold wisdom of God might now be made known to the rulers and authorities in the heavenly places' <span class="tag tag-a">[A]</span>. 1 Corinthians 6:2-3 declares that the saints will 'judge the world' and 'judge angels' <span class="tag tag-a">[A]</span>. The ekklesia is not a building, an institution, or a Sunday event -- it is a governing assembly with a Melchizedekian assignment: intercession, authority, and cosmic rule.
 
-> But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.
+> But you are a chosen race, a royal priesthood, a holy nation, a people for God's own
+> possession, so that you may proclaim the excellencies of the one having called you out
+> of darkness into his marvelous light;
 >
-> — 1 Peter 2:9 (ESV)
+> — 1 Peter 2:9 (Flow)
 
 #### A Royal Priesthood — Not Levitical but Melchizedekian
 
@@ -605,9 +624,11 @@ The ekklesia's Melchizedekian priesthood is, at its core, a divine council assig
 
 Melchizedek appears in the canonical Hebrew Bible only three times: three verses in Genesis 14, one verse in Psalm 110, and the extended argument of Hebrews 5-7 <span class="tag tag-a">[A]</span>. Yet from those slim canonical mentions has grown one of the most expansively-developed figures in religious literature. He shows up in the Dead Sea Scrolls (11QMelchizedek), in 2 Enoch (where he is born miraculously from a dead barren woman), in the Syriac Cave of Treasures (where he transports Adam's body to Calvary), in the Babylonian Talmud (where he is identified with Shem son of Noah), in the Zohar (as a manifestation of divine mercy), in a full Gnostic text from Nag Hammadi, in the cosmic light-transferring role of Pistis Sophia, in the Manichaean succession of enlighteners, in a 2nd-century Christian heresy that exalted him above Christ, in the priesthood structure of the Latter-day Saint church, in Ismaili Islamic tradition as one of the 'Permanent Imams,' and in modern Theosophical lists of Ascended Masters <span class="tag tag-c">[C]</span>. The breadth is staggering for a figure with three canonical appearances. This chapter introduces the survey and the discipline: Hebrews 7 is the lens through which all the other traditions get evaluated.
 
-> He is without father or mother or genealogy, having neither beginning of days nor end of life, but resembling the Son of God he continues a priest forever.
+> without father, without mother, without genealogy, having neither beginning of days
+> nor end of life, but having been made like the Son of God, he remains a priest in
+> perpetuity.
 >
-> — Hebrews 7:3 (ESV)
+> — Hebrews 7:3 (Flow)
 
 #### Three canonical appearances, vast extra-canonical development
 
@@ -659,9 +680,11 @@ Melchizedek is the only canonical figure who is BOTH a real historical priest-ki
 
 Two of the most striking developments of the Melchizedek tradition come from outside the canon: 2 Enoch (Slavonic, ~1st century CE) tells of Melchizedek's miraculous birth from a dead barren woman; the Syriac Cave of Treasures (~6th century AD) places him at the cosmic geographical center of redemptive history, transporting Adam's body to the future site of Calvary <span class="tag tag-c">[C]</span>. Both texts are pseudepigraphal -- attributed to ancient figures (Enoch, Clement) but actually composed centuries later. They are NOT Scripture, but they are valuable windows into how Melchizedek was being theologically developed in the periods when Christianity was forming and consolidating. 2 Enoch in particular shows that the 'supernatural Melchizedek' tradition was alive in 1st-century Judaism -- meaning Hebrews 7 was navigating an existing tradition, not creating one from scratch. According to 2 Enoch, Melchizedek has three manifestations across cosmic history; according to the Cave of Treasures, his priestly station is geographically located at the exact spot where Christ would be crucified.
 
-> By faith Enoch was taken up so that he should not see death, and he was not found, because God had taken him.
+> By faith Enoch was translated so as not to see death, and he was not found, because
+> God translated him; for before his translation he had been attested to have been
+> well-pleasing to God.
 >
-> — Hebrews 11:5 (ESV)
+> — Hebrews 11:5 (Flow)
 
 #### 2 Enoch 71-72: the birth narrative
 
@@ -717,9 +740,11 @@ Establishes Melchizedek as the geographical-typological hinge connecting Adam (f
 
 Rabbinic Jewish tradition almost universally identifies Melchizedek with Shem, the eldest son of Noah <span class="tag tag-c">[C]</span>. The identification appears in the Babylonian Talmud (Nedarim 32b), the Targum Pseudo-Jonathan to Genesis 14, Pirke d'Rabbi Eliezer (chapters 8 and 23), Genesis Rabbah 43:6, and Leviticus Rabbah 25:6. The chronology supports it: Genesis 11 places Shem's lifespan from 100 years before the Flood to ~500 years after, meaning he would have been alive and elderly in Abraham's day. The rabbis develop this into a full priestly transmission: Adam's priesthood passed through Seth to Methuselah to Noah to Shem (= Melchizedek), then forfeited to Abraham when Shem-Melchizedek blessed Abraham before God in Genesis 14:19, thereby reversing the proper hierarchy of priestly invocation. According to the Babylonian Talmud, this is when the priestly line was transferred to Abraham's descendants <span class="tag tag-c">[C]</span>. Later medieval Kabbalistic tradition (the Zohar) develops Melchizedek further as a manifestation of Chesed -- the fourth Sefirah, divine loving-kindness/mercy. This chapter examines both the rabbinic identification and its Kabbalistic extension, evaluating each against the Hebrews 7 framework.
 
-> And he blessed him and said, "Blessed be Abram by God Most High, Possessor of heaven and earth; and blessed be God Most High, who has delivered your enemies into your hand!" And Abram gave him a tenth of everything.
+> and he blessed Abram, saying, "Blessed be Abram by God Most High, Creator of heaven
+> and earth. And praise be to God Most High, who delivered your enemies into your hand."
+> Then Abram gave him a tenth of everything.
 >
-> — Genesis 14:19-20 (ESV)
+> — Genesis 14:19-20 (Flow)
 
 #### The chronological logic
 
@@ -782,9 +807,11 @@ The rabbinic Shem-identification is theologically motivated to \*deflate\* Melch
 
 Outside both rabbinic Judaism and orthodox Christianity, the Melchizedek figure was developed in three closely-related directions in the early Christian centuries: the Melchizedekian heresy of Theodotus the Banker (~190 AD, who taught Melchizedek was greater than Christ), the Nag Hammadi Codex IX,1 'Melchizedek' (a 3rd-century Coptic Gnostic text identifying Jesus and Melchizedek as the same figure across aeons), and the Pistis Sophia / Books of Jeu tradition (where Melchizedek is the cosmic 'Receiver of Light' who transfers purified souls from the lower realms to the Treasury of Light) <span class="tag tag-c">[C]</span>. Each of these readings violates the Hebrews 7 framework in a specific way: Theodotus inverts the priority (Melchizedek above Christ); Nag Hammadi collapses the typology (Melchizedek IS Christ); Pistis Sophia inserts a cosmic intermediate (Melchizedek as separate angelic functionary). All three are documented heresies or near-heresies. But all three preserve real insights: the Theodotus heresy correctly senses Melchizedek's exalted significance; Nag Hammadi correctly intuits the Christ-Melchizedek connection; Pistis Sophia correctly preserves the 11QMelchizedek tradition of Melchizedek as cosmic light-transferring agent. Even their errors err in the direction of \*more\* significance, not less.
 
-> But he holds his priesthood permanently, because he continues forever. Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.
+> but he, because he remains unto the age, holds his priesthood inviolable. Whence also
+> he is able to save to the uttermost those who draw near to God through him, since he
+> lives always to intercede on their behalf.
 >
-> — Hebrews 7:24-25 (ESV)
+> — Hebrews 7:24-25 (Flow)
 
 #### The Melchizedekian heresy: greater than Christ
 
@@ -848,9 +875,9 @@ These Gnostic Melchizedek readings reveal an interesting pattern: they all retai
 
 Three modern traditions have given Melchizedek institutional or doctrinal prominence outside orthodox Christianity: the Latter-day Saint (Mormon) Melchizedek Priesthood doctrine (1829-, the most institutionally structured modern Melchizedek tradition); the Ismaili Shia Islamic tradition (where Melchizedek/Malik as-Salām is one of the 'Permanent Imams' who initiated Abraham into prophethood); and the Theosophical Ascended Masters tradition (~1875-, where Melchizedek is listed among the 5th-level ascended masters alongside Jesus, Buddha, and Confucius) <span class="tag tag-c">[C]</span>. Each of these takes the Hebrews 7 figure and develops it in a direction the New Testament does not authorize: the LDS read the Melchizedekian priesthood as a transferable office held by ordained men; the Ismaili read Melchizedek as a perpetual heavenly imam parallel to but separate from prophets; the Theosophists read him as one of many ascended cosmic teachers. All three preserve the intuition that Melchizedek matters greatly; all three lose the canonical discipline that Christ uniquely holds the priesthood the figure prefigures. This chapter surveys each tradition and applies the Hebrews 7 lens.
 
-> But he holds his priesthood permanently, because he continues forever.
+> but he, because he remains unto the age, holds his priesthood inviolable.
 >
-> — Hebrews 7:24 (ESV)
+> — Hebrews 7:24 (Flow)
 
 #### Latter-day Saint: the Melchizedek Priesthood as institutional office
 

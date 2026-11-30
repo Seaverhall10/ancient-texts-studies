@@ -5,8 +5,6 @@ description: "Zechariah 3 shows the divine council courtroom: Yahweh as judge, h
 
 <p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
 
-<p class="flag"><strong>Translation flag.</strong> The source labels quotations ESV ×5. The wording is unchanged. The standard for this site is Seaver's Flow translation.</p>
-
 Zechariah 3 shows the divine council courtroom: Yahweh as judge, ha-satan as prosecutor, Joshua as defendant. The definite article ha- means this is a role, not yet a personal name.
 
 ### 3. The High Priest in the Council -- Joshua's Trial {#zechariah-council-1}
@@ -15,13 +13,15 @@ Zechariah 3 shows the divine council courtroom: Yahweh as judge, ha-satan as pro
 
 <span class="tag tag-a">[A]</span> Joshua the high priest stands before the Angel of YHWH while ha-satan, 'the accuser' or 'the adversary,' stands at his right hand to accuse him (3:1). <span class="tag tag-b">[B]</span> That staging presents a heavenly courtroom.
 
-<span class="tag tag-a">[A]</span> YHWH rebukes the Adversary in 3:2. In 3:4 the unnamed Hebrew speaker has Joshua's filthy garments removed and says that Joshua's iniquity has been caused to pass from him. <span class="tag tag-b">[B]</span> Brenton identifies that speaker as the Lord, while the stored ESV quotation identifies the Angel; the Hebrew itself leaves the subject unnamed.
+<span class="tag tag-a">[A]</span> YHWH rebukes the Adversary in 3:2. In 3:4 the unnamed Hebrew speaker has Joshua's filthy garments removed and says that Joshua's iniquity has been caused to pass from him. <span class="tag tag-b">[B]</span> Brenton identifies that speaker as the Lord, while the former English quotation identifies the Angel; the Hebrew itself leaves the subject unnamed.
 
 <span class="tag tag-a">[A]</span> YHWH then announces his servant, the Branch, and promises to remove the land's iniquity in one day (3:8-9). <span class="tag tag-b">[B]</span> Christian readers see a messianic horizon in that promise, but the text names YHWH—not the Branch—as the one who removes iniquity.
 
-> And the angel said to those who were standing before him, 'Remove the filthy garments from him.' And to him he said, 'Behold, I have taken your iniquity away from you, and I will clothe you with pure vestments.'
+> And he answered and spoke to those standing before him, saying, "Remove the filthy
+> garments from upon him." And he said to him, "Behold, I have caused your iniquity to
+> pass from upon you, and I will clothe you with festal robes."
 >
-> — Zechariah 3:4 (ESV)
+> — Zechariah 3:4 (Flow)
 
 #### The Prosecutorial Office: What Ha-Satan Is (3:1)
 
@@ -97,7 +97,7 @@ Zechariah 3 shows the divine council courtroom: Yahweh as judge, ha-satan as pro
 
 #### Council line
 
-<span class="tag tag-a">[A]</span> Joshua stands before the Angel of YHWH, ha-satan stands at his right to accuse him, and attendants stand before the presiding figure. YHWH rebukes the Adversary in 3:2. In 3:4 the unnamed Hebrew speaker orders the filthy garments removed and says Joshua's iniquity has been caused to pass from him. <span class="tag tag-b">[B]</span> Brenton identifies that speaker as the Lord, while the stored ESV quotation identifies the Angel; the Hebrew itself leaves the subject unnamed. Those legal and ceremonial features together present a heavenly courtroom.
+<span class="tag tag-a">[A]</span> Joshua stands before the Angel of YHWH, ha-satan stands at his right to accuse him, and attendants stand before the presiding figure. YHWH rebukes the Adversary in 3:2. In 3:4 the unnamed Hebrew speaker orders the filthy garments removed and says Joshua's iniquity has been caused to pass from him. <span class="tag tag-b">[B]</span> Brenton identifies that speaker as the Lord, while the former English quotation identifies the Angel; the Hebrew itself leaves the subject unnamed. Those legal and ceremonial features together present a heavenly courtroom.
 
 <span class="tag tag-a">[A]</span> The scene then moves to future promise: YHWH will bring the Branch, tsemach, and YHWH will remove the land's iniquity in a single day. <span class="tag tag-b">[B]</span> Christian reading sees an atoning horizon in that promise. The grammar still keeps YHWH as the speaker and agent of removal, so the messianic connection must remain identified as interpretation rather than substituted for the verse.
 
@@ -115,9 +115,13 @@ Valid inference: the grammar fits a divine-identity reading in which YHWH is bot
 
 Canonical use: John applies the pierced-one text to Jesus at the crucifixion, and Revelation uses it for his visible return.
 
-> And I will pour out on the house of David and the inhabitants of Jerusalem a spirit of grace and pleas for mercy, so that, when they look on me, on him whom they have pierced, they shall mourn for him, as one mourns for an only child, and weep bitterly over him, as one weeps over a firstborn.
+> And I will pour out upon the house of David and upon the inhabitants of Jerusalem a
+> spirit (ruach) of grace (chen) and supplication (tachanun), so that they look upon me
+> — him whom they have pierced (daqar). And they shall mourn for him as one mourns for
+> an only child (yachid), and weep bitterly over him as one weeps bitterly over a
+> firstborn.
 >
-> — Zechariah 12:10 (ESV)
+> — Zechariah 12:10 (Flow)
 
 #### The Spirit of Grace as Prerequisite (12:10a)
 
@@ -234,9 +238,10 @@ Valid inference: those two offices remain distinct under Torah, but Zechariah 6:
 
 Ancient/canonical comparison: Revelation 11:4 quotes Zechariah's two olive trees when describing the two witnesses. That later use is a comparison and reuse, not the first meaning of Zechariah 4.
 
-> Then he said, 'These are the two anointed ones who stand by the Lord of the whole earth.'
+> And he said, "These are the two sons of fresh oil (yitshar) who stand before the Lord
+> (Adon) of all the earth."
 >
-> — Zechariah 4:14 (ESV)
+> — Zechariah 4:14 (Flow)
 
 #### The Vision: A Self-Sustaining System (4:1-5)
 
