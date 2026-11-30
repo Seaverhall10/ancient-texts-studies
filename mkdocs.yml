@@ -1,0 +1,178 @@
+site_name: Ancient Texts Studies
+site_description: Deep dives and thematic studies. A draft reading copy.
+docs_dir: docs
+strict: false
+use_directory_urls: true
+repo_url: https://github.com/Seaverhall10/ancient-texts-studies
+repo_name: ancient-texts-studies
+edit_uri: ""
+
+theme:
+  name: material
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
+
+copyright: Draft reading copy. Seaver Hall decides when this site is published.
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+plugins:
+  - search
+
+validation:
+  nav:
+    omitted_files: info
+    absolute_links: ignore
+  links:
+    not_found: warn
+    absolute_links: ignore
+    unrecognized_links: warn
+    anchors: warn
+
+nav:
+  - "Deep Dives & Thematic Studies": index.md
+  - Board: BOARD.md
+  - Strategy: STRATEGY.md
+  - Genesis 6 / Watchers / Giants:
+    - studies/genesis-6/index.md
+    - Book of Giants: studies/genesis-6/giants.md
+    - "Nephilim & Giants": studies/genesis-6/nephilim-giants.md
+    - "The Serpent: A Global Symbol": studies/genesis-6/serpent-symbolism.md
+    - "Baalbek: The Stones That Shouldn’t Exist": deep-dives/baalbek-stones.md
+    - Christ Preached to Imprisoned Spirits: deep-dives/imprisoned-spirits.md
+    - Every Culture Remembers Giants: deep-dives/every-culture-giants.md
+    - "Polydactyly at Chaco Canyon: A Nephilim Marker?": deep-dives/six-fingers-chaco.md
+    - Prometheus IS Azazel: deep-dives/prometheus-is-azazel.md
+    - "The Brittany Wall: 120 Meters Below": deep-dives/brittany-wall-120m.md
+    - The DNA That Matches Genesis 6: deep-dives/dna-matches-genesis-6.md
+    - The Paracas Skulls Won't Stay Quiet: deep-dives/paracas-skulls.md
+    - The Titans ARE the Watchers: deep-dives/titans-are-watchers.md
+    - What the Spanish Priests Saw: deep-dives/spanish-priests-giants.md
+    - “Because of the Angels” — 1 Cor 11 and the Watcher Boundary: deep-dives/because-angels.md
+  - Divine Council / Heavenly Court:
+    - studies/divine-council/index.md
+    - Cosmic Geography: studies/divine-council/cosmic-geography.md
+    - "Enoch: The First Human Council Member": studies/divine-council/enoch-council.md
+    - "Mesopotamia: The Nations & Their Gods": studies/divine-council/mesopotamia.md
+    - The Heavenly Court: studies/divine-council/heavenly-court.md
+    - The Three Rebellions: studies/divine-council/three-rebellions.md
+    - "Card: Hebrews: The Divine Council Letter": deep-dives/featured/hebrews-council.md
+    - "Card: Satan on Trial in Zechariah": deep-dives/featured/zech-council.md
+    - "Card: The 72 and Babel Reversed": deep-dives/featured/luke-cosmic-war.md
+    - "Card: The Cosmic Psalms": deep-dives/featured/psalms-cosmic.md
+    - "Daniel 10: Geopolitics Is Spiritual": deep-dives/daniel-10-geopolitics.md
+    - Ekklesia Is Not “Church”: deep-dives/ekklesia-not-church.md
+    - "Ezekiel 28: Satan Was in Eden Before Adam": deep-dives/satan-eden-before-adam.md
+    - "Isaiah 24:21 — The Hidden Cosmic Judgment": deep-dives/isaiah-24-21.md
+    - Paul’s Roman Triumph in Colossians: deep-dives/roman-triumph.md
+    - Pentecost Was a Babel Reversal: deep-dives/pentecost-babel.md
+    - "Psalm 82: God Fires the Gods": deep-dives/psalm-82-gods.md
+    - "Stoicheia: The Cosmic Powers Paul Says Christ Defeated": deep-dives/stoicheia.md
+    - We Will Judge Angels: deep-dives/judge-angels.md
+    - Why 72 Disciples?: deep-dives/why-72-disciples.md
+    - “Let Us Make” — Who Was God Talking To?: deep-dives/let-us-make.md
+  - Eschatology:
+    - studies/eschatology/index.md
+    - "Death, Sheol & Resurrection": studies/eschatology/sheol-resurrection.md
+    - "Reward & the Bema Seat": studies/eschatology/reward-bema.md
+    - The Prophetic Matrix: studies/eschatology/prophetic-sequence.md
+    - "Zionism & Israel": studies/eschatology/zionism-israel.md
+    - "Card: Nephesh: The Soul Question": deep-dives/featured/nephesh-soul.md
+    - "Card: Ten Minas, Ten Cities": deep-dives/featured/minas-parable.md
+    - "Card: The Rapture Has a Birthday": deep-dives/featured/rapture-origins.md
+    - "Apantesis: We Go Up to Escort Him Down": deep-dives/apantesis-rapture.md
+    - How Greek Says “Eagerly Waiting” for Christ’s Return: deep-dives/eagerly-waiting-return.md
+    - Sheol Is Not Hell: deep-dives/sheol-not-hell.md
+    - "The Minas Parable: Cities, Not Clouds": deep-dives/minas-cities.md
+  - Gospels / Messiah / Covenant:
+    - studies/gospels-messiah/index.md
+    - "Adam to Jesus: The Bloodline": studies/gospels-messiah/adam-to-jesus.md
+    - Fourfold Gospel Witness: studies/gospels-messiah/gospel-witnesses.md
+    - "Jesus & the Gentiles": studies/gospels-messiah/parables-invitation.md
+    - Melchizedek and the Royal Priesthood: studies/gospels-messiah/melchizedek-priesthood.md
+    - "Shadow & Substance": studies/gospels-messiah/christ-in-ot.md
+    - The Covenant Arc: studies/gospels-messiah/covenant-arc.md
+    - The Messianic Thread: studies/gospels-messiah/messianic-thread.md
+    - The Passion Week: studies/gospels-messiah/passion-week.md
+    - "The Riv: Prophets as Covenant Prosecutors": studies/gospels-messiah/riv-prosecutors.md
+    - "Card: Habakkuk’s Lawsuit Against God": deep-dives/featured/hab-theodicy.md
+    - "Card: Isaiah’s Suffering Servant": deep-dives/featured/isaiah-servant.md
+    - "Card: The Four Gospels, Read Together": deep-dives/featured/gospel-comparison.md
+    - "Card: The Prophets as Prosecutors": deep-dives/featured/micah-riv.md
+    - Habakkuk Filed a Lawsuit Against God: deep-dives/habakkuk-lawsuit.md
+    - "Hesed: The Word That Holds the Bible Together": deep-dives/hesed.md
+    - "Make Disciples of the Ethnē: The Hinge Word in Matt 28:19": deep-dives/ethne-great-commission.md
+    - "Melchizedek: The Priest with No Origin Story": deep-dives/melchizedek.md
+    - The Arm of the LORD Is a Person: deep-dives/arm-of-lord.md
+    - The High Priest Tore His Robes — Why?: deep-dives/high-priest-robes.md
+    - "The Servant Songs: 700 Years Early": deep-dives/servant-songs.md
+    - What Is a Covenant?: deep-dives/what-is-covenant.md
+    - What Paul Actually Said About Women: deep-dives/paul-women.md
+  - "Torah & Feasts":
+    - studies/torah-feasts/index.md
+    - Fasting Is Hunger Turned Into Prayer: deep-dives/fasting-hunger-prayer.md
+    - "Jonah & the Fish God": deep-dives/jonah-fish-god.md
+    - "Leviticus: The Christology Hiding in the Sacrifices": deep-dives/leviticus-not-boring.md
+    - The Scapegoat Goes to Azazel: deep-dives/scapegoat-azazel.md
+    - The Shema and the Trinity: deep-dives/shema-trinity.md
+    - When Your Bible Says "God," Which Name Is It?: deep-dives/names-of-god.md
+  - "Text, Canon & Second Temple":
+    - studies/text-canon/index.md
+    - The Bible You Read and the One They Wrote: studies/text-canon/canon-septuagint.md
+    - The Biblical Canon: studies/text-canon/canon-scripture.md
+    - The Dead Sea Scrolls Connection: studies/text-canon/dss-connection.md
+    - "Card: Two Bibles, One Verse": deep-dives/featured/lxx-mt.md
+    - "Dead Sea Scrolls: What Changed, What Held": deep-dives/dead-sea-scrolls.md
+    - "NT Greek: Six Words That Change Everything": deep-dives/greek-starter-lens.md
+    - The Apostles Quoted the Greek Old Testament: deep-dives/apostles-different-bible.md
+    - Why Your Bible Has 66 Books: deep-dives/why-66-books.md
+  - Evidence:
+    - studies/evidence/index.md
+    - Physical Evidence: studies/evidence/physical-evidence.md
+    - The Case: studies/evidence/the-case.md
+  - Other Traditions:
+    - studies/other-traditions/index.md
+    - Catholicism: studies/other-traditions/catholicism.md
+    - Christian Divides: studies/other-traditions/christian-divides.md
+    - "Church History: Pentecost to Reformation": studies/other-traditions/church-history.md
+    - "Islam & the Quran": studies/other-traditions/islam-quran.md
+    - "Rabbinic Judaism & the Talmud": studies/other-traditions/rabbinic-judaism.md
