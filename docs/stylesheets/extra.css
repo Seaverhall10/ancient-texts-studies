@@ -1,0 +1,154 @@
+/* Reading type. System fonts so a phone does not wait on a font download. */
+.md-typeset,
+.md-nav,
+.md-header,
+.md-footer,
+.md-search {
+  font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+}
+
+.md-typeset {
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.3;
+  scroll-margin-top: 4.5rem;
+}
+
+.md-typeset h1 {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.md-header__title,
+.md-nav__title,
+.md-tabs__link,
+.tag,
+.md-typeset table {
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.md-typeset p,
+.md-typeset li {
+  orphans: 3;
+  widows: 3;
+}
+
+.md-typeset blockquote {
+  font-size: 1rem;
+  border-left-width: 3px;
+}
+
+/* Evidence tags. [A] text, [B] inference, [C] ancient source, [U] open question. */
+.tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  padding: 0.12rem 0.38rem;
+  margin: 0 0.12rem;
+  border-radius: 0.28rem;
+  vertical-align: 0.15em;
+  white-space: nowrap;
+}
+
+.tag-a { background: #1f7a45; color: #fff; }
+.tag-b { background: #1d5c96; color: #fff; }
+.tag-c { background: #6a4c93; color: #fff; }
+.tag-u { background: #8a5a12; color: #fff; }
+
+.legend,
+.flag {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.flag {
+  border: 1px solid var(--md-accent-fg-color);
+  border-left-width: 4px;
+  padding: 0.75rem 0.9rem;
+  margin: 0.5rem 0 1.25rem;
+  border-radius: 0.3rem;
+}
+
+.md-typeset table {
+  display: block;
+  overflow-x: auto;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.md-typeset td,
+.md-typeset th {
+  min-width: 7rem;
+  vertical-align: top;
+}
+
+/* Phone: keep the article column readable and the header short. */
+@media screen and (max-width: 76.1875em) {
+  .md-typeset {
+    font-size: 1.04rem;
+  }
+
+  .md-typeset h1 {
+    font-size: 1.55rem;
+  }
+}
+
+@media print {
+  .md-header,
+  .md-sidebar,
+  .md-footer,
+  .md-tabs,
+  .md-top,
+  .md-search {
+    display: none !important;
+  }
+
+  .md-main__inner,
+  .md-content,
+  .md-content__inner,
+  .md-grid {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+  }
+
+  .md-typeset {
+    font-size: 11pt;
+    color: #111;
+  }
+
+  .md-typeset a {
+    color: #111;
+    text-decoration: none;
+  }
+
+  .tag {
+    background: #fff !important;
+    color: #111 !important;
+    border: 1px solid #333;
+  }
+
+  .tag-a { border-color: #1f7a45; }
+  .tag-b { border-color: #1d5c96; }
+  .tag-c { border-color: #6a4c93; }
+  .tag-u { border-color: #8a5a12; }
+
+  .md-typeset h2,
+  .md-typeset h3 {
+    break-after: avoid;
+  }
+
+  .md-typeset table {
+    font-size: 8pt;
+  }
+}

@@ -1,0 +1,18 @@
+---
+title: "Torah & Feasts"
+description: "Leviticus 16 sets two lots, one for YHWH and one for Azazel. The Hebrew parallels the two recipients. These are the short reads on that rite, on the Shema, on the divine names, and on fasting. Verse-by-verse Torah commentary stays in the a…"
+---
+
+<p class="legend"><span class="tag tag-a">[A]</span> explicit text <span class="tag tag-b">[B]</span> inference <span class="tag tag-c">[C]</span> ancient source <span class="tag tag-u">[U]</span> open question</p>
+
+Leviticus 16 sets two lots, one for YHWH and one for Azazel. The Hebrew parallels the two recipients. These are the short reads on that rite, on the Shema, on the divine names, and on fasting. Verse-by-verse Torah commentary stays in the app.
+
+## Short reads
+
+- [Jonah & the Fish God](../../deep-dives/jonah-fish-god.md) — Jonah ran from Nineveh and ended up preached TO by a fish. But here’s the wild part — Nineveh worshipped Dagon, a fish deity. Assyrian priests dressed in fish-skin costumes. So when a half-decomposed prophet walks out of the Mediterranean claiming the God of Israel sent him — via a giant fish — they didn’t just listen. They were terrified. God used their own mythology to get their attention.
+- [The Scapegoat Goes to Azazel](../../deep-dives/scapegoat-azazel.md) — Leviticus 16 describes two goats on the Day of Atonement. One is sacrificed to Yahweh. The other is sent “to Azazel” in the wilderness. Most translations say “scapegoat.” But Azazel is a proper name — a Watcher from 1 Enoch who taught humanity forbidden knowledge. The sins are being sent BACK to their originator.
+- [Leviticus: The Christology Hiding in the Sacrifices](../../deep-dives/leviticus-not-boring.md) — Leviticus is the most Christologically dense book in the Torah — if you know what you’re looking at. The entire sacrificial system is pattern language for the atonement: the substitutionary lamb, the priest who mediates, the blood that covers. Leviticus 16 alone contains the Day of Atonement, the two goats (one to Yahweh, one to Azazel), and the high priest entering the Most Holy Place — all of which Hebrews 9–10 unpacks as fulfilled in Christ. Paul didn’t invent penal substitution. It was alre…
+- [The Shema and the Trinity](../../deep-dives/shema-trinity.md) — Deuteronomy 6:4 — Shema Yisra’el, YHWH Eloheinu, YHWH echad. “Hear O Israel, the LORD our God, the LORD is one.” The word echad is a compound unity — the same word used for the “one flesh” of husband and wife (Gen 2:24) and the “one cluster” of grapes (Num 13:23). The word for absolute singularity is yachid — and the Shema does not use it. Jewish scholars today dispute whether echad vs yachid is decisive. But the New Testament writers, all of them Jewish, had no trouble reading the God of the S…
+- [Fasting Is Hunger Turned Into Prayer](../../deep-dives/fasting-hunger-prayer.md) — Biblical fasting is not a hunger strike against God. Hebrew tsum means to fast, but Yom Kippur says innitem et nafshoteikhem — humble your whole living self. Greek nesteuo carries the practice into Jesus and Acts. Isaiah 58 gives the guardrail: fasting without justice is rejected. True fasting lets the body join the prayer: I am not self-sufficient; my appetite is not my master; God is life.
+- [When Your Bible Says "God," Which Name Is It?](../../deep-dives/names-of-god.md) — English often gives you God or Lord where the original gives a map: YHWH, Elohim, El Elyon, El Shaddai, Adonai. Then the Greek Bible renders YHWH as Kyrios, making “Jesus is Lord” a divine-identity confession, not a mild devotional phrase. Names are not decoration. They reveal covenant presence, cosmic supremacy, divine category, lordship, and the Word made flesh.
+

@@ -12,4 +12,13 @@ Verse-by-verse commentary for each book stays in the app. This repository is for
 
 ## Status
 
-This repository is a scaffold. Content will be added through draft pull requests and published only with an explicit go from Seaver Hall.
+The studies are in this repository as a MkDocs reading site. The site is a draft. GitHub Pages is not enabled, and nothing here is published until Seaver Hall says so.
+
+Build locally:
+
+```bash
+pip install -r requirements.txt
+mkdocs build --strict
+```
+
+`tools/import_from_app.py` reads the private app checkout and writes Markdown. It does not modify that repository. Re-running it needs a local clone. The committed pages are what the site builds.

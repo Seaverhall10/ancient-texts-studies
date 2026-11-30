@@ -33,3 +33,6 @@ venv/
 
 # Logs
 *.log
+
+# MkDocs build output. The site is a draft and is not deployed from here.
+site/
